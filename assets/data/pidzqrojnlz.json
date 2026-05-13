@@ -1,0 +1,628 @@
+{
+    "dbrelate": [
+        {
+            "uid": "zrjlkwpz",
+            "pos1": "CDM",
+            "pos1val": 102,
+            "team_id": "130279",
+            "team_name": "Returnees",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Mario Su\u00e1rez",
+            "pos": "CDM",
+            "year": "284",
+            "skill_level": "2",
+            "attrA": 22,
+            "attrB": 102,
+            "attrC": 100,
+            "year_short": "RTN"
+        },
+        {
+            "uid": "zqqjjypo",
+            "pos1": "CDM",
+            "pos2": "CM",
+            "pos1val": 90,
+            "pos2val": 88,
+            "team_id": "114878",
+            "team_name": "Veteran",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Mario Su\u00e1rez",
+            "pos": "CDM",
+            "year": "231",
+            "skill_level": "3",
+            "attrA": 17,
+            "attrB": 90,
+            "attrC": 91,
+            "year_short": "VTR"
+        },
+        {
+            "uid": "zqrojnlz",
+            "pos1": "CDM",
+            "pos2": "CM",
+            "pos1val": 80,
+            "pos2val": 79,
+            "team_id": "114866",
+            "team_name": "Moments of Glory",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Mario Su\u00e1rez",
+            "pos": "CDM",
+            "year": "233",
+            "skill_level": "3",
+            "attrA": 15,
+            "attrB": 80,
+            "attrC": 83,
+            "year_short": "MOG"
+        },
+        {
+            "uid": "zgbbzpoo",
+            "pos1": "CM",
+            "pos2": "CDM",
+            "pos1val": 75,
+            "pos2val": 78,
+            "team_id": "114155",
+            "team_name": "Tournament Champions",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Mario Su\u00e1rez",
+            "pos": "CM",
+            "year": "214",
+            "skill_level": "3",
+            "attrA": 10,
+            "attrB": 75,
+            "attrC": 82,
+            "year_short": "TC"
+        },
+        {
+            "uid": "zmopvqljl",
+            "pos1": "CM",
+            "pos2": "CDM",
+            "pos3": "CB",
+            "pos1val": 73,
+            "pos2val": 72,
+            "pos3val": 68,
+            "team_id": "480",
+            "team_name": "Rayo Vallecano",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Mario Su\u00e1rez",
+            "pos": "CM",
+            "year": "501",
+            "skill_level": "3",
+            "attrA": 10,
+            "attrB": 73,
+            "attrC": 71,
+            "year_short": "18S"
+        },
+        {
+            "uid": "zjaykowk",
+            "pos1": "CDM",
+            "pos2": "CB",
+            "pos1val": 62,
+            "pos2val": 61,
+            "team_id": "480",
+            "team_name": "Rayo Vallecano",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Mario Su\u00e1rez",
+            "pos": "CDM",
+            "year": "322",
+            "skill_level": "2",
+            "attrA": 5,
+            "attrB": 62,
+            "attrC": 52,
+            "year_short": "22"
+        }
+    ],
+    "attr": {
+        "sprintspeed": {
+            "name": "T\u1ed1c \u0111\u1ed9",
+            "value": 70
+        },
+        "acceleration": {
+            "name": "T\u0103ng t\u1ed1c",
+            "value": 66
+        },
+        "finishing": {
+            "name": "D\u1ee9t \u0111i\u1ec3m",
+            "value": 72
+        },
+        "shotpower": {
+            "name": "L\u1ef1c s\u00fat",
+            "value": 87
+        },
+        "longshots": {
+            "name": "S\u00fat xa",
+            "value": 74
+        },
+        "positioning": {
+            "name": "Ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 69
+        },
+        "volleys": {
+            "name": "V\u00f4-l\u00ea",
+            "value": 43
+        },
+        "penalties": {
+            "name": "Penalty",
+            "value": 79
+        },
+        "shortpassing": {
+            "name": "Ch.ng\u1eafn",
+            "value": 85
+        },
+        "vision": {
+            "name": "T\u1ea7m nh\u00ecn",
+            "value": 71
+        },
+        "crossing": {
+            "name": "T\u1ea1t b\u00f3ng",
+            "value": 70
+        },
+        "longpassing": {
+            "name": "Ch.d\u00e0i",
+            "value": 84
+        },
+        "freekickaccuracy": {
+            "name": "\u0110\u00e1 ph\u1ea1t",
+            "value": 78
+        },
+        "curve": {
+            "name": "S\u00fat xo\u00e1y",
+            "value": 71
+        },
+        "dribbling": {
+            "name": "R\u00ea b\u00f3ng",
+            "value": 78
+        },
+        "ballcontrol": {
+            "name": "Gi\u1eef b\u00f3ng",
+            "value": 82
+        },
+        "agility": {
+            "name": "Kh\u00e9o l\u00e9o",
+            "value": 57
+        },
+        "balance": {
+            "name": "Th\u0103ng b\u1eb1ng",
+            "value": 65
+        },
+        "reactions": {
+            "name": "Ph\u1ea3n \u1ee9ng",
+            "value": 83
+        },
+        "marking": {
+            "name": "K\u00e8m ng\u01b0\u1eddi",
+            "value": 79
+        },
+        "standingtackle": {
+            "name": "L\u1eafy b\u00f3ng",
+            "value": 78
+        },
+        "interceptions": {
+            "name": "C\u1eaft b\u00f3ng",
+            "value": 76
+        },
+        "headingaccuracy": {
+            "name": "\u0110\u00e1nh \u0111\u1ea7u",
+            "value": 75
+        },
+        "slidingtackle": {
+            "name": "Xo\u1ea1c b\u00f3ng",
+            "value": 84
+        },
+        "strength": {
+            "name": "S\u1ee9c m\u1ea1nh",
+            "value": 82
+        },
+        "stamina": {
+            "name": "Th\u1ec3 l\u1ef1c",
+            "value": 83
+        },
+        "aggression": {
+            "name": "Quy\u1ebft \u0111o\u00e1n",
+            "value": 83
+        },
+        "jumping": {
+            "name": "Nh\u1ea3y",
+            "value": 65
+        },
+        "composure": {
+            "name": "Binh t\u0129nh",
+            "value": 79
+        },
+        "gkdiving": {
+            "name": "TM \u0111\u1ed5 ng\u01b0\u1eddi",
+            "value": 9
+        },
+        "gkhandling": {
+            "name": "TM b\u1eaft b\u00f3ng",
+            "value": 13
+        },
+        "gkkicking": {
+            "name": "TM ph\u00e1t b\u00f3ng",
+            "value": 16
+        },
+        "gkreflexes": {
+            "name": "TM ph\u1ea3n x\u1ea1",
+            "value": 11
+        },
+        "gkpositioning": {
+            "name": "TM ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 12
+        }
+    },
+    "db": {
+        "uid": "zqrojnlz",
+        "year": 233,
+        "name": "Mario Su\u00e1rez",
+        "name_short": "Mario Su\u00e1rez",
+        "ovr_ori": "80",
+        "height": 188,
+        "weight": 80,
+        "birthdate": "24.2.1987",
+        "age": 38,
+        "number": 4,
+        "league_id": 2028,
+        "league_name": "World League",
+        "team_id": 114866,
+        "team_name": "Moments of Glory",
+        "team_search": "",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 45,
+        "nation_search": "Spain \uc2a4\ud398\uc778 \u897f\u73ed\u7259 \u0e2a\u0e40\u0e1b\u0e19",
+        "pos1": "CDM",
+        "pos2": "CM",
+        "pos1val": 80,
+        "pos2val": 79,
+        "foot_pref": "right",
+        "foot_weak": "4",
+        "salary": 15,
+        "salary_kr": "15",
+        "allstat": 2229,
+        "workrate_def": "high",
+        "workrate_att": "mid",
+        "skill_level": 3,
+        "liveperf": 0,
+        "liveperfamount": 0,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "3",
+        "server": "th,vn,kr,cn",
+        "data_hash": "97f78dff5f0579d983639133b4cdcfeb",
+        "updated_at": null,
+        "team_slug": "moments-of-glory",
+        "league_slug": "world-league",
+        "nation_name": "Spain",
+        "bodytype_name": "TB",
+        "attrgroup": {
+            "labels": [
+                "T\u1ed1c \u0111\u1ed9",
+                "S\u00fat",
+                "Chuy\u1ec1n",
+                "R\u00ea b\u00f3ng",
+                "Ph\u00f2ng th\u1ee7",
+                "Th\u1ec3 l\u1ef1c"
+            ],
+            "data": [
+                71,
+                77,
+                81,
+                79,
+                81,
+                84
+            ]
+        },
+        "season_full": "Moments of Glory",
+        "season_name": "mog",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 80,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 76,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 74,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 76,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 76,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 76,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 79,
+                "rec_direction": "rec-right"
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 80,
+                "rec_direction": "rec-right"
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 78,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 78,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 79,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 19,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "cdm",
+        "reputation": "Famous Player",
+        "clubcareer": {
+            "1": {
+                "year": "2019 - 2023",
+                "loan": false,
+                "teamname": "Rayo Vallecano",
+                "teamlink": "league=spain-la-liga&team=rayo-vallecano",
+                "teamcolor": false
+            },
+            "2": {
+                "year": "2017 - 2019",
+                "loan": false,
+                "teamname": "Guizhou Hengfeng FC",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "3": {
+                "year": "2016 - 2017",
+                "loan": false,
+                "teamname": "Watford",
+                "teamlink": "teamcolor=watford",
+                "teamcolor": true
+            },
+            "4": {
+                "year": "2016 - 2017",
+                "loan": true,
+                "teamname": "Valencia CF",
+                "teamlink": "teamcolor=valencia-cf",
+                "teamcolor": true
+            },
+            "5": {
+                "year": "2015 - 2016",
+                "loan": false,
+                "teamname": "Fiorentina",
+                "teamlink": "league=italy-serie-a&team=fiorentina",
+                "teamcolor": false
+            },
+            "6": {
+                "year": "2010 - 2015",
+                "loan": false,
+                "teamname": "Atl\u00e9tico de Madrid",
+                "teamlink": "teamcolor=atletico-de-madrid",
+                "teamcolor": true
+            },
+            "7": {
+                "year": "2008 - 2010",
+                "loan": false,
+                "teamname": "RCD Mallorca",
+                "teamlink": "league=spain-la-liga&team=rcd-mallorca",
+                "teamcolor": false
+            },
+            "8": {
+                "year": "2004 - 2008",
+                "loan": false,
+                "teamname": "Atl\u00e9tico de Madrid",
+                "teamlink": "teamcolor=atletico-de-madrid",
+                "teamcolor": true
+            },
+            "9": {
+                "year": "2007 - 2008",
+                "loan": true,
+                "teamname": "RC Celta de Vigo",
+                "teamlink": "league=spain-la-liga&team=rc-celta-de-vigo",
+                "teamcolor": false
+            },
+            "10": {
+                "year": "2006 - 2007",
+                "loan": true,
+                "teamname": "Real Valladolid",
+                "teamlink": "league=spain-la-liga&team=real-valladolid",
+                "teamcolor": false
+            }
+        }
+    },
+    "pre": {
+        "uid": "zqrojnlz",
+        "year": 233,
+        "name": "Mario Su\u00e1rez",
+        "name_short": "Mario Su\u00e1rez",
+        "ovr_ori": "80",
+        "height": 188,
+        "weight": 80,
+        "birthdate": "24.2.1987",
+        "age": 38,
+        "number": 4,
+        "league_id": 2028,
+        "league_name": "World League",
+        "team_id": 114866,
+        "team_name": "Moments of Glory",
+        "team_search": "",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 45,
+        "nation_search": "Spain \uc2a4\ud398\uc778 \u897f\u73ed\u7259 \u0e2a\u0e40\u0e1b\u0e19",
+        "pos1": "CDM",
+        "pos2": "CM",
+        "foot_pref": "right",
+        "foot_weak": "4",
+        "salary": 15,
+        "salary_kr": "15",
+        "workrate_def": "high",
+        "workrate_att": "mid",
+        "skill_level": 3,
+        "class": 2,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "3",
+        "server": "th,vn,kr,cn",
+        "data_hash": "97f78dff5f0579d983639133b4cdcfeb",
+        "updated_at": null,
+        "nation_slug": "spain",
+        "team_slug": "moments-of-glory",
+        "league_slug": "world-league",
+        "nation_name": "Spain",
+        "bodytype_name": "TB",
+        "attrgroup": {
+            "labels": [
+                "T\u1ed1c \u0111\u1ed9",
+                "S\u00fat",
+                "Chuy\u1ec1n",
+                "R\u00ea b\u00f3ng",
+                "Ph\u00f2ng th\u1ee7",
+                "Th\u1ec3 l\u1ef1c"
+            ],
+            "data": [
+                71,
+                77,
+                81,
+                79,
+                81,
+                84
+            ]
+        },
+        "season_full": "Moments of Glory",
+        "season_name": "mog",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 80,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 76,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 74,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 76,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 76,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 76,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 79,
+                "rec_direction": "rec-right"
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 80,
+                "rec_direction": "rec-right"
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 78,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 78,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 79,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 19,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "cdm",
+        "reputation": "Famous Player",
+        "clubcareer": true
+    },
+    "meta": {
+        "title": "Mario Su\u00e1rez MOG - FC Online - D\u1eef li\u1ec7u c\u1ea7u th\u1ee7 - FIFA Online 4",
+        "desc": "Mario Su\u00e1rez Mata (m\u00f9a gi\u1ea3i Moments of Glory, sinh ng\u00e0y 24 th\u00e1ng 2 n\u0103m 1987), 38 tu\u1ed5i, l\u00e0 m\u1ed9t c\u1ea7u th\u1ee7 b\u00f3ng \u0111\u00e1 ng\u01b0\u1eddi Spain hi\u1ec7n \u0111ang ch\u01a1i \u1edf v\u1ecb tr\u00ed CDM cho c\u00e2u l\u1ea1c b\u1ed9 Moments of Glory thu\u1ed9c gi\u1ea3i World League. Anh c\u00f3 chi\u1ec1u cao 188 cm, c\u00e2n n\u1eb7ng 80 kg. Trong game, Mario Su\u00e1rez c\u00f3 ch\u1ec9 s\u1ed1 OVR 83, k\u1ef9 thu\u1eadt \u2605\u2605\u2605\u2606\u2606, ch\u00e2n thu\u1eadn: ph\u1ea3i, ch\u00e2n kh\u00f4ng thu\u1eadn 4 v\u00e0 mang \u00e1o s\u1ed1 4.\n\nC\u00e1c ch\u1ec9 s\u1ed1 ch\u00ednh: L\u1ef1c s\u00fat 90, Ch.ng\u1eafn 88, Ch.d\u00e0i 87, Xo\u1ea1c b\u00f3ng 87, Quy\u1ebft \u0111o\u00e1n 86, Ph\u1ea3n \u1ee9ng 86."
+    }
+}

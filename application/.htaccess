@@ -1,0 +1,22 @@
+RewriteEngine On
+
+# Redirect HTTP -> HTTPS và www -> non-www
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\.backup\.ultrafco\.org$ [NC]
+RewriteRule ^(.*)$ http://backup.ultrafco.org/$1 [L,R=301]
+
+# Nếu không phải file/dir thật thì xử lý .html
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)\.html$ index.php/$1 [L,QSA]
+
+# Nếu không phải file/dir thật thì đẩy về index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php/$1 [L,QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)\.html$ index.php/$1 [L]
+
+

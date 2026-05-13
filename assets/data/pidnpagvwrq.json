@@ -1,0 +1,435 @@
+{
+    "dbrelate": false,
+    "attr": {
+        "sprintspeed": {
+            "name": "T\u1ed1c \u0111\u1ed9",
+            "value": 26
+        },
+        "acceleration": {
+            "name": "T\u0103ng t\u1ed1c",
+            "value": 26
+        },
+        "finishing": {
+            "name": "D\u1ee9t \u0111i\u1ec3m",
+            "value": 8
+        },
+        "shotpower": {
+            "name": "L\u1ef1c s\u00fat",
+            "value": 44
+        },
+        "longshots": {
+            "name": "S\u00fat xa",
+            "value": 5
+        },
+        "positioning": {
+            "name": "Ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 4
+        },
+        "volleys": {
+            "name": "V\u00f4-l\u00ea",
+            "value": 4
+        },
+        "penalties": {
+            "name": "Penalty",
+            "value": 9
+        },
+        "shortpassing": {
+            "name": "Ch.ng\u1eafn",
+            "value": 26
+        },
+        "vision": {
+            "name": "T\u1ea7m nh\u00ecn",
+            "value": 26
+        },
+        "crossing": {
+            "name": "T\u1ea1t b\u00f3ng",
+            "value": 9
+        },
+        "longpassing": {
+            "name": "Ch.d\u00e0i",
+            "value": 19
+        },
+        "freekickaccuracy": {
+            "name": "\u0110\u00e1 ph\u1ea1t",
+            "value": 10
+        },
+        "curve": {
+            "name": "S\u00fat xo\u00e1y",
+            "value": 10
+        },
+        "dribbling": {
+            "name": "R\u00ea b\u00f3ng",
+            "value": 5
+        },
+        "ballcontrol": {
+            "name": "Gi\u1eef b\u00f3ng",
+            "value": 19
+        },
+        "agility": {
+            "name": "Kh\u00e9o l\u00e9o",
+            "value": 26
+        },
+        "balance": {
+            "name": "Th\u0103ng b\u1eb1ng",
+            "value": 19
+        },
+        "reactions": {
+            "name": "Ph\u1ea3n \u1ee9ng",
+            "value": 55
+        },
+        "marking": {
+            "name": "K\u00e8m ng\u01b0\u1eddi",
+            "value": 8
+        },
+        "standingtackle": {
+            "name": "L\u1eafy b\u00f3ng",
+            "value": 13
+        },
+        "interceptions": {
+            "name": "C\u1eaft b\u00f3ng",
+            "value": 11
+        },
+        "headingaccuracy": {
+            "name": "\u0110\u00e1nh \u0111\u1ea7u",
+            "value": 10
+        },
+        "slidingtackle": {
+            "name": "Xo\u1ea1c b\u00f3ng",
+            "value": 8
+        },
+        "strength": {
+            "name": "S\u1ee9c m\u1ea1nh",
+            "value": 49
+        },
+        "stamina": {
+            "name": "Th\u1ec3 l\u1ef1c",
+            "value": 18
+        },
+        "aggression": {
+            "name": "Quy\u1ebft \u0111o\u00e1n",
+            "value": 18
+        },
+        "jumping": {
+            "name": "Nh\u1ea3y",
+            "value": 47
+        },
+        "composure": {
+            "name": "Binh t\u0129nh",
+            "value": 40
+        },
+        "gkdiving": {
+            "name": "TM \u0111\u1ed5 ng\u01b0\u1eddi",
+            "value": 55
+        },
+        "gkhandling": {
+            "name": "TM b\u1eaft b\u00f3ng",
+            "value": 55
+        },
+        "gkkicking": {
+            "name": "TM ph\u00e1t b\u00f3ng",
+            "value": 59
+        },
+        "gkreflexes": {
+            "name": "TM ph\u1ea3n x\u1ea1",
+            "value": 57
+        },
+        "gkpositioning": {
+            "name": "TM ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 58
+        }
+    },
+    "db": {
+        "uid": "npagvwrq",
+        "year": 300,
+        "name": "Alain Taho",
+        "name_short": "A. Taho",
+        "ovr_ori": "0",
+        "height": 193,
+        "weight": 75,
+        "birthdate": "30.4.2007",
+        "age": 18,
+        "number": 60,
+        "league_id": 31,
+        "league_name": "Italy Serie A",
+        "team_id": 131682,
+        "team_name": "Lombardia FC",
+        "team_search": "Lombardia FC \ub86c\ubc14\ub974\ub514\uc544 FC \u0e25\u0e2d\u0e21\u0e1a\u0e32\u0e23\u0e4c\u0e40\u0e14\u0e35\u0e22 \u0e40\u0e2d\u0e1f\u0e0b\u0e35 Inter Milan \u0e2d\u0e34\u0e19\u0e40\u0e15\u0e2d\u0e23\u0e4c \u0e21\u0e34\u0e25\u0e32\u0e19",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 1,
+        "nation_search": "Albania \uc54c\ubc14\ub2c8\uc544 \u963f\u5c14\u5df4\u5c3c\u4e9a \u0e41\u0e2d\u0e25\u0e40\u0e1a\u0e40\u0e19\u0e35\u0e22",
+        "pos1": "GK",
+        "pos1val": 56,
+        "foot_pref": "left",
+        "foot_weak": "3",
+        "salary": 5,
+        "salary_kr": "0",
+        "allstat": 856,
+        "workrate_def": "mid",
+        "workrate_att": "mid",
+        "skill_level": 1,
+        "liveperf": 0,
+        "liveperfamount": 0,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "2",
+        "server": "th,vn,kr,cn",
+        "data_hash": "3cb0eaad134bffcf502fe9cb1c82263a",
+        "updated_at": "2026-02-20 09:27:11",
+        "team_slug": "lombardia-fc",
+        "league_slug": "italy-serie-a",
+        "nation_name": "Albania",
+        "bodytype_name": "TB",
+        "attrgroup": {
+            "labels": [
+                "Bay ng\u01b0\u1eddi",
+                "B\u1eaft b\u00f3ng",
+                "Ph\u00e1t b\u00f3ng",
+                "Ph\u1ea3n x\u1ea1",
+                "T\u1ed1c \u0111\u1ed9",
+                "Ch\u1ecdn v\u1ecb tr\u00ed"
+            ],
+            "data": [
+                58,
+                58,
+                62,
+                60,
+                29,
+                61
+            ]
+        },
+        "season_full": "2025 LIVE",
+        "season_name": "live",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 56,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 20,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 17,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 19,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 19,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 18,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 20,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 20,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 17,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 17,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 19,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 56,
+                "rec_direction": "rec-right"
+            }
+        },
+        "post_current": "gk",
+        "reputation": "Regular Player",
+        "clubcareer": {
+            "1": {
+                "year": "2025",
+                "loan": false,
+                "teamname": "Lombardia FC",
+                "teamlink": "teamcolor=lombardia-fc",
+                "teamcolor": true
+            }
+        }
+    },
+    "pre": {
+        "uid": "npagvwrq",
+        "year": 300,
+        "name": "Alain Taho",
+        "name_short": "A. Taho",
+        "ovr_ori": "0",
+        "height": 193,
+        "weight": 75,
+        "birthdate": "30.4.2007",
+        "age": 18,
+        "number": 60,
+        "league_id": 31,
+        "league_name": "Italy Serie A",
+        "team_id": 131682,
+        "team_name": "Lombardia FC",
+        "team_search": "Lombardia FC \ub86c\ubc14\ub974\ub514\uc544 FC \u0e25\u0e2d\u0e21\u0e1a\u0e32\u0e23\u0e4c\u0e40\u0e14\u0e35\u0e22 \u0e40\u0e2d\u0e1f\u0e0b\u0e35 Inter Milan \u0e2d\u0e34\u0e19\u0e40\u0e15\u0e2d\u0e23\u0e4c \u0e21\u0e34\u0e25\u0e32\u0e19",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 1,
+        "nation_search": "Albania \uc54c\ubc14\ub2c8\uc544 \u963f\u5c14\u5df4\u5c3c\u4e9a \u0e41\u0e2d\u0e25\u0e40\u0e1a\u0e40\u0e19\u0e35\u0e22",
+        "pos1": "GK",
+        "foot_pref": "left",
+        "foot_weak": "3",
+        "salary": 5,
+        "salary_kr": "0",
+        "workrate_def": "mid",
+        "workrate_att": "mid",
+        "skill_level": 1,
+        "class": 1,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "2",
+        "server": "th,vn,kr,cn",
+        "data_hash": "3cb0eaad134bffcf502fe9cb1c82263a",
+        "updated_at": "2026-02-20 09:27:11",
+        "nation_slug": "albania",
+        "team_slug": "lombardia-fc",
+        "league_slug": "italy-serie-a",
+        "nation_name": "Albania",
+        "bodytype_name": "TB",
+        "attrgroup": {
+            "labels": [
+                "Bay ng\u01b0\u1eddi",
+                "B\u1eaft b\u00f3ng",
+                "Ph\u00e1t b\u00f3ng",
+                "Ph\u1ea3n x\u1ea1",
+                "T\u1ed1c \u0111\u1ed9",
+                "Ch\u1ecdn v\u1ecb tr\u00ed"
+            ],
+            "data": [
+                58,
+                58,
+                62,
+                60,
+                29,
+                61
+            ]
+        },
+        "season_full": "2025 LIVE",
+        "season_name": "live",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 56,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 20,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 17,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 19,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 19,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 18,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 20,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 20,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 17,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 17,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 19,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 56,
+                "rec_direction": "rec-right"
+            }
+        },
+        "post_current": "gk",
+        "reputation": "Regular Player",
+        "clubcareer": true
+    },
+    "meta": {
+        "title": "Alain Taho LIVE - FC Online - D\u1eef li\u1ec7u c\u1ea7u th\u1ee7 - FIFA Online 4",
+        "desc": "Alain Taho (m\u00f9a gi\u1ea3i 2025 LIVE, sinh ng\u00e0y 30 th\u00e1ng 4 n\u0103m 2007), 18 tu\u1ed5i, l\u00e0 m\u1ed9t c\u1ea7u th\u1ee7 b\u00f3ng \u0111\u00e1 ng\u01b0\u1eddi Albania hi\u1ec7n \u0111ang ch\u01a1i \u1edf v\u1ecb tr\u00ed GK cho c\u00e2u l\u1ea1c b\u1ed9 Lombardia FC thu\u1ed9c gi\u1ea3i Italy Serie A. Anh c\u00f3 chi\u1ec1u cao 193 cm, c\u00e2n n\u1eb7ng 75 kg. Trong game, Taho c\u00f3 ch\u1ec9 s\u1ed1 OVR 59, k\u1ef9 thu\u1eadt \u2605\u2606\u2606\u2606\u2606, ch\u00e2n thu\u1eadn: tr\u00e1i, ch\u00e2n kh\u00f4ng thu\u1eadn 3 v\u00e0 mang \u00e1o s\u1ed1 60.\n\nC\u00e1c ch\u1ec9 s\u1ed1 ch\u00ednh: TM ph\u00e1t b\u00f3ng 62, TM ch\u1ecdn v\u1ecb tr\u00ed 61, TM ph\u1ea3n x\u1ea1 60, TM \u0111\u1ed5 ng\u01b0\u1eddi 58, TM b\u1eaft b\u00f3ng 58, Ph\u1ea3n \u1ee9ng 58."
+    }
+}

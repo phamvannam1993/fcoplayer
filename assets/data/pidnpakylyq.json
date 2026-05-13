@@ -1,0 +1,633 @@
+{
+    "dbrelate": [
+        {
+            "uid": "nbdpyrnza",
+            "pos1": "GK",
+            "pos1val": 75,
+            "team_id": "95",
+            "team_name": "Leicester City",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "A. Begovi\u0107",
+            "pos": "GK",
+            "year": "501",
+            "skill_level": "1",
+            "attrA": 8,
+            "attrB": 75,
+            "attrC": 39,
+            "year_short": "18S"
+        },
+        {
+            "uid": "nmdbnkzr",
+            "pos1": "GK",
+            "pos1val": 68,
+            "team_id": "95",
+            "team_name": "Leicester City",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "A. Begovi\u0107",
+            "pos": "GK",
+            "year": "318",
+            "skill_level": "1",
+            "attrA": 5,
+            "attrB": 68,
+            "attrC": 32,
+            "year_short": "18"
+        },
+        {
+            "uid": "npakylyq",
+            "pos1": "GK",
+            "pos1val": 60,
+            "team_id": "95",
+            "team_name": "Leicester City",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "A. Begovi\u0107",
+            "pos": "GK",
+            "year": "300",
+            "skill_level": "1",
+            "attrA": 5,
+            "attrB": 60,
+            "attrC": 25,
+            "year_short": "LIVE"
+        }
+    ],
+    "attr": {
+        "sprintspeed": {
+            "name": "T\u1ed1c \u0111\u1ed9",
+            "value": 24
+        },
+        "acceleration": {
+            "name": "T\u0103ng t\u1ed1c",
+            "value": 22
+        },
+        "finishing": {
+            "name": "D\u1ee9t \u0111i\u1ec3m",
+            "value": 16
+        },
+        "shotpower": {
+            "name": "L\u1ef1c s\u00fat",
+            "value": 43
+        },
+        "longshots": {
+            "name": "S\u00fat xa",
+            "value": 10
+        },
+        "positioning": {
+            "name": "Ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 9
+        },
+        "volleys": {
+            "name": "V\u00f4-l\u00ea",
+            "value": 10
+        },
+        "penalties": {
+            "name": "Penalty",
+            "value": 35
+        },
+        "shortpassing": {
+            "name": "Ch.ng\u1eafn",
+            "value": 23
+        },
+        "vision": {
+            "name": "T\u1ea7m nh\u00ecn",
+            "value": 26
+        },
+        "crossing": {
+            "name": "T\u1ea1t b\u00f3ng",
+            "value": 12
+        },
+        "longpassing": {
+            "name": "Ch.d\u00e0i",
+            "value": 28
+        },
+        "freekickaccuracy": {
+            "name": "\u0110\u00e1 ph\u1ea1t",
+            "value": 13
+        },
+        "curve": {
+            "name": "S\u00fat xo\u00e1y",
+            "value": 15
+        },
+        "dribbling": {
+            "name": "R\u00ea b\u00f3ng",
+            "value": 14
+        },
+        "ballcontrol": {
+            "name": "Gi\u1eef b\u00f3ng",
+            "value": 21
+        },
+        "agility": {
+            "name": "Kh\u00e9o l\u00e9o",
+            "value": 26
+        },
+        "balance": {
+            "name": "Th\u0103ng b\u1eb1ng",
+            "value": 31
+        },
+        "reactions": {
+            "name": "Ph\u1ea3n \u1ee9ng",
+            "value": 57
+        },
+        "marking": {
+            "name": "K\u00e8m ng\u01b0\u1eddi",
+            "value": 16
+        },
+        "standingtackle": {
+            "name": "L\u1eafy b\u00f3ng",
+            "value": 9
+        },
+        "interceptions": {
+            "name": "C\u1eaft b\u00f3ng",
+            "value": 16
+        },
+        "headingaccuracy": {
+            "name": "\u0110\u00e1nh \u0111\u1ea7u",
+            "value": 10
+        },
+        "slidingtackle": {
+            "name": "Xo\u1ea1c b\u00f3ng",
+            "value": 10
+        },
+        "strength": {
+            "name": "S\u1ee9c m\u1ea1nh",
+            "value": 67
+        },
+        "stamina": {
+            "name": "Th\u1ec3 l\u1ef1c",
+            "value": 25
+        },
+        "aggression": {
+            "name": "Quy\u1ebft \u0111o\u00e1n",
+            "value": 37
+        },
+        "jumping": {
+            "name": "Nh\u1ea3y",
+            "value": 55
+        },
+        "composure": {
+            "name": "Binh t\u0129nh",
+            "value": 48
+        },
+        "gkdiving": {
+            "name": "TM \u0111\u1ed5 ng\u01b0\u1eddi",
+            "value": 62
+        },
+        "gkhandling": {
+            "name": "TM b\u1eaft b\u00f3ng",
+            "value": 62
+        },
+        "gkkicking": {
+            "name": "TM ph\u00e1t b\u00f3ng",
+            "value": 57
+        },
+        "gkreflexes": {
+            "name": "TM ph\u1ea3n x\u1ea1",
+            "value": 59
+        },
+        "gkpositioning": {
+            "name": "TM ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 64
+        }
+    },
+    "db": {
+        "uid": "npakylyq",
+        "year": 300,
+        "name": "Asmir Begovi\u0107",
+        "name_short": "A. Begovi\u0107",
+        "ovr_ori": "0",
+        "height": 199,
+        "weight": 101,
+        "birthdate": "20.6.1987",
+        "age": 38,
+        "number": 31,
+        "league_id": 14,
+        "league_name": "England Championship",
+        "team_id": 95,
+        "team_name": "Leicester City",
+        "team_search": "Leicester City \ub808\uc2a4\ud130 \uc2dc\ud2f0 \u83b1\u5207\u65af\u7279\u57ce \u0e40\u0e25\u0e2a\u0e40\u0e15\u0e2d\u0e23\u0e4c \u0e0b\u0e34\u0e15\u0e35 ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 8,
+        "nation_search": "Bosnia Herzegovina \ubcf4\uc2a4\ub2c8\uc544 \u6ce2\u65af\u5c3c\u4e9a\u548c\u9ed1\u585e\u54e5\u7ef4\u90a3 \u0e1a\u0e2d\u0e2a\u0e40\u0e19\u0e35\u0e22\u0e41\u0e25\u0e30\u0e40\u0e2e\u0e2d\u0e23\u0e4c\u0e40\u0e0b\u0e42\u0e01\u0e27\u0e35\u0e19\u0e32",
+        "pos1": "GK",
+        "pos1val": 60,
+        "foot_pref": "right",
+        "foot_weak": "2",
+        "salary": 5,
+        "salary_kr": "0",
+        "allstat": 1032,
+        "workrate_def": "mid",
+        "workrate_att": "mid",
+        "skill_level": 1,
+        "liveperf": 0,
+        "liveperfamount": 0,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "2",
+        "server": "th,vn,kr,cn",
+        "data_hash": "85c16738d61dde10dde9d17526a01246",
+        "updated_at": null,
+        "team_slug": "leicester-city",
+        "league_slug": "england-championship",
+        "nation_name": "Bosnia Herzegovina",
+        "bodytype_name": "TB",
+        "attrgroup": {
+            "labels": [
+                "Bay ng\u01b0\u1eddi",
+                "B\u1eaft b\u00f3ng",
+                "Ph\u00e1t b\u00f3ng",
+                "Ph\u1ea3n x\u1ea1",
+                "T\u1ed1c \u0111\u1ed9",
+                "Ch\u1ecdn v\u1ecb tr\u00ed"
+            ],
+            "data": [
+                65,
+                65,
+                60,
+                62,
+                26,
+                67
+            ]
+        },
+        "season_full": "2025 LIVE",
+        "season_name": "live",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 60,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 24,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 20,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 22,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 22,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 21,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 23,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 24,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 20,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 19,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 24,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 60,
+                "rec_direction": "rec-right"
+            }
+        },
+        "post_current": "gk",
+        "reputation": "Regular Player",
+        "clubcareer": {
+            "1": {
+                "year": "2024",
+                "loan": false,
+                "teamname": "Everton",
+                "teamlink": "teamcolor=everton",
+                "teamcolor": true
+            },
+            "2": {
+                "year": "2023 - 2024",
+                "loan": false,
+                "teamname": "Queens Park Rangers",
+                "teamlink": "league=england-championship&team=queens-park-rangers",
+                "teamcolor": false
+            },
+            "3": {
+                "year": "2021 - 2023",
+                "loan": false,
+                "teamname": "Everton",
+                "teamlink": "teamcolor=everton",
+                "teamcolor": true
+            },
+            "4": {
+                "year": "2020 - 2021",
+                "loan": false,
+                "teamname": "AFC Bournemouth",
+                "teamlink": "league=england-premier-league&team=afc-bournemouth",
+                "teamcolor": false
+            },
+            "5": {
+                "year": "2020 - 2020",
+                "loan": true,
+                "teamname": "Milano FC",
+                "teamlink": "teamcolor=milano-fc",
+                "teamcolor": true
+            },
+            "6": {
+                "year": "2020 - 2020",
+                "loan": false,
+                "teamname": "AFC Bournemouth",
+                "teamlink": "league=england-premier-league&team=afc-bournemouth",
+                "teamcolor": false
+            },
+            "7": {
+                "year": "2019 - 2019",
+                "loan": true,
+                "teamname": "Qaraba\u011f FK",
+                "teamlink": "league=rest-of-world&team=qarabag-fk",
+                "teamcolor": false
+            },
+            "8": {
+                "year": "2017 - 2019",
+                "loan": false,
+                "teamname": "AFC Bournemouth",
+                "teamlink": "league=england-premier-league&team=afc-bournemouth",
+                "teamcolor": false
+            },
+            "9": {
+                "year": "2015 - 2017",
+                "loan": false,
+                "teamname": "Chelsea",
+                "teamlink": "teamcolor=chelsea",
+                "teamcolor": true
+            },
+            "10": {
+                "year": "2010 - 2015",
+                "loan": false,
+                "teamname": "Stoke City",
+                "teamlink": "league=england-championship&team=stoke-city",
+                "teamcolor": false
+            },
+            "11": {
+                "year": "2009 - 2010",
+                "loan": false,
+                "teamname": "Portsmouth",
+                "teamlink": "league=england-championship&team=portsmouth",
+                "teamcolor": false
+            },
+            "12": {
+                "year": "2009 - 2009",
+                "loan": true,
+                "teamname": "Ipswich Town",
+                "teamlink": "league=england-premier-league&team=ipswich-town",
+                "teamcolor": false
+            },
+            "13": {
+                "year": "2008 - 2009",
+                "loan": false,
+                "teamname": "Portsmouth",
+                "teamlink": "league=england-championship&team=portsmouth",
+                "teamcolor": false
+            },
+            "14": {
+                "year": "2008 - 2008",
+                "loan": true,
+                "teamname": "Unregistered Club",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "15": {
+                "year": "2008 - 2008",
+                "loan": false,
+                "teamname": "Portsmouth",
+                "teamlink": "league=england-championship&team=portsmouth",
+                "teamcolor": false
+            },
+            "16": {
+                "year": "2008 - 2008",
+                "loan": true,
+                "teamname": "Unregistered Club",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "17": {
+                "year": "2007 - 2008",
+                "loan": false,
+                "teamname": "Portsmouth",
+                "teamlink": "league=england-championship&team=portsmouth",
+                "teamcolor": false
+            },
+            "18": {
+                "year": "2007 - 2007",
+                "loan": true,
+                "teamname": "AFC Bournemouth",
+                "teamlink": "league=england-premier-league&team=afc-bournemouth",
+                "teamcolor": false
+            },
+            "19": {
+                "year": "2006 - 2006",
+                "loan": true,
+                "teamname": "Unregistered Club",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "20": {
+                "year": "2005 - 2005",
+                "loan": true,
+                "teamname": "Unregistered Club",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "21": {
+                "year": "2005 - 2005",
+                "loan": false,
+                "teamname": "Portsmouth",
+                "teamlink": "league=england-championship&team=portsmouth",
+                "teamcolor": false
+            }
+        }
+    },
+    "pre": {
+        "uid": "npakylyq",
+        "year": 300,
+        "name": "Asmir Begovi\u0107",
+        "name_short": "A. Begovi\u0107",
+        "ovr_ori": "0",
+        "height": 199,
+        "weight": 101,
+        "birthdate": "20.6.1987",
+        "age": 38,
+        "number": 31,
+        "league_id": 14,
+        "league_name": "England Championship",
+        "team_id": 95,
+        "team_name": "Leicester City",
+        "team_search": "Leicester City \ub808\uc2a4\ud130 \uc2dc\ud2f0 \u83b1\u5207\u65af\u7279\u57ce \u0e40\u0e25\u0e2a\u0e40\u0e15\u0e2d\u0e23\u0e4c \u0e0b\u0e34\u0e15\u0e35 ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 8,
+        "nation_search": "Bosnia Herzegovina \ubcf4\uc2a4\ub2c8\uc544 \u6ce2\u65af\u5c3c\u4e9a\u548c\u9ed1\u585e\u54e5\u7ef4\u90a3 \u0e1a\u0e2d\u0e2a\u0e40\u0e19\u0e35\u0e22\u0e41\u0e25\u0e30\u0e40\u0e2e\u0e2d\u0e23\u0e4c\u0e40\u0e0b\u0e42\u0e01\u0e27\u0e35\u0e19\u0e32",
+        "pos1": "GK",
+        "foot_pref": "right",
+        "foot_weak": "2",
+        "salary": 5,
+        "salary_kr": "0",
+        "workrate_def": "mid",
+        "workrate_att": "mid",
+        "skill_level": 1,
+        "class": 1,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "2",
+        "server": "th,vn,kr,cn",
+        "data_hash": "85c16738d61dde10dde9d17526a01246",
+        "updated_at": null,
+        "nation_slug": "bosnia-herzegovina",
+        "team_slug": "leicester-city",
+        "league_slug": "england-championship",
+        "nation_name": "Bosnia Herzegovina",
+        "bodytype_name": "TB",
+        "attrgroup": {
+            "labels": [
+                "Bay ng\u01b0\u1eddi",
+                "B\u1eaft b\u00f3ng",
+                "Ph\u00e1t b\u00f3ng",
+                "Ph\u1ea3n x\u1ea1",
+                "T\u1ed1c \u0111\u1ed9",
+                "Ch\u1ecdn v\u1ecb tr\u00ed"
+            ],
+            "data": [
+                65,
+                65,
+                60,
+                62,
+                26,
+                67
+            ]
+        },
+        "season_full": "2025 LIVE",
+        "season_name": "live",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 60,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 24,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 20,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 22,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 22,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 21,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 23,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 24,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 20,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 19,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 24,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 60,
+                "rec_direction": "rec-right"
+            }
+        },
+        "post_current": "gk",
+        "reputation": "Regular Player",
+        "clubcareer": true
+    },
+    "meta": {
+        "title": "Asmir Begovi\u0107 LIVE - FC Online - D\u1eef li\u1ec7u c\u1ea7u th\u1ee7 - FIFA Online 4",
+        "desc": "Asmir Begovi\u0107 (m\u00f9a gi\u1ea3i 2025 LIVE, sinh ng\u00e0y 20 th\u00e1ng 6 n\u0103m 1987), 38 tu\u1ed5i, l\u00e0 m\u1ed9t c\u1ea7u th\u1ee7 b\u00f3ng \u0111\u00e1 ng\u01b0\u1eddi Bosnia Herzegovina hi\u1ec7n \u0111ang ch\u01a1i \u1edf v\u1ecb tr\u00ed GK cho c\u00e2u l\u1ea1c b\u1ed9 Leicester City thu\u1ed9c gi\u1ea3i England Championship. Anh c\u00f3 chi\u1ec1u cao 199 cm, c\u00e2n n\u1eb7ng 101 kg. Trong game, Begovi\u0107 c\u00f3 ch\u1ec9 s\u1ed1 OVR 63, k\u1ef9 thu\u1eadt \u2605\u2606\u2606\u2606\u2606, ch\u00e2n thu\u1eadn: ph\u1ea3i, ch\u00e2n kh\u00f4ng thu\u1eadn 2 v\u00e0 mang \u00e1o s\u1ed1 31.\n\nC\u00e1c ch\u1ec9 s\u1ed1 ch\u00ednh: S\u1ee9c m\u1ea1nh 70, TM ch\u1ecdn v\u1ecb tr\u00ed 67, TM \u0111\u1ed5 ng\u01b0\u1eddi 65, TM b\u1eaft b\u00f3ng 65, TM ph\u1ea3n x\u1ea1 62, TM ph\u00e1t b\u00f3ng 60."
+    }
+}

@@ -1,0 +1,540 @@
+{
+    "dbrelate": [
+        {
+            "uid": "pjrypdnp",
+            "pos1": "CM",
+            "pos2": "CDM",
+            "pos1val": 81,
+            "pos2val": 81,
+            "team_id": "113956",
+            "team_name": "Tournament Best",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Bruno",
+            "pos": "CM",
+            "year": "206",
+            "skill_level": "3",
+            "attrA": 14,
+            "attrB": 81,
+            "attrC": 71,
+            "year_short": "TB"
+        },
+        {
+            "uid": "pvyqppaga",
+            "pos1": "CM",
+            "pos2": "CDM",
+            "pos1val": 75,
+            "pos2val": 75,
+            "team_id": "483",
+            "team_name": "Villarreal CF",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Bruno",
+            "pos": "CM",
+            "year": "502",
+            "skill_level": "3",
+            "attrA": 10,
+            "attrB": 75,
+            "attrC": 39,
+            "year_short": "19A"
+        },
+        {
+            "uid": "pvymopnvn",
+            "pos1": "CM",
+            "pos2": "CDM",
+            "pos1val": 74,
+            "pos2val": 75,
+            "team_id": "483",
+            "team_name": "Villarreal CF",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Bruno",
+            "pos": "CM",
+            "year": "501",
+            "skill_level": "3",
+            "attrA": 9,
+            "attrB": 74,
+            "attrC": 51,
+            "year_short": "18S"
+        },
+        {
+            "uid": "pqyqlwgj",
+            "pos1": "CM",
+            "pos2": "CDM",
+            "pos1val": 65,
+            "pos2val": 65,
+            "team_id": "483",
+            "team_name": "Villarreal CF",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Bruno",
+            "pos": "CM",
+            "year": "319",
+            "skill_level": "3",
+            "attrA": 6,
+            "attrB": 65,
+            "attrC": 29,
+            "year_short": "19"
+        }
+    ],
+    "attr": {
+        "sprintspeed": {
+            "name": "T\u1ed1c \u0111\u1ed9",
+            "value": 40
+        },
+        "acceleration": {
+            "name": "T\u0103ng t\u1ed1c",
+            "value": 41
+        },
+        "finishing": {
+            "name": "D\u1ee9t \u0111i\u1ec3m",
+            "value": 65
+        },
+        "shotpower": {
+            "name": "L\u1ef1c s\u00fat",
+            "value": 83
+        },
+        "longshots": {
+            "name": "S\u00fat xa",
+            "value": 80
+        },
+        "positioning": {
+            "name": "Ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 70
+        },
+        "volleys": {
+            "name": "V\u00f4-l\u00ea",
+            "value": 47
+        },
+        "penalties": {
+            "name": "Penalty",
+            "value": 74
+        },
+        "shortpassing": {
+            "name": "Ch.ng\u1eafn",
+            "value": 86
+        },
+        "vision": {
+            "name": "T\u1ea7m nh\u00ecn",
+            "value": 86
+        },
+        "crossing": {
+            "name": "T\u1ea1t b\u00f3ng",
+            "value": 59
+        },
+        "longpassing": {
+            "name": "Ch.d\u00e0i",
+            "value": 85
+        },
+        "freekickaccuracy": {
+            "name": "\u0110\u00e1 ph\u1ea1t",
+            "value": 76
+        },
+        "curve": {
+            "name": "S\u00fat xo\u00e1y",
+            "value": 71
+        },
+        "dribbling": {
+            "name": "R\u00ea b\u00f3ng",
+            "value": 74
+        },
+        "ballcontrol": {
+            "name": "Gi\u1eef b\u00f3ng",
+            "value": 82
+        },
+        "agility": {
+            "name": "Kh\u00e9o l\u00e9o",
+            "value": 52
+        },
+        "balance": {
+            "name": "Th\u0103ng b\u1eb1ng",
+            "value": 58
+        },
+        "reactions": {
+            "name": "Ph\u1ea3n \u1ee9ng",
+            "value": 84
+        },
+        "marking": {
+            "name": "K\u00e8m ng\u01b0\u1eddi",
+            "value": 69
+        },
+        "standingtackle": {
+            "name": "L\u1eafy b\u00f3ng",
+            "value": 83
+        },
+        "interceptions": {
+            "name": "C\u1eaft b\u00f3ng",
+            "value": 84
+        },
+        "headingaccuracy": {
+            "name": "\u0110\u00e1nh \u0111\u1ea7u",
+            "value": 60
+        },
+        "slidingtackle": {
+            "name": "Xo\u1ea1c b\u00f3ng",
+            "value": 84
+        },
+        "strength": {
+            "name": "S\u1ee9c m\u1ea1nh",
+            "value": 76
+        },
+        "stamina": {
+            "name": "Th\u1ec3 l\u1ef1c",
+            "value": 71
+        },
+        "aggression": {
+            "name": "Quy\u1ebft \u0111o\u00e1n",
+            "value": 78
+        },
+        "jumping": {
+            "name": "Nh\u1ea3y",
+            "value": 65
+        },
+        "composure": {
+            "name": "Binh t\u0129nh",
+            "value": 85
+        },
+        "gkdiving": {
+            "name": "TM \u0111\u1ed5 ng\u01b0\u1eddi",
+            "value": 13
+        },
+        "gkhandling": {
+            "name": "TM b\u1eaft b\u00f3ng",
+            "value": 10
+        },
+        "gkkicking": {
+            "name": "TM ph\u00e1t b\u00f3ng",
+            "value": 9
+        },
+        "gkreflexes": {
+            "name": "TM ph\u1ea3n x\u1ea1",
+            "value": 8
+        },
+        "gkpositioning": {
+            "name": "TM ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 11
+        }
+    },
+    "traits": {
+        "team-player": {
+            "id": "40",
+            "name": "Team Player (Hidden)",
+            "desc": "Team Player"
+        },
+        "play-maker": {
+            "id": "18",
+            "name": "Ki\u1ebfn t\u1ea1o (AI)",
+            "desc": "T\u1eebng c\u00e1c \u0111\u01b0\u1eddng chuy\u1ec1n t\u1ea5n c\u00f4ng v\u00e0 ki\u1ebfn t\u1ea1o"
+        },
+        "dives-into-tackles": {
+            "id": "7",
+            "name": "Xo\u1ea1c b\u00f3ng (AI)",
+            "desc": "Th\u01b0\u1eddng xuy\u00ean xo\u1ea1c b\u00f3ng"
+        }
+    },
+    "db": {
+        "uid": "pjrypdnp",
+        "year": 206,
+        "name": "Bruno",
+        "name_short": "Bruno",
+        "ovr_ori": "81",
+        "height": 184,
+        "weight": 73,
+        "birthdate": "12.6.1984",
+        "age": 41,
+        "number": 21,
+        "league_id": 2028,
+        "league_name": "World League",
+        "team_id": 113956,
+        "team_name": "Tournament Best",
+        "team_search": "Tournament Best Tournament Best \u9526\u6807\u6700\u4f73  ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 45,
+        "nation_search": "Spain \uc2a4\ud398\uc778 \u897f\u73ed\u7259 \u0e2a\u0e40\u0e1b\u0e19",
+        "pos1": "CM",
+        "pos2": "CDM",
+        "pos1val": 81,
+        "pos2val": 81,
+        "foot_pref": "left",
+        "foot_weak": "3",
+        "salary": 14,
+        "salary_kr": "14",
+        "allstat": 2119,
+        "workrate_def": "high",
+        "workrate_att": "mid",
+        "skill_level": 3,
+        "liveperf": 0,
+        "liveperfamount": 0,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "4",
+        "server": "th,vn,kr,cn",
+        "data_hash": "e0f47aab9375b4ad98871e9619ae0d65",
+        "updated_at": null,
+        "team_slug": "tournament-best",
+        "league_slug": "world-league",
+        "nation_name": "Spain",
+        "bodytype_name": "TB",
+        "attrgroup": {
+            "labels": [
+                "T\u1ed1c \u0111\u1ed9",
+                "S\u00fat",
+                "Chuy\u1ec1n",
+                "R\u00ea b\u00f3ng",
+                "Ph\u00f2ng th\u1ee7",
+                "Th\u1ec3 l\u1ef1c"
+            ],
+            "data": [
+                43,
+                74,
+                82,
+                76,
+                79,
+                77
+            ]
+        },
+        "season_full": "Tournament Best",
+        "season_name": "tb",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 81,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 70,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 70,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 76,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 71,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 81,
+                "rec_direction": "rec-right"
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 81,
+                "rec_direction": "rec-right"
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 76,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 18,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "cm",
+        "reputation": "Top Class",
+        "clubcareer": {
+            "1": {
+                "year": "2006 - 2020",
+                "loan": false,
+                "teamname": "Villarreal CF",
+                "teamlink": "league=spain-la-liga&team=villarreal-cf",
+                "teamcolor": false
+            }
+        }
+    },
+    "pre": {
+        "uid": "pjrypdnp",
+        "year": 206,
+        "name": "Bruno",
+        "name_short": "Bruno",
+        "ovr_ori": "81",
+        "height": 184,
+        "weight": 73,
+        "birthdate": "12.6.1984",
+        "age": 41,
+        "number": 21,
+        "league_id": 2028,
+        "league_name": "World League",
+        "team_id": 113956,
+        "team_name": "Tournament Best",
+        "team_search": "Tournament Best Tournament Best \u9526\u6807\u6700\u4f73  ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 45,
+        "nation_search": "Spain \uc2a4\ud398\uc778 \u897f\u73ed\u7259 \u0e2a\u0e40\u0e1b\u0e19",
+        "pos1": "CM",
+        "pos2": "CDM",
+        "foot_pref": "left",
+        "foot_weak": "3",
+        "salary": 14,
+        "salary_kr": "14",
+        "workrate_def": "high",
+        "workrate_att": "mid",
+        "skill_level": 3,
+        "class": 3,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "4",
+        "server": "th,vn,kr,cn",
+        "data_hash": "e0f47aab9375b4ad98871e9619ae0d65",
+        "updated_at": null,
+        "nation_slug": "spain",
+        "team_slug": "tournament-best",
+        "league_slug": "world-league",
+        "nation_name": "Spain",
+        "bodytype_name": "TB",
+        "attrgroup": {
+            "labels": [
+                "T\u1ed1c \u0111\u1ed9",
+                "S\u00fat",
+                "Chuy\u1ec1n",
+                "R\u00ea b\u00f3ng",
+                "Ph\u00f2ng th\u1ee7",
+                "Th\u1ec3 l\u1ef1c"
+            ],
+            "data": [
+                43,
+                74,
+                82,
+                76,
+                79,
+                77
+            ]
+        },
+        "season_full": "Tournament Best",
+        "season_name": "tb",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 81,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 70,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 70,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 76,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 71,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 81,
+                "rec_direction": "rec-right"
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 81,
+                "rec_direction": "rec-right"
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 76,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 18,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "cm",
+        "reputation": "Top Class",
+        "clubcareer": true
+    },
+    "meta": {
+        "title": "Bruno TB - FC Online - D\u1eef li\u1ec7u c\u1ea7u th\u1ee7 - FIFA Online 4",
+        "desc": "Bruno Soriano Llido (m\u00f9a gi\u1ea3i Tournament Best, sinh ng\u00e0y 12 th\u00e1ng 6 n\u0103m 1984), 41 tu\u1ed5i, l\u00e0 m\u1ed9t c\u1ea7u th\u1ee7 b\u00f3ng \u0111\u00e1 ng\u01b0\u1eddi Spain hi\u1ec7n \u0111ang ch\u01a1i \u1edf v\u1ecb tr\u00ed CM cho c\u00e2u l\u1ea1c b\u1ed9 Tournament Best thu\u1ed9c gi\u1ea3i World League. Anh c\u00f3 chi\u1ec1u cao 184 cm, c\u00e2n n\u1eb7ng 73 kg. Trong game, Bruno c\u00f3 ch\u1ec9 s\u1ed1 OVR 84, k\u1ef9 thu\u1eadt \u2605\u2605\u2605\u2606\u2606, ch\u00e2n thu\u1eadn: tr\u00e1i, ch\u00e2n kh\u00f4ng thu\u1eadn 3 v\u00e0 mang \u00e1o s\u1ed1 21.\n\nC\u00e1c ch\u1ec9 s\u1ed1 ch\u00ednh: Ch.ng\u1eafn 89, T\u1ea7m nh\u00ecn 89, Binh t\u0129nh 88, Ch.d\u00e0i 88, Ph\u1ea3n \u1ee9ng 87, Xo\u1ea1c b\u00f3ng 87."
+    }
+}

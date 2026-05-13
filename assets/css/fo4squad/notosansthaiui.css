@@ -1,0 +1,52 @@
+@font-face {
+    font-family: 'Noto Sans Thai UI';
+    src: url('subset-NotoSansThaiUI-Medium.eot');
+    src: local('Noto Sans Thai UI Medium'), local('NotoSansThaiUI-Medium'),
+        url('subset-NotoSansThaiUI-Medium.eot?#iefix') format('embedded-opentype'),
+        url('subset-NotoSansThaiUI-Medium.woff2') format('woff2'),
+        url('subset-NotoSansThaiUI-Medium.woff') format('woff'),
+        url('subset-NotoSansThaiUI-Medium.ttf') format('truetype'),
+        url('subset-NotoSansThaiUI-Medium.svg#NotoSansThaiUI-Medium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Noto Sans Thai UI';
+    src: url('subset-NotoSansThaiUI-Bold.eot');
+    src: local('Noto Sans Thai UI Bold'), local('NotoSansThaiUI-Bold'),
+        url('subset-NotoSansThaiUI-Bold.eot?#iefix') format('embedded-opentype'),
+        url('subset-NotoSansThaiUI-Bold.woff2') format('woff2'),
+        url('subset-NotoSansThaiUI-Bold.woff') format('woff'),
+        url('subset-NotoSansThaiUI-Bold.ttf') format('truetype'),
+        url('subset-NotoSansThaiUI-Bold.svg#NotoSansThaiUI-Bold') format('svg');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Noto Sans Thai UI';
+    src: url('subset-NotoSansThaiUI-Regular.eot');
+    src: local('Noto Sans Thai UI Regular'), local('NotoSansThaiUI-Regular'),
+        url('subset-NotoSansThaiUI-Regular.eot?#iefix') format('embedded-opentype'),
+        url('subset-NotoSansThaiUI-Regular.woff2') format('woff2'),
+        url('subset-NotoSansThaiUI-Regular.woff') format('woff'),
+        url('subset-NotoSansThaiUI-Regular.ttf') format('truetype'),
+        url('subset-NotoSansThaiUI-Regular.svg#NotoSansThaiUI-Regular') format('svg');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Noto Sans Thai UI';
+    src: url('subset-NotoSansThaiUI-SemiBold.eot');
+    src: local('Noto Sans Thai UI SemiBold'), local('NotoSansThaiUI-SemiBold'),
+        url('subset-NotoSansThaiUI-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('subset-NotoSansThaiUI-SemiBold.woff2') format('woff2'),
+        url('subset-NotoSansThaiUI-SemiBold.woff') format('woff'),
+        url('subset-NotoSansThaiUI-SemiBold.ttf') format('truetype'),
+        url('subset-NotoSansThaiUI-SemiBold.svg#NotoSansThaiUI-SemiBold') format('svg');
+    font-weight: 600;
+    font-style: normal;
+}
+

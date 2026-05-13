@@ -1,0 +1,628 @@
+{
+    "dbrelate": [
+        {
+            "uid": "kgnnojjyr",
+            "pos1": "LM",
+            "pos2": "LW",
+            "pos3": "CAM",
+            "pos1val": 113,
+            "pos2val": 113,
+            "pos3val": 112,
+            "team_id": "10",
+            "team_name": "Manchester City",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Savinho",
+            "pos": "LM",
+            "year": "820",
+            "skill_level": "4",
+            "attrA": 28,
+            "attrB": 113,
+            "attrC": 110,
+            "year_short": "24TS"
+        },
+        {
+            "uid": "kjvqnkzmv",
+            "pos1": "LW",
+            "pos2": "RW",
+            "pos1val": 109,
+            "pos2val": 109,
+            "team_id": "10",
+            "team_name": "Manchester City",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Savinho",
+            "pos": "LW",
+            "year": "836",
+            "skill_level": "4",
+            "attrA": 26,
+            "attrB": 109,
+            "attrC": 107,
+            "year_short": "WB"
+        },
+        {
+            "uid": "kjvrroobn",
+            "pos1": "RW",
+            "pos2": "LW",
+            "pos1val": 108,
+            "pos2val": 108,
+            "team_id": "10",
+            "team_name": "Manchester City",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Savinho",
+            "pos": "RW",
+            "year": "834",
+            "skill_level": "4",
+            "attrA": 26,
+            "attrB": 108,
+            "attrC": 102,
+            "year_short": "24UCL"
+        },
+        {
+            "uid": "kjgpgjkwq",
+            "pos1": "LW",
+            "pos2": "RW",
+            "pos1val": 106,
+            "pos2val": 106,
+            "team_id": "10",
+            "team_name": "Manchester City",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Savinho",
+            "pos": "LW",
+            "year": "856",
+            "skill_level": "4",
+            "attrA": 25,
+            "attrB": 106,
+            "attrC": 103,
+            "year_short": "25UCL"
+        },
+        {
+            "uid": "kgmdydnqg",
+            "pos1": "LW",
+            "pos2": "LM",
+            "pos1val": 93,
+            "pos2val": 92,
+            "team_id": "10",
+            "team_name": "Manchester City",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Savinho",
+            "pos": "LW",
+            "year": "515",
+            "skill_level": "4",
+            "attrA": 18,
+            "attrB": 93,
+            "attrC": 85,
+            "year_short": "24PL"
+        },
+        {
+            "uid": "koapjpnm",
+            "pos1": "RW",
+            "pos2": "LW",
+            "pos1val": 72,
+            "pos2val": 72,
+            "team_id": "10",
+            "team_name": "Manchester City",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Savinho",
+            "pos": "RW",
+            "year": "300",
+            "skill_level": "4",
+            "attrA": 9,
+            "attrB": 72,
+            "attrC": 64,
+            "year_short": "LIVE"
+        }
+    ],
+    "attr": {
+        "sprintspeed": {
+            "name": "T\u1ed1c \u0111\u1ed9",
+            "value": 111
+        },
+        "acceleration": {
+            "name": "T\u0103ng t\u1ed1c",
+            "value": 113
+        },
+        "finishing": {
+            "name": "D\u1ee9t \u0111i\u1ec3m",
+            "value": 103
+        },
+        "shotpower": {
+            "name": "L\u1ef1c s\u00fat",
+            "value": 99
+        },
+        "longshots": {
+            "name": "S\u00fat xa",
+            "value": 100
+        },
+        "positioning": {
+            "name": "Ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 109
+        },
+        "volleys": {
+            "name": "V\u00f4-l\u00ea",
+            "value": 95
+        },
+        "penalties": {
+            "name": "Penalty",
+            "value": 91
+        },
+        "shortpassing": {
+            "name": "Ch.ng\u1eafn",
+            "value": 107
+        },
+        "vision": {
+            "name": "T\u1ea7m nh\u00ecn",
+            "value": 108
+        },
+        "crossing": {
+            "name": "T\u1ea1t b\u00f3ng",
+            "value": 110
+        },
+        "longpassing": {
+            "name": "Ch.d\u00e0i",
+            "value": 92
+        },
+        "freekickaccuracy": {
+            "name": "\u0110\u00e1 ph\u1ea1t",
+            "value": 85
+        },
+        "curve": {
+            "name": "S\u00fat xo\u00e1y",
+            "value": 108
+        },
+        "dribbling": {
+            "name": "R\u00ea b\u00f3ng",
+            "value": 112
+        },
+        "ballcontrol": {
+            "name": "Gi\u1eef b\u00f3ng",
+            "value": 109
+        },
+        "agility": {
+            "name": "Kh\u00e9o l\u00e9o",
+            "value": 111
+        },
+        "balance": {
+            "name": "Th\u0103ng b\u1eb1ng",
+            "value": 101
+        },
+        "reactions": {
+            "name": "Ph\u1ea3n \u1ee9ng",
+            "value": 106
+        },
+        "marking": {
+            "name": "K\u00e8m ng\u01b0\u1eddi",
+            "value": 52
+        },
+        "standingtackle": {
+            "name": "L\u1eafy b\u00f3ng",
+            "value": 58
+        },
+        "interceptions": {
+            "name": "C\u1eaft b\u00f3ng",
+            "value": 55
+        },
+        "headingaccuracy": {
+            "name": "\u0110\u00e1nh \u0111\u1ea7u",
+            "value": 80
+        },
+        "slidingtackle": {
+            "name": "Xo\u1ea1c b\u00f3ng",
+            "value": 58
+        },
+        "strength": {
+            "name": "S\u1ee9c m\u1ea1nh",
+            "value": 90
+        },
+        "stamina": {
+            "name": "Th\u1ec3 l\u1ef1c",
+            "value": 102
+        },
+        "aggression": {
+            "name": "Quy\u1ebft \u0111o\u00e1n",
+            "value": 91
+        },
+        "jumping": {
+            "name": "Nh\u1ea3y",
+            "value": 89
+        },
+        "composure": {
+            "name": "Binh t\u0129nh",
+            "value": 105
+        },
+        "gkdiving": {
+            "name": "TM \u0111\u1ed5 ng\u01b0\u1eddi",
+            "value": 19
+        },
+        "gkhandling": {
+            "name": "TM b\u1eaft b\u00f3ng",
+            "value": 22
+        },
+        "gkkicking": {
+            "name": "TM ph\u00e1t b\u00f3ng",
+            "value": 18
+        },
+        "gkreflexes": {
+            "name": "TM ph\u1ea3n x\u1ea1",
+            "value": 22
+        },
+        "gkpositioning": {
+            "name": "TM ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 19
+        }
+    },
+    "traits": {
+        "technical-dribbler": {
+            "id": "42",
+            "name": "Qua ng\u01b0\u1eddi (AI)",
+            "desc": "K\u1ef9 thu\u1eadt c\u00e1 nh\u00e2n xu\u1ea5t s\u1eafc khi r\u00ea b\u00f3ng 1vs1"
+        },
+        "flair": {
+            "id": "14",
+            "name": "Tinh t\u1ebf",
+            "desc": "Kh\u1ea3 n\u0103ng th\u1ef1c .hi\u1ec7n nh\u1eefng k\u0129 n\u0103ng di\u1ec7u ngh\u1ec7"
+        }
+    },
+    "db": {
+        "uid": "kjvrroobn",
+        "year": 834,
+        "name": "Savinho",
+        "name_short": "Savinho",
+        "ovr_ori": "0",
+        "height": 176,
+        "weight": 71,
+        "birthdate": "10.4.2004",
+        "age": 21,
+        "number": 26,
+        "league_id": 13,
+        "league_name": "England Premier League",
+        "team_id": 10,
+        "team_name": "Manchester City",
+        "team_search": "Manchester City \ub9e8\uccb4\uc2a4\ud130 \uc2dc\ud2f0 \u66fc\u57ce \u0e41\u0e21\u0e19\u0e40\u0e0a\u0e2a\u0e40\u0e15\u0e2d\u0e23\u0e4c \u0e0b\u0e34\u0e15\u0e35 mcfc,city,\u0e41\u0e21\u0e19\u0e0b\u0e34\u0e15\u0e35\u0e49,\u0e40\u0e23\u0e37\u0e2d\u0e43\u0e1a\u0e2a\u0e35\u0e1f\u0e49\u0e32",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 54,
+        "nation_search": "Brazil \ube0c\ub77c\uc9c8 \u5df4\u897f \u0e1a\u0e23\u0e32\u0e0b\u0e34\u0e25",
+        "pos1": "RW",
+        "pos2": "LW",
+        "pos1val": 108,
+        "pos2val": 108,
+        "foot_pref": "left",
+        "foot_weak": "2",
+        "salary": 26,
+        "salary_kr": "0",
+        "allstat": 2850,
+        "workrate_def": "mid",
+        "workrate_att": "high",
+        "skill_level": 4,
+        "liveperf": 0,
+        "liveperfamount": 0,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "6",
+        "server": "th,vn,kr,cn",
+        "data_hash": "e9056d5464bb06fd8c4eabe54b5047c7",
+        "updated_at": null,
+        "team_slug": "manchester-city",
+        "league_slug": "england-premier-league",
+        "nation_name": "Brazil",
+        "bodytype_name": "Nh\u1ecf",
+        "attrgroup": {
+            "labels": [
+                "T\u1ed1c \u0111\u1ed9",
+                "S\u00fat",
+                "Chuy\u1ec1n",
+                "R\u00ea b\u00f3ng",
+                "Ph\u00f2ng th\u1ee7",
+                "Th\u1ec3 l\u1ef1c"
+            ],
+            "data": [
+                114,
+                103,
+                107,
+                113,
+                60,
+                96
+            ]
+        },
+        "season_full": "24-25 UEFA Champions League",
+        "season_name": "24ucl",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 108,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 102,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 108,
+                "rec_direction": "rec-right"
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 107,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 107,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 107,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 100,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 83,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 88,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 83,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 29,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "rw",
+        "reputation": "Top Class",
+        "clubcareer": {
+            "1": {
+                "year": "2024",
+                "loan": false,
+                "teamname": "Manchester City",
+                "teamlink": "teamcolor=manchester-city",
+                "teamcolor": true
+            },
+            "2": {
+                "year": "2024 - 2024",
+                "loan": false,
+                "teamname": "ESTAC Troyes",
+                "teamlink": "league=france-ligue-2&team=estac-troyes",
+                "teamcolor": false
+            },
+            "3": {
+                "year": "2023 - 2024",
+                "loan": true,
+                "teamname": "Girona FC",
+                "teamlink": "league=spain-la-liga&team=girona-fc",
+                "teamcolor": false
+            },
+            "4": {
+                "year": "2023 - 2023",
+                "loan": false,
+                "teamname": "ESTAC Troyes",
+                "teamlink": "league=france-ligue-2&team=estac-troyes",
+                "teamcolor": false
+            },
+            "5": {
+                "year": "2022 - 2023",
+                "loan": false,
+                "teamname": "Jong PSV",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "6": {
+                "year": "2022 - 2023",
+                "loan": true,
+                "teamname": "PSV",
+                "teamlink": "teamcolor=psv",
+                "teamcolor": true
+            },
+            "7": {
+                "year": "2022 - 2022",
+                "loan": false,
+                "teamname": "ESTAC Troyes",
+                "teamlink": "league=france-ligue-2&team=estac-troyes",
+                "teamcolor": false
+            },
+            "8": {
+                "year": "2020 - 2022",
+                "loan": false,
+                "teamname": "Atl\u00e9tico Mineiro",
+                "teamlink": false,
+                "teamcolor": false
+            }
+        }
+    },
+    "pre": {
+        "uid": "kjvrroobn",
+        "year": 834,
+        "name": "Savinho",
+        "name_short": "Savinho",
+        "ovr_ori": "0",
+        "height": 176,
+        "weight": 71,
+        "birthdate": "10.4.2004",
+        "age": 21,
+        "number": 26,
+        "league_id": 13,
+        "league_name": "England Premier League",
+        "team_id": 10,
+        "team_name": "Manchester City",
+        "team_search": "Manchester City \ub9e8\uccb4\uc2a4\ud130 \uc2dc\ud2f0 \u66fc\u57ce \u0e41\u0e21\u0e19\u0e40\u0e0a\u0e2a\u0e40\u0e15\u0e2d\u0e23\u0e4c \u0e0b\u0e34\u0e15\u0e35 mcfc,city,\u0e41\u0e21\u0e19\u0e0b\u0e34\u0e15\u0e35\u0e49,\u0e40\u0e23\u0e37\u0e2d\u0e43\u0e1a\u0e2a\u0e35\u0e1f\u0e49\u0e32",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 54,
+        "nation_search": "Brazil \ube0c\ub77c\uc9c8 \u5df4\u897f \u0e1a\u0e23\u0e32\u0e0b\u0e34\u0e25",
+        "pos1": "RW",
+        "pos2": "LW",
+        "foot_pref": "left",
+        "foot_weak": "2",
+        "salary": 26,
+        "salary_kr": "0",
+        "workrate_def": "mid",
+        "workrate_att": "high",
+        "skill_level": 4,
+        "class": 3,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "6",
+        "server": "th,vn,kr,cn",
+        "data_hash": "e9056d5464bb06fd8c4eabe54b5047c7",
+        "updated_at": null,
+        "nation_slug": "brazil",
+        "team_slug": "manchester-city",
+        "league_slug": "england-premier-league",
+        "nation_name": "Brazil",
+        "bodytype_name": "Nh\u1ecf",
+        "attrgroup": {
+            "labels": [
+                "T\u1ed1c \u0111\u1ed9",
+                "S\u00fat",
+                "Chuy\u1ec1n",
+                "R\u00ea b\u00f3ng",
+                "Ph\u00f2ng th\u1ee7",
+                "Th\u1ec3 l\u1ef1c"
+            ],
+            "data": [
+                114,
+                103,
+                107,
+                113,
+                60,
+                96
+            ]
+        },
+        "season_full": "24-25 UEFA Champions League",
+        "season_name": "24ucl",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 108,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 102,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 108,
+                "rec_direction": "rec-right"
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 107,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 107,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 107,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 100,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 83,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 88,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 83,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 29,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "rw",
+        "reputation": "Top Class",
+        "clubcareer": true
+    },
+    "meta": {
+        "title": "Savinho 24UCL - FC Online - D\u1eef li\u1ec7u c\u1ea7u th\u1ee7 - FIFA Online 4",
+        "desc": "S\u00e1vio Moreira de Oliveira (m\u00f9a gi\u1ea3i 24-25 UEFA Champions League, sinh ng\u00e0y 10 th\u00e1ng 4 n\u0103m 2004), 21 tu\u1ed5i, l\u00e0 m\u1ed9t c\u1ea7u th\u1ee7 b\u00f3ng \u0111\u00e1 ng\u01b0\u1eddi Brazil hi\u1ec7n \u0111ang ch\u01a1i \u1edf v\u1ecb tr\u00ed RW cho c\u00e2u l\u1ea1c b\u1ed9 Manchester City thu\u1ed9c gi\u1ea3i England Premier League. Anh c\u00f3 chi\u1ec1u cao 176 cm, c\u00e2n n\u1eb7ng 71 kg. Trong game, Savinho c\u00f3 ch\u1ec9 s\u1ed1 OVR 111, k\u1ef9 thu\u1eadt \u2605\u2605\u2605\u2605\u2606, ch\u00e2n thu\u1eadn: tr\u00e1i, ch\u00e2n kh\u00f4ng thu\u1eadn 2 v\u00e0 mang \u00e1o s\u1ed1 26.\n\nC\u00e1c ch\u1ec9 s\u1ed1 ch\u00ednh: T\u0103ng t\u1ed1c 116, R\u00ea b\u00f3ng 115, Kh\u00e9o l\u00e9o 114, T\u1ed1c \u0111\u1ed9 114, T\u1ea1t b\u00f3ng 113, Gi\u1eef b\u00f3ng 112."
+    }
+}

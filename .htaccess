@@ -1,0 +1,31 @@
+RewriteEngine On
+
+# --- CHUYỂN TỪ HTTP -> HTTPS ---
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# --- CHUYỂN TỪ WWW -> NON-WWW ---
+RewriteCond %{HTTP_HOST} ^www\.fcoplayers\.com$ [NC]
+RewriteRule ^(.*)$ https://fcoplayers.com/$1 [L,R=301]
+
+# Nếu truy cập có www
+RewriteCond %{HTTP_HOST} ^www\.fcoplayers\.com [NC]
+# Chuyển hướng sang không www
+RewriteRule ^(.*)$ https://fcoplayers.com/$1 [L,R=301]
+# --- CODEIGNITER URL REWRITE ---
+
+# Nếu không phải file hoặc thư mục thật thì xử lý .html trước
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)\.html$ index.php/$1 [L,QSA]
+
+# Nếu vẫn không phải file thật (xử lý route CI)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php/$1 [L,QSA]
+
+# --- CHUYỂN HƯỚNG 301 TỪ CÓ / SANG KHÔNG CÓ / ---
+# Nếu yêu cầu không phải là thư mục thật
+RewriteCond %{REQUEST_FILENAME} !-d
+# Và URL có dấu gạch chéo ở cuối
+RewriteRule ^(.*)/$ https://fcoplayers.com/$1 [L,R=301]

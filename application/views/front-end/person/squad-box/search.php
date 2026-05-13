@@ -1,0 +1,202 @@
+<section class="team-section">
+    <div class="container-team">
+        <header class="section-header">
+            <h2>Kết quả tìm kiếm cho đội hình "<?=$_GET['q']?>"</h2>
+        </header>
+
+        <div class="team-grid team-grid-1">
+            <?php foreach ($boxNew as $squad) { 
+                $url = "/squad/" . $squad['user_id'] . "-" . $squad['squad_hash'];
+                if ($squad['squad_type'] == 1) {
+                    $url = "/squad/master/" . $squad['squad_hash'];
+                } else if ($squad['squad_type'] == 3) {
+                    $url = "/squad-reviews/" . $squad['slug'] . "-" . $squad['id'];
+                }
+
+                // Ảnh banner đội hình, nếu chưa có thì dùng ảnh mặc định
+                $banner = !empty($squad['thumbnail']) ? $squad['thumbnail'] : '/assets/images/default-team-banner.png';
+
+                // Logo game/card nhỏ
+                $badge = '/assets/images/fc-badge.png';
+            ?>
+                <article class="team-card">
+                    <div class="team-card-thumb">
+                        <img src="<?= $banner ?>" alt="<?= htmlspecialchars($squad['title']) ?>" loading="lazy">
+                    </div>
+
+                    <div class="team-card-body">
+                        <div class="team-card-badge">
+                            <img src="<?= $badge ?>" alt="FC Online" loading="lazy">
+                        </div>
+
+                        <h3 class="t-title"><?= $squad['title'] ?></h3>
+
+                        <div class="team-salary-row">
+                            <span>Lương:</span>
+                            <span><?= $squad['salary'] ?>/295</span>
+                        </div>
+
+                        <div class="team-divider"></div>
+
+                        <div class="team-price">
+                            <img src="/assets/images/icon-coin.svg" alt="coin" loading="lazy">
+                            <span><?= number_format($squad['price'], 0, ',', '.') ?> BP</span>
+                        </div>
+
+                        <ul class="team-meta">
+                            <li>
+                                <img src="/assets/images/icon-eye.svg" alt="view" loading="lazy">
+                                <span><?=isset($squad['view']) ? $squad['view'] : 0 ?></span>
+                            </li>
+                            <li>
+                                <img src="/assets/images/icon-share.svg" alt="share" loading="lazy">
+                                <span><?=isset($squad['share_count']) ? $squad['share_count'] : 0 ?></span>
+                            </li>
+                            <li>
+                                <img src="/assets/images/icon-user-white.svg" alt="author" loading="lazy">
+                                <span><?= $squad['user_name'] ?></span>
+                            </li>
+                        </ul>
+
+                        <a class="team-btn" href="<?= $url ?>">Chi tiết</a>
+                    </div>
+                </article>
+            <?php } ?>
+        </div>
+    </div>
+
+    <?php if (count($boxNew) > 1) { ?>
+        <div class="load-more-wrapper">
+            <a 
+                class="btn-load-more btn-load-more-1" 
+                href="?type=1&page=2"
+                data-next-page="2"
+            >
+                Xem thêm đội hình ↓
+            </a>
+        </div>
+    <?php } ?>
+</section>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const loadMoreBtn = document.querySelector('.btn-load-more-1');
+    const teamGrid = document.querySelector('.team-grid-1');
+
+    if (!loadMoreBtn) return;
+
+    let isLoading = false;
+
+    function renderItem(squad) {
+
+        let url = "/squad/" + squad.user_id + "-" + squad.squad_hash;
+
+        if (squad.squad_type == 1) {
+            url = "/squad/master/" + squad.squad_hash;
+        } else if (squad.squad_type == 3) {
+            url = "/squad-reviews/" + squad.slug + "-" + squad.id;
+        }
+
+        const banner = squad.thumbnail 
+            ? squad.thumbnail 
+            : "/assets/images/default-team-banner.png";
+
+        const badge = "/assets/images/fc-badge.png";
+
+        return `
+        <article class="team-card">
+            <div class="team-card-thumb">
+                <img src="${banner}" alt="${escapeHtml(squad.title)}" loading="lazy">
+            </div>
+
+            <div class="team-card-body">
+                <div class="team-card-badge">
+                    <img src="${badge}" alt="FC Online" loading="lazy">
+                </div>
+
+                <h3 class="t-title">${escapeHtml(squad.title)}</h3>
+
+                <div class="team-salary-row">
+                    <span>Lương:</span>
+                    <span>${squad.salary}/295</span>
+                </div>
+
+                <div class="team-divider"></div>
+
+                <div class="team-price">
+                    <img src="/assets/images/icon-coin.svg" alt="coin">
+                    <span>${formatNumber(squad.price)} BP</span>
+                </div>
+
+                <ul class="team-meta">
+                    <li>
+                        <img src="/assets/images/icon-eye.svg">
+                        <span>${squad.view ?? 0}</span>
+                    </li>
+                    <li>
+                        <img src="/assets/images/icon-share.svg">
+                        <span>${squad.share_count ?? 0}</span>
+                    </li>
+                    <li>
+                        <img src="/assets/images/icon-user-white.svg">
+                        <span>${escapeHtml(squad.user_name)}</span>
+                    </li>
+                </ul>
+
+                <a class="team-btn" href="${url}">Chi tiết</a>
+            </div>
+        </article>
+        `;
+    }
+
+    function formatNumber(num) {
+        return Number(num).toLocaleString('vi-VN');
+    }
+
+    function escapeHtml(text) {
+        const div = document.createElement("div");
+        div.innerText = text;
+        return div.innerHTML;
+    }
+
+    async function loadMore1() {
+        const keySeach = "<?=$_GET['q']?>"
+        if (isLoading) return;
+        isLoading = true;
+
+        loadMoreBtn.innerText = "Đang tải...";
+
+        const nextPage = parseInt(loadMoreBtn.getAttribute('data-next-page'));
+
+        try {
+            const response = await fetch('/api/get-squads?type=1&q='+keySeach+'&page=' + nextPage);
+            const res = await response.json();
+
+            const html = res.data.map(item => renderItem(item)).join('');
+            teamGrid.insertAdjacentHTML('beforeend', html);
+
+            // Update page
+            if (res.data.length > 0) {
+                loadMoreBtn.setAttribute('data-next-page', nextPage + 1);
+                loadMoreBtn.setAttribute('href', '/api/get-squads?q='+keySeach+'&page=' + (parseInt(nextPage) + 1));
+                loadMoreBtn.innerText = "Xem thêm đội hình ↓";
+            } else {
+                loadMoreBtn.remove();
+            }
+
+        } catch (error) {
+            console.error(error);
+            loadMoreBtn.innerText = "Lỗi tải dữ liệu!";
+        }
+
+        isLoading = false;
+    }
+
+    // ✅ CHỈ CLICK (đã bỏ scroll)
+    loadMoreBtn.addEventListener('click', function (e) {
+        e.preventDefault();
+        loadMore1();
+    });
+
+});
+</script>

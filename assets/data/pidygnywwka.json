@@ -1,0 +1,687 @@
+{
+    "dbrelate": [
+        {
+            "uid": "ynzvvrdj",
+            "pos1": "CB",
+            "pos1val": 94,
+            "team_id": "114889",
+            "team_name": "Multi-League Champions",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Felipe",
+            "pos": "CB",
+            "year": "237",
+            "skill_level": "2",
+            "attrA": 19,
+            "attrB": 94,
+            "attrC": 87,
+            "year_short": "MC"
+        },
+        {
+            "uid": "ygwnrjwv",
+            "pos1": "CB",
+            "pos1val": 88,
+            "team_id": "14",
+            "team_name": "Nottingham Forest",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Felipe",
+            "pos": "CB",
+            "year": "215",
+            "skill_level": "2",
+            "attrA": 16,
+            "attrB": 88,
+            "attrC": 83,
+            "year_short": "19TS"
+        },
+        {
+            "uid": "ynmpnkmo",
+            "pos1": "CB",
+            "pos1val": 88,
+            "team_id": "14",
+            "team_name": "Nottingham Forest",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Felipe",
+            "pos": "CB",
+            "year": "221",
+            "skill_level": "2",
+            "attrA": 15,
+            "attrB": 88,
+            "attrC": 84,
+            "year_short": "19UCL"
+        },
+        {
+            "uid": "ylknbqgq",
+            "pos1": "CB",
+            "pos1val": 87,
+            "team_id": "14",
+            "team_name": "Nottingham Forest",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Felipe",
+            "pos": "CB",
+            "year": "242",
+            "skill_level": "2",
+            "attrA": 16,
+            "attrB": 87,
+            "attrC": 74,
+            "year_short": "20UCL"
+        },
+        {
+            "uid": "yvokwpdjy",
+            "pos1": "CB",
+            "pos1val": 86,
+            "team_id": "14",
+            "team_name": "Nottingham Forest",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Felipe",
+            "pos": "CB",
+            "year": "508",
+            "skill_level": "2",
+            "attrA": 16,
+            "attrB": 86,
+            "attrC": 73,
+            "year_short": "21PL"
+        },
+        {
+            "uid": "yvybgzqam",
+            "pos1": "CB",
+            "pos1val": 85,
+            "team_id": "14",
+            "team_name": "Nottingham Forest",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Felipe",
+            "pos": "CB",
+            "year": "506",
+            "skill_level": "2",
+            "attrA": 15,
+            "attrB": 85,
+            "attrC": 78,
+            "year_short": "20A"
+        },
+        {
+            "uid": "ylpogmyw",
+            "pos1": "CB",
+            "pos1val": 84,
+            "team_id": "14",
+            "team_name": "Nottingham Forest",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Felipe",
+            "pos": "CB",
+            "year": "260",
+            "skill_level": "2",
+            "attrA": 14,
+            "attrB": 84,
+            "attrC": 79,
+            "year_short": "21UCL"
+        },
+        {
+            "uid": "yvyzqwjrn",
+            "pos1": "CB",
+            "pos1val": 83,
+            "team_id": "14",
+            "team_name": "Nottingham Forest",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Felipe",
+            "pos": "CB",
+            "year": "503",
+            "skill_level": "2",
+            "attrA": 15,
+            "attrB": 83,
+            "attrC": 80,
+            "year_short": "19S"
+        },
+        {
+            "uid": "yvyprbygk",
+            "pos1": "CB",
+            "pos1val": 81,
+            "team_id": "14",
+            "team_name": "Nottingham Forest",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Felipe",
+            "pos": "CB",
+            "year": "502",
+            "skill_level": "2",
+            "attrA": 14,
+            "attrB": 81,
+            "attrC": 79,
+            "year_short": "19A"
+        },
+        {
+            "uid": "ygnywwka",
+            "pos1": "CB",
+            "pos1val": 80,
+            "team_id": "113956",
+            "team_name": "Tournament Best",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Felipe",
+            "pos": "CB",
+            "year": "206",
+            "skill_level": "2",
+            "attrA": 13,
+            "attrB": 80,
+            "attrC": 76,
+            "year_short": "TB"
+        },
+        {
+            "uid": "ypqlpoao",
+            "pos1": "CB",
+            "pos1val": 68,
+            "team_id": "14",
+            "team_name": "Nottingham Forest",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Felipe",
+            "pos": "CB",
+            "year": "323",
+            "skill_level": "2",
+            "attrA": 7,
+            "attrB": 68,
+            "attrC": 55,
+            "year_short": "23"
+        }
+    ],
+    "attr": {
+        "sprintspeed": {
+            "name": "\u901f\u5ea6",
+            "value": 65
+        },
+        "acceleration": {
+            "name": "\u52a0\u901f",
+            "value": 58
+        },
+        "finishing": {
+            "name": "\u5c04\u672f",
+            "value": 37
+        },
+        "shotpower": {
+            "name": "\u5c04\u95e8\u529b\u91cf",
+            "value": 44
+        },
+        "longshots": {
+            "name": "\u8fdc\u5c04",
+            "value": 39
+        },
+        "positioning": {
+            "name": "\u7ad9\u4f4d",
+            "value": 32
+        },
+        "volleys": {
+            "name": "\u51cc\u7a7a\u62bd\u5c04",
+            "value": 42
+        },
+        "penalties": {
+            "name": "\u7f5a\u70b9\u7403",
+            "value": 45
+        },
+        "shortpassing": {
+            "name": "\u77ed\u4f20",
+            "value": 72
+        },
+        "vision": {
+            "name": "\u89c6\u91ce",
+            "value": 48
+        },
+        "crossing": {
+            "name": "\u4f20\u4e2d",
+            "value": 43
+        },
+        "longpassing": {
+            "name": "\u957f\u4f20",
+            "value": 67
+        },
+        "freekickaccuracy": {
+            "name": "\u4efb\u610f\u7403",
+            "value": 28
+        },
+        "curve": {
+            "name": "\u5f27\u7ebf",
+            "value": 30
+        },
+        "dribbling": {
+            "name": "\u76d8\u5e26",
+            "value": 55
+        },
+        "ballcontrol": {
+            "name": "\u63a7\u7403",
+            "value": 60
+        },
+        "agility": {
+            "name": "\u7075\u6d3b",
+            "value": 54
+        },
+        "balance": {
+            "name": "\u5e73\u8861",
+            "value": 55
+        },
+        "reactions": {
+            "name": "\u53cd\u5e94",
+            "value": 75
+        },
+        "marking": {
+            "name": "\u4eba\u76ef\u4eba",
+            "value": 81
+        },
+        "standingtackle": {
+            "name": "\u62a2\u65ad",
+            "value": 85
+        },
+        "interceptions": {
+            "name": "\u6218\u672f\u610f\u8bc6",
+            "value": 82
+        },
+        "headingaccuracy": {
+            "name": "\u5934\u7403",
+            "value": 82
+        },
+        "slidingtackle": {
+            "name": "\u94f2\u65ad",
+            "value": 79
+        },
+        "strength": {
+            "name": "\u5f3a\u58ee",
+            "value": 83
+        },
+        "stamina": {
+            "name": "\u4f53\u529b",
+            "value": 76
+        },
+        "aggression": {
+            "name": "\u4fb5\u7565\u6027",
+            "value": 90
+        },
+        "jumping": {
+            "name": "\u5f39\u8df3",
+            "value": 86
+        },
+        "composure": {
+            "name": "\u51b7\u9759",
+            "value": 73
+        },
+        "gkdiving": {
+            "name": "GK\u624b\u63a7\u7403",
+            "value": 9
+        },
+        "gkhandling": {
+            "name": "GK\u624b\u63a7\u7403",
+            "value": 11
+        },
+        "gkkicking": {
+            "name": "GK\u5927\u811a\u5f00\u7403",
+            "value": 14
+        },
+        "gkreflexes": {
+            "name": "GK\u53cd\u5e94",
+            "value": 7
+        },
+        "gkpositioning": {
+            "name": "GK\u9632\u5b88\u7ad9\u4f4d",
+            "value": 9
+        }
+    },
+    "traits": {
+        "power-header": {
+            "id": "22",
+            "name": "\u5584\u4e8e\u5934\u7403",
+            "desc": "\u5934\u7403\u653b\u95e8\u5f3a\u52b2\u6709\u529b"
+        }
+    },
+    "db": {
+        "uid": "ygnywwka",
+        "year": 206,
+        "name": "Felipe",
+        "name_short": "Felipe",
+        "ovr_ori": "80",
+        "height": 185,
+        "weight": 77,
+        "birthdate": "16.5.1989",
+        "age": 36,
+        "number": 28,
+        "league_id": 2028,
+        "league_name": "World League",
+        "team_id": 113956,
+        "team_name": "Tournament Best",
+        "team_search": "Tournament Best Tournament Best \u9526\u6807\u6700\u4f73  ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 54,
+        "nation_search": "Brazil \ube0c\ub77c\uc9c8 \u5df4\u897f \u0e1a\u0e23\u0e32\u0e0b\u0e34\u0e25",
+        "pos1": "CB",
+        "pos1val": 80,
+        "foot_pref": "right",
+        "foot_weak": "3",
+        "salary": 13,
+        "salary_kr": "13",
+        "allstat": 1816,
+        "workrate_def": "high",
+        "workrate_att": "mid",
+        "skill_level": 2,
+        "liveperf": 0,
+        "liveperfamount": 0,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "3",
+        "server": "th,vn,kr,cn",
+        "data_hash": "2c0ebc7f351a42ec1927f0ff4759086a",
+        "updated_at": null,
+        "team_slug": "tournament-best",
+        "league_slug": "world-league",
+        "nation_name": "Brazil",
+        "bodytype_name": "\u666e\u901a",
+        "attrgroup": {
+            "labels": [
+                "\u901f\u5ea6",
+                "\u5c04\u95e8",
+                "\u4f20\u7403",
+                "\u76d8\u5e26",
+                "\u9632\u5b88",
+                "\u5f3a\u58ee"
+            ],
+            "data": [
+                64,
+                42,
+                59,
+                60,
+                85,
+                85
+            ]
+        },
+        "season_full": "Tournament Best",
+        "season_name": "tb",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 80,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 54,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 53,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 53,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 55,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 56,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 62,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 75,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 70,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 72,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 80,
+                "rec_direction": "rec-right"
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 16,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "cb",
+        "reputation": "Top Class",
+        "clubcareer": {
+            "1": {
+                "year": "2023 - 2024",
+                "loan": false,
+                "teamname": "Nottingham Forest",
+                "teamlink": "league=england-premier-league&team=nottingham-forest",
+                "teamcolor": false
+            },
+            "2": {
+                "year": "2019 - 2023",
+                "loan": false,
+                "teamname": "Atl\u00e9tico de Madrid",
+                "teamlink": "teamcolor=atletico-de-madrid",
+                "teamcolor": true
+            },
+            "3": {
+                "year": "2016 - 2019",
+                "loan": false,
+                "teamname": "FC Porto",
+                "teamlink": "league=portugal-primeira-liga&team=fc-porto",
+                "teamcolor": false
+            },
+            "4": {
+                "year": "2012 - 2016",
+                "loan": false,
+                "teamname": "Corinthians",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "5": {
+                "year": "2009 - 2012",
+                "loan": false,
+                "teamname": "Uni\u00e3o Futebol Clube",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "6": {
+                "year": "2011 - 2011",
+                "loan": true,
+                "teamname": "Bragantino",
+                "teamlink": false,
+                "teamcolor": false
+            }
+        }
+    },
+    "pre": {
+        "uid": "ygnywwka",
+        "year": 206,
+        "name": "Felipe",
+        "name_short": "Felipe",
+        "ovr_ori": "80",
+        "height": 185,
+        "weight": 77,
+        "birthdate": "16.5.1989",
+        "age": 36,
+        "number": 28,
+        "league_id": 2028,
+        "league_name": "World League",
+        "team_id": 113956,
+        "team_name": "Tournament Best",
+        "team_search": "Tournament Best Tournament Best \u9526\u6807\u6700\u4f73  ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 54,
+        "nation_search": "Brazil \ube0c\ub77c\uc9c8 \u5df4\u897f \u0e1a\u0e23\u0e32\u0e0b\u0e34\u0e25",
+        "pos1": "CB",
+        "foot_pref": "right",
+        "foot_weak": "3",
+        "salary": 13,
+        "salary_kr": "13",
+        "workrate_def": "high",
+        "workrate_att": "mid",
+        "skill_level": 2,
+        "class": 3,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "3",
+        "server": "th,vn,kr,cn",
+        "data_hash": "2c0ebc7f351a42ec1927f0ff4759086a",
+        "updated_at": null,
+        "nation_slug": "brazil",
+        "team_slug": "tournament-best",
+        "league_slug": "world-league",
+        "nation_name": "Brazil",
+        "bodytype_name": "\u666e\u901a",
+        "attrgroup": {
+            "labels": [
+                "\u901f\u5ea6",
+                "\u5c04\u95e8",
+                "\u4f20\u7403",
+                "\u76d8\u5e26",
+                "\u9632\u5b88",
+                "\u5f3a\u58ee"
+            ],
+            "data": [
+                64,
+                42,
+                59,
+                60,
+                85,
+                85
+            ]
+        },
+        "season_full": "Tournament Best",
+        "season_name": "tb",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 80,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 54,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 53,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 53,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 55,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 56,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 62,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 75,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 70,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 72,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 80,
+                "rec_direction": "rec-right"
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 16,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "cb",
+        "reputation": "Top Class",
+        "clubcareer": true
+    },
+    "meta": {
+        "title": "Felipe TB - FC Online - \u7403\u5458\u6570\u636e\u5e93 - FIFA Online 4",
+        "desc": "Felipe Augusto de Almeida Monteiro\uff08Tournament Best\uff09\uff0c\u51fa\u751f\u4e8e1989\u5e745\u670816\u65e5\uff0c\u73b0\u5e7436\u5c81\uff0c\u662f\u4e00\u540d\u5df4\u897f\u804c\u4e1a\u8db3\u7403\u8fd0\u52a8\u5458\uff0c\u53f8\u804c\u4e2d\u540e\u536b\uff0c\u6548\u529b\u4e8e Tournament Best \u4ff1\u4e50\u90e8\uff08\u8054\u8d5b\uff1aWorld League\uff09\u3002\u4ed6\u7684\u603b\u8bc4(OVR)\u4e3a83\uff0c\u82b1\u5f0f\u6280\u5de7\u4e3a\u2605\u2605\u2606\u2606\u2606\u3002\u4ed6\u7684\u60ef\u7528\u811a\u662f\u53f3\u811a\uff0c\u9006\u8db3\u80fd\u529b\u4e3a 3\u3002\u5176\u8eab\u9ad8185\u5398\u7c73\uff0c\u4f53\u91cd77\u516c\u65a4\uff0c\u4f53\u578b\u666e\u901a\uff0c\u8eab\u62ab 28 \u53f7\u7403\u8863\u3002\n\n\u4ed6\u7684\u4e3b\u8981\u80fd\u529b\u503c\u5305\u62ec\uff1a\u4fb5\u7565\u6027 93\u3001\u5f39\u8df3 89\u3001\u62a2\u65ad 88\u3001\u5f3a\u58ee 86\u3001\u5934\u7403 85\u3001\u6218\u672f\u610f\u8bc6 85\u3002"
+    }
+}

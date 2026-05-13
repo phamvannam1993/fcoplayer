@@ -1,0 +1,629 @@
+{
+    "dbrelate": [
+        {
+            "uid": "rrokpdlm",
+            "pos1": "CM",
+            "pos1val": 90,
+            "team_id": "7",
+            "team_name": "Everton",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Allan",
+            "pos": "CM",
+            "year": "221",
+            "skill_level": "4",
+            "attrA": 17,
+            "attrB": 90,
+            "attrC": 102,
+            "year_short": "19UCL"
+        },
+        {
+            "uid": "rnwvbqqkr",
+            "pos1": "CM",
+            "pos2": "CDM",
+            "pos1val": 85,
+            "pos2val": 87,
+            "team_id": "7",
+            "team_name": "Everton",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Allan",
+            "pos": "CM",
+            "year": "506",
+            "skill_level": "4",
+            "attrA": 16,
+            "attrB": 85,
+            "attrC": 93,
+            "year_short": "20A"
+        },
+        {
+            "uid": "rnzyjmawl",
+            "pos1": "CDM",
+            "pos2": "CM",
+            "pos1val": 85,
+            "pos2val": 84,
+            "team_id": "7",
+            "team_name": "Everton",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Allan",
+            "pos": "CDM",
+            "year": "508",
+            "skill_level": "4",
+            "attrA": 16,
+            "attrB": 85,
+            "attrC": 94,
+            "year_short": "21PL"
+        },
+        {
+            "uid": "rnwkmarvp",
+            "pos1": "CM",
+            "pos1val": 82,
+            "team_id": "7",
+            "team_name": "Everton",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Allan",
+            "pos": "CM",
+            "year": "502",
+            "skill_level": "4",
+            "attrA": 15,
+            "attrB": 82,
+            "attrC": 92,
+            "year_short": "19A"
+        },
+        {
+            "uid": "rnwqvjyqj",
+            "pos1": "CM",
+            "pos1val": 79,
+            "team_id": "7",
+            "team_name": "Everton",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Allan",
+            "pos": "CM",
+            "year": "501",
+            "skill_level": "4",
+            "attrA": 14,
+            "attrB": 79,
+            "attrC": 91,
+            "year_short": "18S"
+        },
+        {
+            "uid": "rnwqzjbrd",
+            "pos1": "CM",
+            "pos1val": 77,
+            "team_id": "7",
+            "team_name": "Everton",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Allan",
+            "pos": "CM",
+            "year": "500",
+            "skill_level": "4",
+            "attrA": 15,
+            "attrB": 77,
+            "attrC": 90,
+            "year_short": "18A"
+        },
+        {
+            "uid": "rbrwazbq",
+            "pos1": "CM",
+            "pos1val": 75,
+            "team_id": "113956",
+            "team_name": "Tournament Best",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Allan",
+            "pos": "CM",
+            "year": "206",
+            "skill_level": "3",
+            "attrA": 12,
+            "attrB": 75,
+            "attrC": 90,
+            "year_short": "TB"
+        },
+        {
+            "uid": "rkgjqnlo",
+            "pos1": "CDM",
+            "pos2": "CM",
+            "pos1val": 69,
+            "pos2val": 67,
+            "team_id": "7",
+            "team_name": "Everton",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Allan",
+            "pos": "CDM",
+            "year": "322",
+            "skill_level": "4",
+            "attrA": 8,
+            "attrB": 69,
+            "attrC": 77,
+            "year_short": "22"
+        }
+    ],
+    "attr": {
+        "sprintspeed": {
+            "name": "Sprint Speed",
+            "value": 73
+        },
+        "acceleration": {
+            "name": "Acceleration",
+            "value": 75
+        },
+        "finishing": {
+            "name": "Finishing",
+            "value": 59
+        },
+        "shotpower": {
+            "name": "Shot Power",
+            "value": 67
+        },
+        "longshots": {
+            "name": "Long Shots",
+            "value": 59
+        },
+        "positioning": {
+            "name": "Positioning",
+            "value": 74
+        },
+        "volleys": {
+            "name": "Volleys",
+            "value": 53
+        },
+        "penalties": {
+            "name": "Penalties",
+            "value": 50
+        },
+        "shortpassing": {
+            "name": "Short Passing",
+            "value": 76
+        },
+        "vision": {
+            "name": "Vision",
+            "value": 74
+        },
+        "crossing": {
+            "name": "Crossing",
+            "value": 67
+        },
+        "longpassing": {
+            "name": "Long Passing",
+            "value": 72
+        },
+        "freekickaccuracy": {
+            "name": "Free Kick",
+            "value": 46
+        },
+        "curve": {
+            "name": "Curve",
+            "value": 62
+        },
+        "dribbling": {
+            "name": "Dribbling",
+            "value": 74
+        },
+        "ballcontrol": {
+            "name": "Ball Control",
+            "value": 75
+        },
+        "agility": {
+            "name": "Agility",
+            "value": 76
+        },
+        "balance": {
+            "name": "Balance",
+            "value": 79
+        },
+        "reactions": {
+            "name": "Reactions",
+            "value": 79
+        },
+        "marking": {
+            "name": "Marking",
+            "value": 73
+        },
+        "standingtackle": {
+            "name": "Standing Tackle",
+            "value": 80
+        },
+        "interceptions": {
+            "name": "Interceptions",
+            "value": 81
+        },
+        "headingaccuracy": {
+            "name": "Heading",
+            "value": 56
+        },
+        "slidingtackle": {
+            "name": "Sliding Tackle",
+            "value": 77
+        },
+        "strength": {
+            "name": "Strength",
+            "value": 71
+        },
+        "stamina": {
+            "name": "Stamina",
+            "value": 90
+        },
+        "aggression": {
+            "name": "Aggression",
+            "value": 82
+        },
+        "jumping": {
+            "name": "Jumping",
+            "value": 66
+        },
+        "composure": {
+            "name": "Composure",
+            "value": 74
+        },
+        "gkdiving": {
+            "name": "GK Diving",
+            "value": 13
+        },
+        "gkhandling": {
+            "name": "GK Handling",
+            "value": 13
+        },
+        "gkkicking": {
+            "name": "GK Kicking",
+            "value": 5
+        },
+        "gkreflexes": {
+            "name": "GK Reflexes",
+            "value": 8
+        },
+        "gkpositioning": {
+            "name": "GK Positioning",
+            "value": 5
+        }
+    },
+    "traits": {
+        "solid-player": {
+            "id": "5",
+            "name": "Solid Player",
+            "desc": "Not easily injured"
+        }
+    },
+    "db": {
+        "uid": "rbrwazbq",
+        "year": 206,
+        "name": "Allan",
+        "name_short": "Allan",
+        "ovr_ori": "75",
+        "height": 175,
+        "weight": 74,
+        "birthdate": "8.1.1991",
+        "age": 35,
+        "number": 5,
+        "league_id": 2028,
+        "league_name": "World League",
+        "team_id": 113956,
+        "team_name": "Tournament Best",
+        "team_search": "Tournament Best Tournament Best \u9526\u6807\u6700\u4f73  ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 54,
+        "nation_search": "Brazil \ube0c\ub77c\uc9c8 \u5df4\u897f \u0e1a\u0e23\u0e32\u0e0b\u0e34\u0e25",
+        "pos1": "CM",
+        "pos1val": 75,
+        "foot_pref": "right",
+        "foot_weak": "3",
+        "salary": 12,
+        "salary_kr": "12",
+        "allstat": 2084,
+        "workrate_def": "high",
+        "workrate_att": "mid",
+        "skill_level": 3,
+        "liveperf": 0,
+        "liveperfamount": 0,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "7",
+        "server": "th,vn,kr,cn",
+        "data_hash": "d4423de950d682608a00cddcea522904",
+        "updated_at": null,
+        "team_slug": "tournament-best",
+        "league_slug": "world-league",
+        "nation_name": "Brazil",
+        "bodytype_name": "Normal",
+        "attrgroup": {
+            "labels": [
+                "PAC",
+                "SHO",
+                "PAS",
+                "DRI",
+                "DEF",
+                "PHY"
+            ],
+            "data": [
+                76,
+                63,
+                73,
+                78,
+                78,
+                80
+            ]
+        },
+        "season_full": "Tournament Best",
+        "season_name": "tb",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 75,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 68,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 72,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 71,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 75,
+                "rec_direction": "rec-right"
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 77,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 77,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 76,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 74,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 17,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "cm",
+        "reputation": "Famous Player",
+        "clubcareer": {
+            "1": {
+                "year": "2022",
+                "loan": false,
+                "teamname": "Al-Wahda",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "2": {
+                "year": "2020 - 2022",
+                "loan": false,
+                "teamname": "Everton",
+                "teamlink": "teamcolor=everton",
+                "teamcolor": true
+            },
+            "3": {
+                "year": "2015 - 2020",
+                "loan": false,
+                "teamname": "Napoli",
+                "teamlink": "teamcolor=napoli",
+                "teamcolor": true
+            },
+            "4": {
+                "year": "2012 - 2015",
+                "loan": false,
+                "teamname": "Udinese",
+                "teamlink": "league=italy-serie-a&team=udinese",
+                "teamcolor": false
+            },
+            "5": {
+                "year": "2009 - 2012",
+                "loan": false,
+                "teamname": "Vasco da Gama",
+                "teamlink": false,
+                "teamcolor": false
+            }
+        }
+    },
+    "pre": {
+        "uid": "rbrwazbq",
+        "year": 206,
+        "name": "Allan",
+        "name_short": "Allan",
+        "ovr_ori": "75",
+        "height": 175,
+        "weight": 74,
+        "birthdate": "8.1.1991",
+        "age": 35,
+        "number": 5,
+        "league_id": 2028,
+        "league_name": "World League",
+        "team_id": 113956,
+        "team_name": "Tournament Best",
+        "team_search": "Tournament Best Tournament Best \u9526\u6807\u6700\u4f73  ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 54,
+        "nation_search": "Brazil \ube0c\ub77c\uc9c8 \u5df4\u897f \u0e1a\u0e23\u0e32\u0e0b\u0e34\u0e25",
+        "pos1": "CM",
+        "foot_pref": "right",
+        "foot_weak": "3",
+        "salary": 12,
+        "salary_kr": "12",
+        "workrate_def": "high",
+        "workrate_att": "mid",
+        "skill_level": 3,
+        "class": 2,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "7",
+        "server": "th,vn,kr,cn",
+        "data_hash": "d4423de950d682608a00cddcea522904",
+        "updated_at": null,
+        "nation_slug": "brazil",
+        "team_slug": "tournament-best",
+        "league_slug": "world-league",
+        "nation_name": "Brazil",
+        "bodytype_name": "Normal",
+        "attrgroup": {
+            "labels": [
+                "PAC",
+                "SHO",
+                "PAS",
+                "DRI",
+                "DEF",
+                "PHY"
+            ],
+            "data": [
+                76,
+                63,
+                73,
+                78,
+                78,
+                80
+            ]
+        },
+        "season_full": "Tournament Best",
+        "season_name": "tb",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 75,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 68,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 72,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 71,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 75,
+                "rec_direction": "rec-right"
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 77,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 77,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 76,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 74,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 17,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "cm",
+        "reputation": "Famous Player",
+        "clubcareer": true
+    },
+    "meta": {
+        "title": "Allan TB Player Profile - FC Online (FIFA Online 4) Stats & Info",
+        "desc": "Allan Marques Loureiro (Tournament Best), born on January 08, 1991, is a 35-year-old Brazil professional footballer who plays as a Central Midfielder for Tournament Best in the World League. With an overall rating (OVR) of 78, Allan possesses \u2605\u2605\u2605\u2606\u2606 skill moves. He is predominantly right-footed with a weak foot rating of 3. He stands 175cm tall and weighs 74kg, with a Normal body type, he wears the number 5 jersey.\n\nHis top attributes include: Stamina (93), Aggression (85), Interceptions (84), Standing Tackle (83), Balance (82), Reactions (82)."
+    }
+}

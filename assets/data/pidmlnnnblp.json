@@ -1,0 +1,502 @@
+{
+    "dbrelate": [
+        {
+            "uid": "mlnnnblp",
+            "pos1": "RB",
+            "pos2": "CB",
+            "pos1val": 76,
+            "pos2val": 77,
+            "team_id": "114379",
+            "team_name": "C.O.C",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "R. Bedoui",
+            "pos": "RB",
+            "year": "217",
+            "skill_level": "2",
+            "attrA": 11,
+            "attrB": 76,
+            "attrC": 76,
+            "year_short": "COC"
+        },
+        {
+            "uid": "mvyzdald",
+            "pos1": "CB",
+            "pos2": "RB",
+            "pos1val": 59,
+            "pos2val": 57,
+            "team_id": "113057",
+            "team_name": "Al Fayha",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "R. Bedoui",
+            "pos": "CB",
+            "year": "318",
+            "skill_level": "2",
+            "attrA": 5,
+            "attrB": 59,
+            "attrC": 58,
+            "year_short": "18"
+        }
+    ],
+    "attr": {
+        "sprintspeed": {
+            "name": "\u0e04\u0e27\u0e32\u0e21\u0e40\u0e23\u0e47\u0e27",
+            "value": 85
+        },
+        "acceleration": {
+            "name": "\u0e2a\u0e1b\u0e35\u0e14\u0e15\u0e49\u0e19",
+            "value": 80
+        },
+        "finishing": {
+            "name": "\u0e08\u0e1a\u0e2a\u0e01\u0e2d\u0e23\u0e4c",
+            "value": 31
+        },
+        "shotpower": {
+            "name": "\u0e1e\u0e25\u0e31\u0e07\u0e01\u0e32\u0e23\u0e22\u0e34\u0e07",
+            "value": 53
+        },
+        "longshots": {
+            "name": "\u0e22\u0e34\u0e07\u0e44\u0e01\u0e25",
+            "value": 42
+        },
+        "positioning": {
+            "name": "\u0e22\u0e37\u0e19\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07",
+            "value": 31
+        },
+        "volleys": {
+            "name": "\u0e27\u0e2d\u0e25\u0e40\u0e25\u0e22\u0e4c",
+            "value": 29
+        },
+        "penalties": {
+            "name": "\u0e40\u0e15\u0e30\u0e25\u0e39\u0e01\u0e42\u0e17\u0e29",
+            "value": 39
+        },
+        "shortpassing": {
+            "name": "\u0e2a\u0e48\u0e07\u0e2a\u0e31\u0e49\u0e19",
+            "value": 74
+        },
+        "vision": {
+            "name": "\u0e2d\u0e48\u0e32\u0e19\u0e40\u0e01\u0e21",
+            "value": 29
+        },
+        "crossing": {
+            "name": "\u0e40\u0e1b\u0e34\u0e14\u0e1a\u0e2d\u0e25",
+            "value": 73
+        },
+        "longpassing": {
+            "name": "\u0e2a\u0e48\u0e07\u0e44\u0e01\u0e25",
+            "value": 51
+        },
+        "freekickaccuracy": {
+            "name": "\u0e1f\u0e23\u0e35\u0e04\u0e34\u0e01",
+            "value": 41
+        },
+        "curve": {
+            "name": "\u0e22\u0e34\u0e07\u0e42\u0e04\u0e49\u0e07",
+            "value": 31
+        },
+        "dribbling": {
+            "name": "\u0e40\u0e25\u0e35\u0e49\u0e22\u0e07\u0e1a\u0e2d\u0e25",
+            "value": 57
+        },
+        "ballcontrol": {
+            "name": "\u0e04\u0e27\u0e1a\u0e04\u0e38\u0e21\u0e1a\u0e2d\u0e25",
+            "value": 73
+        },
+        "agility": {
+            "name": "\u0e04\u0e25\u0e48\u0e2d\u0e07\u0e15\u0e31\u0e27",
+            "value": 74
+        },
+        "balance": {
+            "name": "\u0e2a\u0e21\u0e14\u0e38\u0e25",
+            "value": 75
+        },
+        "reactions": {
+            "name": "\u0e1b\u0e0f\u0e34\u0e01\u0e34\u0e23\u0e34\u0e22\u0e32",
+            "value": 76
+        },
+        "marking": {
+            "name": "\u0e1b\u0e23\u0e30\u0e01\u0e1a\u0e15\u0e31\u0e27",
+            "value": 79
+        },
+        "standingtackle": {
+            "name": "\u0e40\u0e02\u0e49\u0e32\u0e1b\u0e30\u0e17\u0e30",
+            "value": 79
+        },
+        "interceptions": {
+            "name": "\u0e40\u0e02\u0e49\u0e32\u0e2a\u0e01\u0e31\u0e14",
+            "value": 77
+        },
+        "headingaccuracy": {
+            "name": "\u0e42\u0e2b\u0e21\u0e48\u0e07\u0e1a\u0e2d\u0e25",
+            "value": 72
+        },
+        "slidingtackle": {
+            "name": "\u0e2a\u0e44\u0e25\u0e14\u0e4c",
+            "value": 74
+        },
+        "strength": {
+            "name": "\u0e41\u0e02\u0e47\u0e07\u0e41\u0e01\u0e23\u0e48\u0e07",
+            "value": 81
+        },
+        "stamina": {
+            "name": "\u0e04\u0e27\u0e32\u0e21\u0e2d\u0e36\u0e14",
+            "value": 76
+        },
+        "aggression": {
+            "name": "\u0e14\u0e38\u0e14\u0e31\u0e19",
+            "value": 81
+        },
+        "jumping": {
+            "name": "\u0e01\u0e23\u0e30\u0e42\u0e14\u0e14",
+            "value": 85
+        },
+        "composure": {
+            "name": "\u0e04\u0e27\u0e1a\u0e04\u0e38\u0e21\u0e2d\u0e32\u0e23\u0e21\u0e13\u0e4c",
+            "value": 33
+        },
+        "gkdiving": {
+            "name": "GK \u0e1e\u0e38\u0e48\u0e07\u0e23\u0e31\u0e1a",
+            "value": 8
+        },
+        "gkhandling": {
+            "name": "GK \u0e23\u0e31\u0e1a\u0e1a\u0e2d\u0e25",
+            "value": 10
+        },
+        "gkkicking": {
+            "name": "GK \u0e2a\u0e48\u0e07\u0e1a\u0e2d\u0e25",
+            "value": 11
+        },
+        "gkreflexes": {
+            "name": "GK \u0e1b\u0e0f\u0e34\u0e01\u0e34\u0e23\u0e34\u0e22\u0e32",
+            "value": 6
+        },
+        "gkpositioning": {
+            "name": "GK \u0e22\u0e37\u0e19\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07",
+            "value": 11
+        }
+    },
+    "db": {
+        "uid": "mlnnnblp",
+        "year": 217,
+        "name": "Rami Bedoui",
+        "name_short": "R. Bedoui",
+        "ovr_ori": "76",
+        "height": 187,
+        "weight": 75,
+        "birthdate": "19.1.1990",
+        "age": 35,
+        "number": 66,
+        "league_id": 2028,
+        "league_name": "World League",
+        "team_id": 114379,
+        "team_name": "C.O.C",
+        "team_search": "C.O.C C.O.C C.O.C  ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 145,
+        "nation_search": "Tunisia \ud280\ub2c8\uc9c0 \u7a81\u5c3c\u65af \u0e15\u0e39\u0e19\u0e34\u0e40\u0e0b\u0e35\u0e22",
+        "pos1": "RB",
+        "pos2": "CB",
+        "pos1val": 76,
+        "pos2val": 77,
+        "foot_pref": "right",
+        "foot_weak": "3",
+        "salary": 11,
+        "salary_kr": "11",
+        "allstat": 1827,
+        "workrate_def": "mid",
+        "workrate_att": "mid",
+        "skill_level": 2,
+        "liveperf": 0,
+        "liveperfamount": 0,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "5",
+        "server": "th,vn,kr,cn",
+        "data_hash": "115c93d2cb565aa0b45626442ada5f43",
+        "updated_at": null,
+        "team_slug": "coc",
+        "league_slug": "world-league",
+        "nation_name": "Tunisia",
+        "bodytype_name": "\u0e2b\u0e19\u0e32",
+        "attrgroup": {
+            "labels": [
+                "\u0e04\u0e27\u0e32\u0e21\u0e40\u0e23\u0e47\u0e27",
+                "\u0e08\u0e1a\u0e2a\u0e01\u0e2d\u0e23\u0e4c",
+                "\u0e2a\u0e48\u0e07\u0e1a\u0e2d\u0e25",
+                "\u0e40\u0e25\u0e35\u0e49\u0e22\u0e07\u0e1a\u0e2d\u0e25",
+                "\u0e40\u0e01\u0e21\u0e23\u0e31\u0e1a",
+                "\u0e01\u0e32\u0e22\u0e20\u0e32\u0e1e"
+            ],
+            "data": [
+                85,
+                40,
+                60,
+                68,
+                80,
+                82
+            ]
+        },
+        "season_full": "Competitors of Continents",
+        "season_name": "coc",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 76,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 56,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 60,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 56,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 56,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 62,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 59,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 72,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 75,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 76,
+                "rec_direction": "rec-right"
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 77,
+                "rec_direction": "rec-right"
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 16,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "rb",
+        "reputation": "Regular Player",
+        "clubcareer": {
+            "1": {
+                "year": "2020",
+                "loan": false,
+                "teamname": "\u00c9toile Sportive du Sahel",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "2": {
+                "year": "2020 - 2020",
+                "loan": false,
+                "teamname": "Liep\u0101jas Metalurgs",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "3": {
+                "year": "2011 - 2020",
+                "loan": false,
+                "teamname": "\u00c9toile Sportive du Sahel",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "4": {
+                "year": "2019 - 2019",
+                "loan": true,
+                "teamname": "Al Fayha",
+                "teamlink": "league=saudi-arabia-pro-league&team=al-fayha",
+                "teamcolor": false
+            }
+        }
+    },
+    "pre": {
+        "uid": "mlnnnblp",
+        "year": 217,
+        "name": "Rami Bedoui",
+        "name_short": "R. Bedoui",
+        "ovr_ori": "76",
+        "height": 187,
+        "weight": 75,
+        "birthdate": "19.1.1990",
+        "age": 35,
+        "number": 66,
+        "league_id": 2028,
+        "league_name": "World League",
+        "team_id": 114379,
+        "team_name": "C.O.C",
+        "team_search": "C.O.C C.O.C C.O.C  ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 145,
+        "nation_search": "Tunisia \ud280\ub2c8\uc9c0 \u7a81\u5c3c\u65af \u0e15\u0e39\u0e19\u0e34\u0e40\u0e0b\u0e35\u0e22",
+        "pos1": "RB",
+        "pos2": "CB",
+        "foot_pref": "right",
+        "foot_weak": "3",
+        "salary": 11,
+        "salary_kr": "11",
+        "workrate_def": "mid",
+        "workrate_att": "mid",
+        "skill_level": 2,
+        "class": 1,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "5",
+        "server": "th,vn,kr,cn",
+        "data_hash": "115c93d2cb565aa0b45626442ada5f43",
+        "updated_at": null,
+        "nation_slug": "tunisia",
+        "team_slug": "coc",
+        "league_slug": "world-league",
+        "nation_name": "Tunisia",
+        "bodytype_name": "\u0e2b\u0e19\u0e32",
+        "attrgroup": {
+            "labels": [
+                "\u0e04\u0e27\u0e32\u0e21\u0e40\u0e23\u0e47\u0e27",
+                "\u0e08\u0e1a\u0e2a\u0e01\u0e2d\u0e23\u0e4c",
+                "\u0e2a\u0e48\u0e07\u0e1a\u0e2d\u0e25",
+                "\u0e40\u0e25\u0e35\u0e49\u0e22\u0e07\u0e1a\u0e2d\u0e25",
+                "\u0e40\u0e01\u0e21\u0e23\u0e31\u0e1a",
+                "\u0e01\u0e32\u0e22\u0e20\u0e32\u0e1e"
+            ],
+            "data": [
+                85,
+                40,
+                60,
+                68,
+                80,
+                82
+            ]
+        },
+        "season_full": "Competitors of Continents",
+        "season_name": "coc",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 76,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 56,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 60,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 56,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 56,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 62,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 59,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 72,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 75,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 76,
+                "rec_direction": "rec-right"
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 77,
+                "rec_direction": "rec-right"
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 16,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "rb",
+        "reputation": "Regular Player",
+        "clubcareer": true
+    },
+    "meta": {
+        "title": "Rami Bedoui COC - FC Online - \u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e19\u0e31\u0e01\u0e40\u0e15\u0e30 - FIFA Online 4",
+        "desc": "Rami Bedoui (Competitors of Continents) \u0e40\u0e01\u0e34\u0e14\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e27\u0e31\u0e19\u0e17\u0e35\u0e48 19 \u0e21\u0e01\u0e23\u0e32\u0e04\u0e21 \u0e04.\u0e28.1990, \u0e2d\u0e32\u0e22\u0e38 36 \u0e1b\u0e35, \u0e40\u0e1b\u0e47\u0e19\u0e19\u0e31\u0e01\u0e1f\u0e38\u0e15\u0e1a\u0e2d\u0e25\u0e0a\u0e32\u0e27\u0e15\u0e39\u0e19\u0e34\u0e40\u0e0b\u0e35\u0e22 \u0e40\u0e25\u0e48\u0e19\u0e43\u0e19\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e1f\u0e38\u0e25\u0e41\u0e1a\u0e47\u0e01\u0e02\u0e27\u0e32 \u0e43\u0e2b\u0e49\u0e01\u0e31\u0e1a\u0e2a\u0e42\u0e21\u0e2a\u0e23 C.O.C \u0e43\u0e19\u0e25\u0e35\u0e01 World League \u0e21\u0e35\u0e04\u0e48\u0e32\u0e1e\u0e25\u0e31\u0e07 OVR 79, \u0e2a\u0e32\u0e21\u0e32\u0e23\u0e16\u0e43\u0e0a\u0e49\u0e17\u0e31\u0e01\u0e29\u0e30\u0e44\u0e14\u0e49 \u2605\u2605\u2606\u2606\u2606 \u0e16\u0e19\u0e31\u0e14\u0e40\u0e17\u0e49\u0e32\u0e02\u0e27\u0e32 \u0e41\u0e25\u0e30\u0e43\u0e0a\u0e49\u0e40\u0e17\u0e49\u0e32\u0e02\u0e49\u0e32\u0e07\u0e17\u0e35\u0e48\u0e44\u0e21\u0e48\u0e16\u0e19\u0e31\u0e14\u0e44\u0e14\u0e49\u0e43\u0e19\u0e23\u0e30\u0e14\u0e31\u0e1a 3 \u0e2a\u0e48\u0e27\u0e19\u0e2a\u0e39\u0e07 187 \u0e40\u0e0b\u0e47\u0e19\u0e15\u0e34\u0e40\u0e21\u0e15\u0e23 \u0e19\u0e49\u0e33\u0e2b\u0e19\u0e31\u0e01 75 \u0e01\u0e34\u0e42\u0e25\u0e01\u0e23\u0e31\u0e21, \u0e23\u0e39\u0e1b\u0e23\u0e48\u0e32\u0e07\u0e2b\u0e19\u0e32 \u0e2a\u0e27\u0e21\u0e40\u0e2a\u0e37\u0e49\u0e2d\u0e2b\u0e21\u0e32\u0e22\u0e40\u0e25\u0e02 66\n\n\u0e04\u0e38\u0e13\u0e2a\u0e21\u0e1a\u0e31\u0e15\u0e34\u0e17\u0e35\u0e48\u0e42\u0e14\u0e14\u0e40\u0e14\u0e48\u0e19: \u0e01\u0e23\u0e30\u0e42\u0e14\u0e14 88, \u0e04\u0e27\u0e32\u0e21\u0e40\u0e23\u0e47\u0e27 88, \u0e14\u0e38\u0e14\u0e31\u0e19 84, \u0e41\u0e02\u0e47\u0e07\u0e41\u0e01\u0e23\u0e48\u0e07 84, \u0e2a\u0e1b\u0e35\u0e14\u0e15\u0e49\u0e19 83, \u0e1b\u0e23\u0e30\u0e01\u0e1a\u0e15\u0e31\u0e27 82"
+    }
+}

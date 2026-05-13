@@ -1,0 +1,461 @@
+{
+    "dbrelate": false,
+    "attr": {
+        "sprintspeed": {
+            "name": "T\u1ed1c \u0111\u1ed9",
+            "value": 40
+        },
+        "acceleration": {
+            "name": "T\u0103ng t\u1ed1c",
+            "value": 40
+        },
+        "finishing": {
+            "name": "D\u1ee9t \u0111i\u1ec3m",
+            "value": 9
+        },
+        "shotpower": {
+            "name": "L\u1ef1c s\u00fat",
+            "value": 48
+        },
+        "longshots": {
+            "name": "S\u00fat xa",
+            "value": 8
+        },
+        "positioning": {
+            "name": "Ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 8
+        },
+        "volleys": {
+            "name": "V\u00f4-l\u00ea",
+            "value": 8
+        },
+        "penalties": {
+            "name": "Penalty",
+            "value": 9
+        },
+        "shortpassing": {
+            "name": "Ch.ng\u1eafn",
+            "value": 40
+        },
+        "vision": {
+            "name": "T\u1ea7m nh\u00ecn",
+            "value": 44
+        },
+        "crossing": {
+            "name": "T\u1ea1t b\u00f3ng",
+            "value": 8
+        },
+        "longpassing": {
+            "name": "Ch.d\u00e0i",
+            "value": 41
+        },
+        "freekickaccuracy": {
+            "name": "\u0110\u00e1 ph\u1ea1t",
+            "value": 9
+        },
+        "curve": {
+            "name": "S\u00fat xo\u00e1y",
+            "value": 10
+        },
+        "dribbling": {
+            "name": "R\u00ea b\u00f3ng",
+            "value": 16
+        },
+        "ballcontrol": {
+            "name": "Gi\u1eef b\u00f3ng",
+            "value": 35
+        },
+        "agility": {
+            "name": "Kh\u00e9o l\u00e9o",
+            "value": 48
+        },
+        "balance": {
+            "name": "Th\u0103ng b\u1eb1ng",
+            "value": 35
+        },
+        "reactions": {
+            "name": "Ph\u1ea3n \u1ee9ng",
+            "value": 65
+        },
+        "marking": {
+            "name": "K\u00e8m ng\u01b0\u1eddi",
+            "value": 15
+        },
+        "standingtackle": {
+            "name": "L\u1eafy b\u00f3ng",
+            "value": 11
+        },
+        "interceptions": {
+            "name": "C\u1eaft b\u00f3ng",
+            "value": 11
+        },
+        "headingaccuracy": {
+            "name": "\u0110\u00e1nh \u0111\u1ea7u",
+            "value": 10
+        },
+        "slidingtackle": {
+            "name": "Xo\u1ea1c b\u00f3ng",
+            "value": 11
+        },
+        "strength": {
+            "name": "S\u1ee9c m\u1ea1nh",
+            "value": 55
+        },
+        "stamina": {
+            "name": "Th\u1ec3 l\u1ef1c",
+            "value": 31
+        },
+        "aggression": {
+            "name": "Quy\u1ebft \u0111o\u00e1n",
+            "value": 22
+        },
+        "jumping": {
+            "name": "Nh\u1ea3y",
+            "value": 56
+        },
+        "composure": {
+            "name": "Binh t\u0129nh",
+            "value": 48
+        },
+        "gkdiving": {
+            "name": "TM \u0111\u1ed5 ng\u01b0\u1eddi",
+            "value": 68
+        },
+        "gkhandling": {
+            "name": "TM b\u1eaft b\u00f3ng",
+            "value": 67
+        },
+        "gkkicking": {
+            "name": "TM ph\u00e1t b\u00f3ng",
+            "value": 64
+        },
+        "gkreflexes": {
+            "name": "TM ph\u1ea3n x\u1ea1",
+            "value": 69
+        },
+        "gkpositioning": {
+            "name": "TM ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 68
+        }
+    },
+    "traits": {
+        "gk-cautious-with-crosses": {
+            "id": "48",
+            "name": "TM l\u01b0u \u00fd t\u1ea1t b\u00f3ng",
+            "desc": "TM \u00edt lao ra khi b\u1ecb t\u1ea1t b\u00f3ng m\u00e0 gi\u1eef v\u1ecb tr\u00ed trong khung g\u1ed7"
+        },
+        "gk-long-thrower": {
+            "id": "21",
+            "name": "TM n\u00e9m xa",
+            "desc": "TM c\u00f3 kh\u1ea3 n\u0103ng n\u00e9m b\u00f3ng xa"
+        }
+    },
+    "db": {
+        "uid": "ovoqyabm",
+        "year": 300,
+        "name": "Filip J\u00f6rgensen",
+        "name_short": "F. J\u00f6rgensen",
+        "ovr_ori": "0",
+        "height": 192,
+        "weight": 85,
+        "birthdate": "16.4.2002",
+        "age": 23,
+        "number": 12,
+        "league_id": 13,
+        "league_name": "England Premier League",
+        "team_id": 5,
+        "team_name": "Chelsea",
+        "team_search": "Chelsea \uccbc\uc2dc \u5207\u5c14\u897f \u0e40\u0e0a\u0e25\u0e0b\u0e35 cfc,\u0e2a\u0e34\u0e07\u0e42\u0e15\u0e19\u0e49\u0e33\u0e40\u0e07\u0e34\u0e19",
+        "nation_squad_id": 1331,
+        "nation_squad_name": "",
+        "nation_id": 13,
+        "nation_search": "Denmark \ub374\ub9c8\ud06c \u4e39\u9ea6 \u0e40\u0e14\u0e19\u0e21\u0e32\u0e23\u0e4c\u0e01",
+        "pos1": "GK",
+        "pos1val": 67,
+        "foot_pref": "right",
+        "foot_weak": "3",
+        "salary": 5,
+        "salary_kr": "0",
+        "allstat": 1127,
+        "workrate_def": "mid",
+        "workrate_att": "mid",
+        "skill_level": 1,
+        "liveperf": 0,
+        "liveperfamount": 0,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "2",
+        "server": "th,vn,kr,cn",
+        "data_hash": "7fd54297651dd1aaf261683ad32b3ace",
+        "updated_at": null,
+        "team_slug": "chelsea",
+        "league_slug": "england-premier-league",
+        "nation_name": "Denmark",
+        "bodytype_name": "Nh\u1ecf",
+        "attrgroup": {
+            "labels": [
+                "Bay ng\u01b0\u1eddi",
+                "B\u1eaft b\u00f3ng",
+                "Ph\u00e1t b\u00f3ng",
+                "Ph\u1ea3n x\u1ea1",
+                "T\u1ed1c \u0111\u1ed9",
+                "Ch\u1ecdn v\u1ecb tr\u00ed"
+            ],
+            "data": [
+                71,
+                70,
+                67,
+                72,
+                43,
+                71
+            ]
+        },
+        "season_full": "2025 LIVE",
+        "season_name": "live",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 67,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 27,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 27,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 29,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 32,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 29,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 33,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 29,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 25,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 24,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 23,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 67,
+                "rec_direction": "rec-right"
+            }
+        },
+        "post_current": "gk",
+        "reputation": "Regular Player",
+        "clubcareer": {
+            "1": {
+                "year": "2024",
+                "loan": false,
+                "teamname": "Chelsea",
+                "teamlink": "teamcolor=chelsea",
+                "teamcolor": true
+            },
+            "2": {
+                "year": "2020 - 2024",
+                "loan": false,
+                "teamname": "Villarreal CF",
+                "teamlink": "league=spain-la-liga&team=villarreal-cf",
+                "teamcolor": false
+            },
+            "3": {
+                "year": "2020 - 2023",
+                "loan": false,
+                "teamname": "Villarreal B",
+                "teamlink": false,
+                "teamcolor": false
+            }
+        }
+    },
+    "pre": {
+        "uid": "ovoqyabm",
+        "year": 300,
+        "name": "Filip J\u00f6rgensen",
+        "name_short": "F. J\u00f6rgensen",
+        "ovr_ori": "0",
+        "height": 192,
+        "weight": 85,
+        "birthdate": "16.4.2002",
+        "age": 23,
+        "number": 12,
+        "league_id": 13,
+        "league_name": "England Premier League",
+        "team_id": 5,
+        "team_name": "Chelsea",
+        "team_search": "Chelsea \uccbc\uc2dc \u5207\u5c14\u897f \u0e40\u0e0a\u0e25\u0e0b\u0e35 cfc,\u0e2a\u0e34\u0e07\u0e42\u0e15\u0e19\u0e49\u0e33\u0e40\u0e07\u0e34\u0e19",
+        "nation_squad_id": 1331,
+        "nation_squad_name": "",
+        "nation_id": 13,
+        "nation_search": "Denmark \ub374\ub9c8\ud06c \u4e39\u9ea6 \u0e40\u0e14\u0e19\u0e21\u0e32\u0e23\u0e4c\u0e01",
+        "pos1": "GK",
+        "foot_pref": "right",
+        "foot_weak": "3",
+        "salary": 5,
+        "salary_kr": "0",
+        "workrate_def": "mid",
+        "workrate_att": "mid",
+        "skill_level": 1,
+        "class": 1,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "2",
+        "server": "th,vn,kr,cn",
+        "data_hash": "7fd54297651dd1aaf261683ad32b3ace",
+        "updated_at": null,
+        "nation_slug": "denmark",
+        "team_slug": "chelsea",
+        "league_slug": "england-premier-league",
+        "nation_name": "Denmark",
+        "bodytype_name": "Nh\u1ecf",
+        "attrgroup": {
+            "labels": [
+                "Bay ng\u01b0\u1eddi",
+                "B\u1eaft b\u00f3ng",
+                "Ph\u00e1t b\u00f3ng",
+                "Ph\u1ea3n x\u1ea1",
+                "T\u1ed1c \u0111\u1ed9",
+                "Ch\u1ecdn v\u1ecb tr\u00ed"
+            ],
+            "data": [
+                71,
+                70,
+                67,
+                72,
+                43,
+                71
+            ]
+        },
+        "season_full": "2025 LIVE",
+        "season_name": "live",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 67,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 27,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 27,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 29,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 32,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 29,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 33,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 29,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 25,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 24,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 23,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 67,
+                "rec_direction": "rec-right"
+            }
+        },
+        "post_current": "gk",
+        "reputation": "Regular Player",
+        "clubcareer": true
+    },
+    "meta": {
+        "title": "Filip J\u00f6rgensen LIVE - FC Online - D\u1eef li\u1ec7u c\u1ea7u th\u1ee7 - FIFA Online 4",
+        "desc": "Filip J\u00f6rgensen (m\u00f9a gi\u1ea3i 2025 LIVE, sinh ng\u00e0y 16 th\u00e1ng 4 n\u0103m 2002), 23 tu\u1ed5i, l\u00e0 m\u1ed9t c\u1ea7u th\u1ee7 b\u00f3ng \u0111\u00e1 ng\u01b0\u1eddi Denmark hi\u1ec7n \u0111ang ch\u01a1i \u1edf v\u1ecb tr\u00ed GK cho c\u00e2u l\u1ea1c b\u1ed9 Chelsea thu\u1ed9c gi\u1ea3i England Premier League. Anh c\u00f3 chi\u1ec1u cao 192 cm, c\u00e2n n\u1eb7ng 85 kg. Trong game, J\u00f6rgensen c\u00f3 ch\u1ec9 s\u1ed1 OVR 70, k\u1ef9 thu\u1eadt \u2605\u2606\u2606\u2606\u2606, ch\u00e2n thu\u1eadn: ph\u1ea3i, ch\u00e2n kh\u00f4ng thu\u1eadn 3 v\u00e0 mang \u00e1o s\u1ed1 12.\n\nC\u00e1c ch\u1ec9 s\u1ed1 ch\u00ednh: TM ph\u1ea3n x\u1ea1 72, TM \u0111\u1ed5 ng\u01b0\u1eddi 71, TM ch\u1ecdn v\u1ecb tr\u00ed 71, TM b\u1eaft b\u00f3ng 70, Ph\u1ea3n \u1ee9ng 68, TM ph\u00e1t b\u00f3ng 67."
+    }
+}

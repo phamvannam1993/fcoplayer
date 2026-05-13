@@ -1,0 +1,514 @@
+{
+    "dbrelate": [
+        {
+            "uid": "pjryyjwz",
+            "pos1": "CM",
+            "pos1val": 77,
+            "team_id": "113956",
+            "team_name": "Tournament Best",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Gabi",
+            "pos": "CM",
+            "year": "206",
+            "skill_level": "2",
+            "attrA": 12,
+            "attrB": 77,
+            "attrC": 74,
+            "year_short": "TB"
+        },
+        {
+            "uid": "pqkaylgy",
+            "pos1": "CM",
+            "pos1val": 70,
+            "team_id": "240",
+            "team_name": "Atl\u00e9tico de Madrid",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Gabi",
+            "pos": "CM",
+            "year": "317",
+            "skill_level": "2",
+            "attrA": 7,
+            "attrB": 70,
+            "attrC": 68,
+            "year_short": "17"
+        }
+    ],
+    "attr": {
+        "sprintspeed": {
+            "name": "T\u1ed1c \u0111\u1ed9",
+            "value": 63
+        },
+        "acceleration": {
+            "name": "T\u0103ng t\u1ed1c",
+            "value": 60
+        },
+        "finishing": {
+            "name": "D\u1ee9t \u0111i\u1ec3m",
+            "value": 65
+        },
+        "shotpower": {
+            "name": "L\u1ef1c s\u00fat",
+            "value": 79
+        },
+        "longshots": {
+            "name": "S\u00fat xa",
+            "value": 74
+        },
+        "positioning": {
+            "name": "Ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 70
+        },
+        "volleys": {
+            "name": "V\u00f4-l\u00ea",
+            "value": 62
+        },
+        "penalties": {
+            "name": "Penalty",
+            "value": 81
+        },
+        "shortpassing": {
+            "name": "Ch.ng\u1eafn",
+            "value": 82
+        },
+        "vision": {
+            "name": "T\u1ea7m nh\u00ecn",
+            "value": 77
+        },
+        "crossing": {
+            "name": "T\u1ea1t b\u00f3ng",
+            "value": 65
+        },
+        "longpassing": {
+            "name": "Ch.d\u00e0i",
+            "value": 81
+        },
+        "freekickaccuracy": {
+            "name": "\u0110\u00e1 ph\u1ea1t",
+            "value": 73
+        },
+        "curve": {
+            "name": "S\u00fat xo\u00e1y",
+            "value": 84
+        },
+        "dribbling": {
+            "name": "R\u00ea b\u00f3ng",
+            "value": 72
+        },
+        "ballcontrol": {
+            "name": "Gi\u1eef b\u00f3ng",
+            "value": 77
+        },
+        "agility": {
+            "name": "Kh\u00e9o l\u00e9o",
+            "value": 72
+        },
+        "balance": {
+            "name": "Th\u0103ng b\u1eb1ng",
+            "value": 71
+        },
+        "reactions": {
+            "name": "Ph\u1ea3n \u1ee9ng",
+            "value": 78
+        },
+        "marking": {
+            "name": "K\u00e8m ng\u01b0\u1eddi",
+            "value": 74
+        },
+        "standingtackle": {
+            "name": "L\u1eafy b\u00f3ng",
+            "value": 77
+        },
+        "interceptions": {
+            "name": "C\u1eaft b\u00f3ng",
+            "value": 80
+        },
+        "headingaccuracy": {
+            "name": "\u0110\u00e1nh \u0111\u1ea7u",
+            "value": 49
+        },
+        "slidingtackle": {
+            "name": "Xo\u1ea1c b\u00f3ng",
+            "value": 72
+        },
+        "strength": {
+            "name": "S\u1ee9c m\u1ea1nh",
+            "value": 67
+        },
+        "stamina": {
+            "name": "Th\u1ec3 l\u1ef1c",
+            "value": 74
+        },
+        "aggression": {
+            "name": "Quy\u1ebft \u0111o\u00e1n",
+            "value": 80
+        },
+        "jumping": {
+            "name": "Nh\u1ea3y",
+            "value": 58
+        },
+        "composure": {
+            "name": "Binh t\u0129nh",
+            "value": 81
+        },
+        "gkdiving": {
+            "name": "TM \u0111\u1ed5 ng\u01b0\u1eddi",
+            "value": 6
+        },
+        "gkhandling": {
+            "name": "TM b\u1eaft b\u00f3ng",
+            "value": 12
+        },
+        "gkkicking": {
+            "name": "TM ph\u00e1t b\u00f3ng",
+            "value": 10
+        },
+        "gkreflexes": {
+            "name": "TM ph\u1ea3n x\u1ea1",
+            "value": 10
+        },
+        "gkpositioning": {
+            "name": "TM ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 5
+        }
+    },
+    "traits": {
+        "finesse-free-kick": {
+            "id": "46",
+            "name": "Finesse Free Kick (Hidden)",
+            "desc": "Finesse Free Kick"
+        },
+        "long-shot-taker": {
+            "id": "16",
+            "name": "S\u00fat xa (AI)",
+            "desc": "Th\u01b0\u1eddng xuy\u00ean th\u1ef1c hi\u1ec7n nh\u1eefng c\u00fa s\u00fat t\u1eeb xa"
+        }
+    },
+    "db": {
+        "uid": "pjryyjwz",
+        "year": 206,
+        "name": "Gabi",
+        "name_short": "Gabi",
+        "ovr_ori": "77",
+        "height": 180,
+        "weight": 74,
+        "birthdate": "10.7.1983",
+        "age": 42,
+        "number": 14,
+        "league_id": 2028,
+        "league_name": "World League",
+        "team_id": 113956,
+        "team_name": "Tournament Best",
+        "team_search": "Tournament Best Tournament Best \u9526\u6807\u6700\u4f73  ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 45,
+        "nation_search": "Spain \uc2a4\ud398\uc778 \u897f\u73ed\u7259 \u0e2a\u0e40\u0e1b\u0e19",
+        "pos1": "CM",
+        "pos1val": 77,
+        "foot_pref": "right",
+        "foot_weak": "3",
+        "salary": 12,
+        "salary_kr": "12",
+        "allstat": 2141,
+        "workrate_def": "high",
+        "workrate_att": "mid",
+        "skill_level": 2,
+        "liveperf": 0,
+        "liveperfamount": 0,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "2",
+        "server": "th,vn,kr,cn",
+        "data_hash": "56498d38e19f4398ba3247ed88f6ce9f",
+        "updated_at": null,
+        "team_slug": "tournament-best",
+        "league_slug": "world-league",
+        "nation_name": "Spain",
+        "bodytype_name": "TB",
+        "attrgroup": {
+            "labels": [
+                "T\u1ed1c \u0111\u1ed9",
+                "S\u00fat",
+                "Chuy\u1ec1n",
+                "R\u00ea b\u00f3ng",
+                "Ph\u00f2ng th\u1ee7",
+                "Th\u1ec3 l\u1ef1c"
+            ],
+            "data": [
+                64,
+                73,
+                80,
+                76,
+                76,
+                73
+            ]
+        },
+        "season_full": "Tournament Best",
+        "season_name": "tb",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 77,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 69,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 71,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 72,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 74,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 72,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 77,
+                "rec_direction": "rec-right"
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 77,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 72,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 72,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 16,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "cm",
+        "reputation": "Top Class",
+        "clubcareer": {
+            "1": {
+                "year": "2018 - 2020",
+                "loan": false,
+                "teamname": "Al-Sadd",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "2": {
+                "year": "2011 - 2018",
+                "loan": false,
+                "teamname": "Atl\u00e9tico de Madrid",
+                "teamlink": "teamcolor=atletico-de-madrid",
+                "teamcolor": true
+            },
+            "3": {
+                "year": "2007 - 2011",
+                "loan": false,
+                "teamname": "Real Zaragoza",
+                "teamlink": "league=spain-la-liga-2&team=real-zaragoza",
+                "teamcolor": false
+            },
+            "4": {
+                "year": "2003 - 2007",
+                "loan": false,
+                "teamname": "Atl\u00e9tico de Madrid",
+                "teamlink": "teamcolor=atletico-de-madrid",
+                "teamcolor": true
+            },
+            "5": {
+                "year": "2004 - 2005",
+                "loan": true,
+                "teamname": "Getafe CF",
+                "teamlink": "league=spain-la-liga&team=getafe-cf",
+                "teamcolor": false
+            }
+        }
+    },
+    "pre": {
+        "uid": "pjryyjwz",
+        "year": 206,
+        "name": "Gabi",
+        "name_short": "Gabi",
+        "ovr_ori": "77",
+        "height": 180,
+        "weight": 74,
+        "birthdate": "10.7.1983",
+        "age": 42,
+        "number": 14,
+        "league_id": 2028,
+        "league_name": "World League",
+        "team_id": 113956,
+        "team_name": "Tournament Best",
+        "team_search": "Tournament Best Tournament Best \u9526\u6807\u6700\u4f73  ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 45,
+        "nation_search": "Spain \uc2a4\ud398\uc778 \u897f\u73ed\u7259 \u0e2a\u0e40\u0e1b\u0e19",
+        "pos1": "CM",
+        "foot_pref": "right",
+        "foot_weak": "3",
+        "salary": 12,
+        "salary_kr": "12",
+        "workrate_def": "high",
+        "workrate_att": "mid",
+        "skill_level": 2,
+        "class": 3,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "2",
+        "server": "th,vn,kr,cn",
+        "data_hash": "56498d38e19f4398ba3247ed88f6ce9f",
+        "updated_at": null,
+        "nation_slug": "spain",
+        "team_slug": "tournament-best",
+        "league_slug": "world-league",
+        "nation_name": "Spain",
+        "bodytype_name": "TB",
+        "attrgroup": {
+            "labels": [
+                "T\u1ed1c \u0111\u1ed9",
+                "S\u00fat",
+                "Chuy\u1ec1n",
+                "R\u00ea b\u00f3ng",
+                "Ph\u00f2ng th\u1ee7",
+                "Th\u1ec3 l\u1ef1c"
+            ],
+            "data": [
+                64,
+                73,
+                80,
+                76,
+                76,
+                73
+            ]
+        },
+        "season_full": "Tournament Best",
+        "season_name": "tb",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 77,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 69,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 71,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 72,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 74,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 72,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 77,
+                "rec_direction": "rec-right"
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 77,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 72,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 72,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 16,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "cm",
+        "reputation": "Top Class",
+        "clubcareer": true
+    },
+    "meta": {
+        "title": "Gabi TB - FC Online - D\u1eef li\u1ec7u c\u1ea7u th\u1ee7 - FIFA Online 4",
+        "desc": "Gabriel Fern\u00e1ndez Arenas (m\u00f9a gi\u1ea3i Tournament Best, sinh ng\u00e0y 10 th\u00e1ng 7 n\u0103m 1983), 42 tu\u1ed5i, l\u00e0 m\u1ed9t c\u1ea7u th\u1ee7 b\u00f3ng \u0111\u00e1 ng\u01b0\u1eddi Spain hi\u1ec7n \u0111ang ch\u01a1i \u1edf v\u1ecb tr\u00ed CM cho c\u00e2u l\u1ea1c b\u1ed9 Tournament Best thu\u1ed9c gi\u1ea3i World League. Anh c\u00f3 chi\u1ec1u cao 180 cm, c\u00e2n n\u1eb7ng 74 kg. Trong game, Gabi c\u00f3 ch\u1ec9 s\u1ed1 OVR 80, k\u1ef9 thu\u1eadt \u2605\u2605\u2606\u2606\u2606, ch\u00e2n thu\u1eadn: ph\u1ea3i, ch\u00e2n kh\u00f4ng thu\u1eadn 3 v\u00e0 mang \u00e1o s\u1ed1 14.\n\nC\u00e1c ch\u1ec9 s\u1ed1 ch\u00ednh: S\u00fat xo\u00e1y 87, Ch.ng\u1eafn 85, Binh t\u0129nh 84, Ch.d\u00e0i 84, Penalty 84, Quy\u1ebft \u0111o\u00e1n 83."
+    }
+}

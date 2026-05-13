@@ -1,0 +1,3711 @@
+.foattrcolor0 {
+    color: #6b6e76
+}
+
+.foattrcolor1 {
+    color: #9ea6b2
+}
+
+.foattrcolor2 {
+    color: #deded8
+}
+
+.foattrcolor3 {
+    color: #2194d6
+}
+
+.foattrcolor4 {
+    color: #175dde
+}
+
+.foattrcolor5 {
+    color: #6e3bff
+}
+
+.foattrcolor6 {
+    color: #b33bff
+}
+
+.foattrcolor7 {
+    color: #cf13c0
+}
+
+.foattrcolor8 {
+    color: #dc0000
+}
+
+.foattrcolor9 {
+    color: #c99b00
+}
+
+.foattrcolor10 {
+    color: #ffa800
+}
+
+.foattrcolor11 {
+    color: #11caaa
+}
+
+.hide {
+    display: none !important;
+    visibility: hidden
+}
+
+.fofontpos {
+    font-family: "Fjalla One","Kanit","Tahoma",sans-serif
+}
+
+pre {
+    color: #c90
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-size: 14px;
+    font-family: "Tahoma",sans-serif;
+    background: #1c272d;
+    color: #aaa;
+    height: 100vh
+}
+
+.table {
+    color: #aaa
+}
+
+.maincontainer {
+    min-height: 70vh
+}
+
+#mainlayout {
+    outline: 1px dashed #313131;
+    display: inline-flex;
+    width: 100%
+}
+
+#mainlayout #comp-foformsearch {
+    width: 100%
+}
+
+#mainlayout .layleft {
+    flex: 0 0 250px
+}
+
+#mainlayout .laycenter {
+    flex: 0 0 calc(100% - 500px);
+    padding: 0 10px;
+    outline: 1px dashed #313131
+}
+
+#mainlayout .layright {
+    flex: 0 0 250px
+}
+
+.foselect {
+    display: inline-block
+}
+
+.foselectdark {
+    outline: none;
+    border: none;
+    display: inline-block;
+    background: #000;
+    color: #888
+}
+
+.foselectmini {
+    padding: 0 3px
+}
+
+.switchlanguage-wrap {
+    display: inline-block;
+    position: relative;
+    z-index: 5;
+    background: #000;
+    border-radius: 3.2px;
+    height: 26px;
+    padding: 3px 0 3px 3px;
+    line-height: 0
+}
+
+.switchlanguage-wrap select.form-control,.switchlanguage-wrap .foselect {
+    display: inline-block;
+    font-family: "Tahoma",sans-serif;
+    background: rgba(0,0,0,0);
+    height: 26px;
+    padding: 0 5px;
+    position: relative;
+    top: -3px
+}
+
+.switchlanguage-wrap.flagactive {
+    padding: 3px 0 3px 35px
+}
+
+.switchlanguage-wrap.flagactive .foselect {
+    width: 32px;
+    font-weight: bold;
+    color: #c90
+}
+
+.switchlanguage-wrap.flagactive .foselect option {
+    font-weight: normal;
+    color: #666
+}
+
+.switchlanguage-wrap.flagactive .flagnow {
+    position: absolute;
+    left: 5px;
+    top: 5px;
+    z-index: 2
+}
+
+.badgedss {
+    height: auto !important
+}
+
+.badgedgrade {
+    width: 30px;
+    height: 18px;
+    max-width: 100%;
+    background-size: 100%;
+    background-image: url("/fo4squad/assets/imgfo4/enchant.png")
+}
+
+.badgedgrade.grade0 {
+    background-position: 0 0%;
+    background-size: 100%
+}
+
+.badgedgrade.grade1 {
+    background-position: 0 7.692308%;
+    background-size: 100%
+}
+
+.badgedgrade.grade10 {
+    background-position: 0 15.384615%;
+    background-size: 100%
+}
+
+.badgedgrade.grade11 {
+    background-position: 0 23.076923%;
+    background-size: 100%
+}
+
+.badgedgrade.grade12 {
+    background-position: 0 30.769231%;
+    background-size: 100%
+}
+
+.badgedgrade.grade13 {
+    background-position: 0 38.461538%;
+    background-size: 100%
+}
+
+.badgedgrade.grade2 {
+    background-position: 0 46.153846%;
+    background-size: 100%
+}
+
+.badgedgrade.grade3 {
+    background-position: 0 53.846154%;
+    background-size: 100%
+}
+
+.badgedgrade.grade4 {
+    background-position: 0 61.538462%;
+    background-size: 100%
+}
+
+.badgedgrade.grade5 {
+    background-position: 0 69.230769%;
+    background-size: 100%
+}
+
+.badgedgrade.grade6 {
+    background-position: 0 76.923077%;
+    background-size: 100%
+}
+
+.badgedgrade.grade7 {
+    background-position: 0 84.615385%;
+    background-size: 100%
+}
+
+.badgedgrade.grade8 {
+    background-position: 0 92.307692%;
+    background-size: 100%
+}
+
+.badgedgrade.grade9 {
+    background-position: 0 100%;
+    background-size: 100%
+}
+
+.fo4poscolortext.fw,.fo4poscolortext.ss,.fo4poscolortext.cf,.fo4poscolortext.rf,.fo4poscolortext.lf,.fo4poscolortext.lw,.fo4poscolortext.rw,.fo4poscolortext.st,.fo4poscolortext.ls,.fo4poscolortext.rs {
+    color: #af1616
+}
+
+.fo4poscolortext.mf,.fo4poscolortext.cam,.fo4poscolortext.rm,.fo4poscolortext.lm,.fo4poscolortext.cdm,.fo4poscolortext.rdm,.fo4poscolortext.ldm,.fo4poscolortext.cm,.fo4poscolortext.rcm,.fo4poscolortext.lcm {
+    color: #41a01c
+}
+
+.fo4poscolortext.df,.fo4poscolortext.cb,.fo4poscolortext.rcb,.fo4poscolortext.lcb,.fo4poscolortext.sw,.fo4poscolortext.rb,.fo4poscolortext.lb,.fo4poscolortext.rwb,.fo4poscolortext.lwb {
+    color: #1e4ca8
+}
+
+.fo4poscolortext.gk {
+    color: #cda20b
+}
+
+.fo4poscolortext.empty {
+    color: #666
+}
+
+.fo4poscolorbg.fw,.fo4poscolorbg.ss,.fo4poscolorbg.cf,.fo4poscolorbg.rf,.fo4poscolorbg.lf,.fo4poscolorbg.lw,.fo4poscolorbg.rw,.fo4poscolorbg.st,.fo4poscolorbg.ls,.fo4poscolorbg.rs,.posbg.fw,.posbg.ss,.posbg.cf,.posbg.rf,.posbg.lf,.posbg.lw,.posbg.rw,.posbg.st,.posbg.ls,.posbg.rs {
+    background-color: #af1616
+}
+
+.fo4poscolorbg.mf,.fo4poscolorbg.cam,.fo4poscolorbg.rm,.fo4poscolorbg.lm,.fo4poscolorbg.cdm,.fo4poscolorbg.rdm,.fo4poscolorbg.ldm,.fo4poscolorbg.cm,.fo4poscolorbg.rcm,.fo4poscolorbg.lcm,.posbg.mf,.posbg.cam,.posbg.rm,.posbg.lm,.posbg.cdm,.posbg.rdm,.posbg.ldm,.posbg.cm,.posbg.rcm,.posbg.lcm {
+    background-color: #41a01c
+}
+
+.fo4poscolorbg.df,.fo4poscolorbg.cb,.fo4poscolorbg.rcb,.fo4poscolorbg.lcb,.fo4poscolorbg.sw,.fo4poscolorbg.rb,.fo4poscolorbg.lb,.fo4poscolorbg.rwb,.fo4poscolorbg.lwb,.posbg.df,.posbg.cb,.posbg.rcb,.posbg.lcb,.posbg.sw,.posbg.rb,.posbg.lb,.posbg.rwb,.posbg.lwb {
+    background-color: #1e4ca8
+}
+
+.fo4poscolorbg.gk,.posbg.gk {
+    background-color: #cda20b
+}
+
+.fo4poscolorbg.empty,.posbg.empty {
+    background-color: #666
+}
+
+.fo4posborderleft {
+    display: inline-block;
+    line-height: 0;
+    border-left: 5px solid #aaa;
+    padding: 3px 3px 1px
+}
+
+.fo4posborderleft.fw,.fo4posborderleft.ss,.fo4posborderleft.cf,.fo4posborderleft.rf,.fo4posborderleft.lf,.fo4posborderleft.lw,.fo4posborderleft.rw,.fo4posborderleft.st,.fo4posborderleft.ls,.fo4posborderleft.rs {
+    border-color: #af1616
+}
+
+.fo4posborderleft.mf,.fo4posborderleft.cam,.fo4posborderleft.rm,.fo4posborderleft.lm,.fo4posborderleft.cdm,.fo4posborderleft.rdm,.fo4posborderleft.ldm,.fo4posborderleft.cm,.fo4posborderleft.rcm,.fo4posborderleft.lcm {
+    border-color: #41a01c
+}
+
+.fo4posborderleft.df,.fo4posborderleft.cb,.fo4posborderleft.rcb,.fo4posborderleft.lcb,.fo4posborderleft.sw,.fo4posborderleft.rb,.fo4posborderleft.lb,.fo4posborderleft.rwb,.fo4posborderleft.lwb {
+    border-color: #1e4ca8
+}
+
+.fo4posborderleft.gk {
+    border-color: #cda20b
+}
+
+.fo4posborderleft.empty {
+    background-color: #666
+}
+
+#the-layout {
+    position: relative;
+    z-index: 4;
+    max-width: 1250px;
+    margin: 0 auto
+}
+
+#mainlayout {
+    display: block;
+    outline: none
+}
+
+body.swal2-shown>[aria-hidden=true] {
+    filter: blur(10px)
+}
+
+a,a:hover {
+    text-decoration: none
+}
+
+.hide {
+    display: none !important
+}
+
+.nobreakword {
+    white-space: pre;
+    word-wrap: break-word
+}
+
+.noselect,.cardplayerval,.focard .poslb {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none
+}
+
+.layerontop {
+    z-index: 9 !important
+}
+
+.fontface {
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif !important;
+    font-weight: 500
+}
+
+.fontfacenum,.fontfacepos {
+    font-family: "Fjalla One","Kanit","Tahoma",sans-serif;
+    font-weight: 300
+}
+
+.foglobal,select.custom-select,option,input,.form-control,.foinputcheck b,button,.foglobal .btn {
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif !important;
+    font-weight: 500
+}
+
+.foglobal select.custom-select,.foglobal .checkactive.active {
+    font-weight: 500;
+    outline: none;
+    box-shadow: none
+}
+
+.foglobal .bodytypewrap .inner b {
+    padding: 1px 10px 4px
+}
+
+::-moz-placeholder {
+    font-weight: 300 !important;
+    color: #333 !important
+}
+
+::placeholder {
+    font-weight: 300 !important;
+    color: #333 !important
+}
+
+.focheckbox {
+    display: inline-block;
+    position: relative;
+    padding-right: 5px;
+    cursor: pointer;
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif;
+    text-transform: uppercase
+}
+
+.focheckbox b {
+    display: block;
+    border: 1px dashed #222;
+    padding: 2px 5px;
+    transition: all .1s ease-in-out
+}
+
+.focheckbox input {
+    display: none
+}
+
+.focheckbox input:checked+b {
+    border: 1px solid #045704;
+    color: #16d416
+}
+
+.fpbg {
+    position: relative;
+    color: #aaa;
+    display: inline-block;
+    line-height: 1.9em;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background-image: url("/fo4squad/assets/imgfo4/fp-bg.png");
+    background-size: contain
+}
+
+.fpbg.dark {
+    background-image: url("/fo4squad/assets/imgfo4/fp-bg-dark.png");
+    background-size: contain
+}
+
+.swal2-shown {
+    animation-duration: .2s;
+    animation-delay: 0s
+}
+
+.swal-fifaaddict {
+    width: 100%;
+    padding: 0;
+    max-width: 800px;
+    background: #1c272d;
+    position: relative
+}
+
+.swal-fifaaddict::before {
+    content: "";
+    display: block;
+    width: calc(100% + 8px);
+    height: 50px;
+    z-index: -1;
+    background: #c90;
+    border-radius: 8px 8px 0 0;
+    position: absolute;
+    top: -4px;
+    left: -4px
+}
+
+.swal-fifaaddict::after {
+    content: "";
+    display: block;
+    width: calc(100% + 8px);
+    height: 50px;
+    z-index: -1;
+    background: #c90;
+    border-radius: 0 0 8px 8px;
+    position: absolute;
+    bottom: -4px;
+    left: -4px
+}
+
+.swal-fifaaddict .swal2-header {
+    display: none
+}
+
+.formationpopwrap {
+    position: absolute;
+    z-index: 1;
+    width: 100%;
+    top: -35px;
+    height: 35px
+}
+
+.formationpopwrap:hover {
+    z-index: 5
+}
+
+#formationpop {
+    display: none
+}
+
+.popformationcheck,.fo4playerlevelpopcheck,.fo4playerbonuspopcheck {
+    display: inline-block;
+    padding-right: 5px;
+    cursor: pointer;
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif;
+    text-transform: uppercase;
+    z-index: 4;
+    position: relative;
+    overflow: hidden;
+    transition: background-color .1s linear;
+    padding: 3px 7px;
+    border-radius: 5px;
+    background: #111;
+    color: #fff
+}
+
+.popformationcheck *,.fo4playerlevelpopcheck *,.fo4playerbonuspopcheck * {
+    color: #aaa
+}
+
+.popformationcheck::before,.fo4playerlevelpopcheck::before,.fo4playerbonuspopcheck::before {
+    content: "";
+    font-family: "Font Awesome 5 Free","Font Awesome 5 Brands";
+    font-weight: 600;
+    margin-right: 5px
+}
+
+.popformationcheck b,.fo4playerlevelpopcheck b,.fo4playerbonuspopcheck b {
+    padding-left: 5px;
+    color: #c90;
+    font-weight: 900
+}
+
+#formationslist {
+    background: rgba(0,0,0,.9);
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif;
+    position: absolute;
+    top: -10px;
+    right: 0;
+    left: -10px;
+    width: calc(100% + 20px);
+    z-index: 3;
+    max-height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    transition: all .1s ease-in-out
+}
+
+#formationslist h3 {
+    margin: 0 0 5px 0;
+    text-transform: uppercase;
+    font-weight: 900
+}
+
+#formationslist h3 b {
+    font-weight: 500;
+    font-size: .75em
+}
+
+#formationslist .formationswrap {
+    display: flex;
+    list-style: none;
+    min-width: 100%;
+    min-height: 100%;
+    padding: 40px 10px 10px
+}
+
+#formationslist .formationswrap li {
+    flex: 1 1 33.33% !important
+}
+
+#formationslist .formationswrap .focheckbox {
+    margin: 0 3px 3px 0;
+    padding: 0;
+    width: 90px
+}
+
+#formationslist .formationswrap .focheckbox b {
+    border-radius: 3px;
+    padding: 0px 7px
+}
+
+#formationslist .formationswrap .focheckbox:hover b {
+    color: #fff000;
+    background: #000;
+    border: 1px solid #000
+}
+
+#formationslist .formationswrap .focheckbox i {
+    font-style: normal;
+    letter-spacing: -1px
+}
+
+#formationslist .formationswrap .focheckbox i::before {
+    content: "-";
+    display: inline;
+    color: #444;
+    position: relative;
+    top: -1px;
+    left: 1px
+}
+
+#formationslist .formationswrap .focheckbox i:first-child::before {
+    content: ""
+}
+
+#formationslist .formationswrap .focheckbox input:checked+b {
+    color: #fff;
+    background: #8d6a00;
+    border: 1px solid #8d6a00
+}
+
+#formationslist .formationswrap .focheckbox input:checked+b i::before {
+    color: #999
+}
+
+input#formationpop:checked~.formationpopwrap {
+    z-index: 9
+}
+
+input#formationpop:checked~.formationpopwrap #formationslist {
+    color: #aaa;
+    height: auto;
+    max-height: 1000px
+}
+
+input#formationpop:checked~.formationpopwrap .popformationcheck {
+    background: #997000
+}
+
+input#formationpop:checked~.formationpopwrap .popformationcheck * {
+    color: #eee
+}
+
+input#formationpop:checked~.formationpopwrap .popformationcheck::before {
+    content: ""
+}
+
+input#formationpop {
+    display: none
+}
+
+.bonuspopwrap {
+    position: absolute;
+    z-index: 3;
+    top: -3px;
+    height: 35px;
+    width: 83px
+}
+
+.levelpopwrap {
+    position: absolute;
+    z-index: 2;
+    top: 30px;
+    height: 35px;
+    width: 83px
+}
+
+.levelpopwrap:hover {
+    z-index: 4
+}
+
+.fo4playerlevelpopcheck {
+    position: absolute;
+    display: block;
+    left: 0;
+    z-index: 1;
+    bottom: 0px
+}
+
+.fo4playerlevelpopcheck .fo4playerlevelpopcheck:hover {
+    background: #000
+}
+
+#levellist,#bonuslist {
+    background: rgba(0,0,0,.9);
+    width: 100%;
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif;
+    position: absolute;
+    top: -10px;
+    right: 0;
+    left: -10px;
+    z-index: 1;
+    max-height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    transition: all .1s ease-in-out
+}
+
+#levellist .wrap,#bonuslist .wrap {
+    min-height: 100px
+}
+
+#levellist label,#bonuslist label {
+    display: block;
+    font-weight: 500;
+    line-height: 1em;
+    border-radius: 3px;
+    padding: 5px 0 5px 25px;
+    margin: 0 0 5px 0
+}
+
+#levellist label input,#bonuslist label input {
+    display: none
+}
+
+#levellist label input:checked+span,#bonuslist label input:checked+span {
+    color: #c90
+}
+
+#levellist label:hover,#bonuslist label:hover {
+    color: #fff000;
+    background: #111
+}
+
+input#fo4playerlevelpop:checked~.levelpopwrap .fo4playerlevelpopcheck,input#fo4playerlevelpop:checked~.levelpopwrap .fo4playerbonuspopcheck,input#fo4playerbonuspop:checked~.bonuspopwrap .fo4playerlevelpopcheck,input#fo4playerbonuspop:checked~.bonuspopwrap .fo4playerbonuspopcheck {
+    z-index: 2;
+    background: #997000
+}
+
+input#fo4playerlevelpop:checked~.levelpopwrap .fo4playerlevelpopcheck *,input#fo4playerlevelpop:checked~.levelpopwrap .fo4playerbonuspopcheck *,input#fo4playerbonuspop:checked~.bonuspopwrap .fo4playerlevelpopcheck *,input#fo4playerbonuspop:checked~.bonuspopwrap .fo4playerbonuspopcheck * {
+    color: #eee
+}
+
+input#fo4playerlevelpop:checked~.levelpopwrap .fo4playerlevelpopcheck::before,input#fo4playerlevelpop:checked~.levelpopwrap .fo4playerbonuspopcheck::before,input#fo4playerbonuspop:checked~.bonuspopwrap .fo4playerlevelpopcheck::before,input#fo4playerbonuspop:checked~.bonuspopwrap .fo4playerbonuspopcheck::before {
+    content: ""
+}
+
+input#fo4playerlevelpop:checked~.levelpopwrap #bonuslist,input#fo4playerbonuspop:checked~.bonuspopwrap #bonuslist {
+    width: 115px
+}
+
+input#fo4playerlevelpop:checked~.levelpopwrap #levellist,input#fo4playerlevelpop:checked~.levelpopwrap #bonuslist,input#fo4playerbonuspop:checked~.bonuspopwrap #levellist,input#fo4playerbonuspop:checked~.bonuspopwrap #bonuslist {
+    height: auto;
+    padding: 40px 10px 5px;
+    max-height: 1000px
+}
+
+input#fo4playerlevelpop,input#fo4playerbonuspop {
+    display: none
+}
+
+#topmenu li {
+    height: 40px
+}
+
+#topmenu li.fobtn:hover {
+    background: #000
+}
+
+#topmenu li a {
+    letter-spacing: -1px
+}
+
+#topmenu li b {
+    font-weight: 900
+}
+
+#topmenu .home a {
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif;
+    font-size: .82em;
+    line-height: 1em;
+    position: relative;
+    bottom: 0px
+}
+
+#topmenu .home a:hover b {
+    color: #fff000
+}
+
+#topmenu .switchlanguage-wrap {
+    top: -2px;
+    margin: 0 0 0 5px;
+    border-radius: 7px
+}
+
+#topmenu .switchlanguage-wrap.flagactive {
+    width: 63px
+}
+
+#topmenu .switchlanguage-wrap.flagactive .flagnow-wrap {
+    margin: 0;
+    display: inline
+}
+
+#topmenu .switchlanguage-wrap.flagactive .flagnow {
+    left: 0;
+    border-radius: 3px;
+    overflow: hidden
+}
+
+#topmenu li.fo4sq {
+    min-width: 50px;
+    padding: 0 5px;
+    text-align: center
+}
+
+#topmenu li.fo4sq a {
+    display: inline-block
+}
+
+#topmenu li.fo4sq a::before {
+    content: "";
+    display: inline-block;
+    width: 37px;
+    height: 37px;
+    position: absolute;
+    left: 6px;
+    top: 1px;
+    background-color: #999;
+    -webkit-mask: url("/fo4squad/assets/img/fo4squad-icon.svg") no-repeat center;
+    mask: url("/fo4squad/assets/img/fo4squad-icon.svg") no-repeat center
+}
+
+#topmenu li.fo4sq:hover a::before {
+    background-color: #fff000
+}
+
+#topmenu li.fo4db,#topmenu li.fo3db {
+    display: flex
+}
+
+.pagetitle {
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif;
+    font-weight: 700;
+    font-size: 37px;
+    letter-spacing: -2px;
+    line-height: 30px;
+    position: relative;
+    display: inline-block;
+    margin: 0 0 5px 0;
+    text-align: left;
+    padding-left: 40px;
+    position: relative;
+    top: -2px
+}
+
+.pagetitle a {
+    color: #999;
+    font-weight: 400
+}
+
+.pagetitle b {
+    color: #777;
+    font-weight: 900
+}
+
+.pagetitle::before {
+    content: "";
+    display: inline-block;
+    width: 37px;
+    height: 37px;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    background-color: #999;
+    -webkit-mask: url("/fo4squad/assets/img/fo4squad-icon.svg") no-repeat center;
+    mask: url("/fo4squad/assets/img/fo4squad-icon.svg") no-repeat center
+}
+
+.pagetitle a:hover {
+    color: #fff000
+}
+
+.pagetitle a:hover b {
+    color: #fff000
+}
+
+.title-fo4squad-builder {
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif;
+    font-size: 2em;
+    font-weight: 700;
+    letter-spacing: -1px;
+    position: relative;
+    display: inline-block;
+    color: #aaa;
+    margin: 0;
+    padding: 0
+}
+
+.title-fo4squad-builder b {
+    color: #888;
+    font-weight: 700
+}
+
+.title-fo4squad-builder::after {
+    content: "FIFAaddict.com";
+    position: absolute;
+    font-size: .35em;
+    left: 1px;
+    top: -5px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    opacity: .5
+}
+
+.topform {
+    padding: 10px 20px 0px;
+    text-align: left;
+    display: flex;
+    height: 43px;
+    max-height: 43px
+}
+
+.topform .title-fo4squad-builder,.topform .title-position {
+    font-size: 1.7em
+}
+
+.topform .title-fo4squad-builder::after {
+    font-size: .45em;
+    top: -7px
+}
+
+.topform .title-position {
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif;
+    font-weight: 700;
+    position: relative;
+    display: inline-block;
+    letter-spacing: -1px;
+    margin: 0;
+    padding: 0;
+    color: aqua
+}
+
+.topform .title-position::before {
+    content: "|";
+    display: inline-block;
+    padding: 0 3px;
+    color: #666
+}
+
+.topform .title-position b {
+    position: relative;
+    color: #fff000;
+    font-weight: 700;
+    padding: 0 5px;
+    margin-left: 3px;
+    display: inline-block;
+    text-transform: uppercase;
+    border-radius: 3px
+}
+
+#fo4squad-formsearch {
+    min-height: 85vh;
+    height: 100%;
+    overflow: visible;
+    font-size: 14px;
+    display: flex;
+    flex-direction: column
+}
+
+#fo4squad-formsearch>div {
+    flex: 1;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: min-content
+}
+
+#fo4squad-formsearch>div:first-child {
+    flex: 1 1 auto;
+    overflow-y: hidden
+}
+
+#fo4squad-formsearch>div:nth-child(2) {
+    flex: 1 1 auto
+}
+
+#fo4squad-formsearch>div:last-child {
+    flex: 100 1 auto;
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+    max-height: 100%
+}
+
+#fo4squad-formsearch #comp-foformsearch {
+    padding: 0 20px 0px;
+    height: auto
+}
+
+#fo4squad-formsearch .select-group-wrap .flex-select-inner {
+    width: 100%;
+    position: relative
+}
+
+#fo4squad-formsearch .select-group-wrap .flex-select-inner .foselectmergwrap {
+    width: 50%;
+    padding: 0 0 5px 5px
+}
+
+#fo4squad-formsearch .select-group-wrap .flex-select-inner .foselectmergwrap select {
+    margin: 0
+}
+
+#fo4squad-formsearch .select-group-wrap .flex-select-inner .foselectmergwrap select:first-child {
+    border-radius: 3px 0 0 3px
+}
+
+#fo4squad-formsearch .select-group-wrap .flex-select-inner .foselectmergwrap select:last-child {
+    border-radius: 0 3px 3px 0
+}
+
+#fo4squad-formsearch #input-top {
+    height: 32px
+}
+
+#fo4squad-formsearch #input-top #fosPlayerName {
+    width: 100%;
+    height: 100%
+}
+
+#fo4squad-formsearch input.checkactive.active:focus {
+    color: #666
+}
+
+#fo4squad-formsearch input[type=text].active {
+    font-weight: 700
+}
+
+#fo4squad-formsearch input[type=number].active {
+    font-weight: 700
+}
+
+#fo4squad-formsearch input:disabled+b {
+    background: #333;
+    color: #666;
+    cursor: not-allowed;
+    filter: blur(0.8px)
+}
+
+#fo4squad-formsearch .btn-reset {
+    background: #c90
+}
+
+#fo4squad-formsearch .skillmovewrap {
+    margin-bottom: 0
+}
+
+#fo4squad-formsearch .skillmovewrap>div {
+    flex: 1 1 auto !important
+}
+
+#fo4squad-formsearch .overlableft-5 {
+    width: calc(100% + 5px);
+    position: relative;
+    left: -5px
+}
+
+#fo4squad-formsearch .bradius3 {
+    border-radius: 3px
+}
+
+#fo4squad-formsearch .bradius0 {
+    border-radius: 0
+}
+
+#fo4squad-formsearch .mgleft5 {
+    margin-left: 5px
+}
+
+#fo4squad-formsearch .reputationwrap {
+    padding: 0
+}
+
+#fo4squad-formsearch .inputfotopstyle {
+    position: relative;
+    display: flex
+}
+
+#fo4squad-formsearch .inputfotopstyle .title {
+    white-space: pre;
+    background: #333;
+    color: #888;
+    height: 100%;
+    margin: 0 !important;
+    padding: 8px 7px 0 7px;
+    border-radius: 3px 0 0 3px;
+    font-size: .9em;
+    line-height: 1em;
+    word-spacing: -1px
+}
+
+#fo4squad-formsearch .inputfotopstyle label {
+    margin-bottom: 0
+}
+
+#fo4squad-formsearch .inputfotopstyle select {
+    border-radius: 0 3px 3px 0
+}
+
+#fo4squad-formsearch .inputfotopstyle .bradius3 {
+    border-radius: 0 3px 3px 0
+}
+
+#fo4squad-formsearch .inputfotopstyle .bradius3 b {
+    border-radius: none !important
+}
+
+#fo4squad-formsearch .inputfotopstyle.bodytypewrap .title {
+    min-width: 65px
+}
+
+#fo4squad-formsearch select,#fo4squad-formsearch .custom-select {
+    background: #4e5258 linear-gradient(336deg, rgba(0, 0, 0, 0.35) 0%, rgba(255, 255, 255, 0) 100%)
+}
+
+#fo4squad-formsearch #select-leagues option:disabled,#fo4squad-formsearch .select-teamcolor option:disabled {
+    background: #dff8e3;
+    color: #89c793;
+    margin: 7px 0 0
+}
+
+#fo4squad-formsearch .teamcolor-wrap {
+    position: relative;
+    display: flex
+}
+
+#fo4squad-formsearch .teamcolor-wrap .title {
+    background: #333;
+    color: #888;
+    height: 100%;
+    padding: 8px 5px 0;
+    min-width: 80px;
+    border-radius: 3px 0 0 3px;
+    font-size: .9em;
+    line-height: 1em;
+    word-spacing: -1px
+}
+
+#fo4squad-formsearch .teamcolor-wrap .select-teamcolor {
+    border-radius: 0
+}
+
+#fo4squad-formsearch .bodytypewrap .inner {
+    font-family: "Kanit","Tahoma",sans-serif;
+    font-size: 1.1em;
+    line-height: 1.7em;
+    display: flex
+}
+
+#fo4squad-formsearch .bodytypewrap label {
+    flex: 1 1 auto !important
+}
+
+#fo4squad-formsearch .bodytypewrap b {
+    padding: 0 10px 4px;
+    height: 28px;
+    display: block;
+    word-break: keep-all;
+    white-space: pre;
+    background: #4e5258 linear-gradient(336deg, rgba(0, 0, 0, 0.35) 0%, rgba(255, 255, 255, 0) 100%)
+}
+
+#fo4squad-formsearch .bodytypewrap .bodytype-small b {
+    border-radius: 0;
+    margin: 0
+}
+
+#fo4squad-formsearch .bodytypewrap .bodytype-normal b {
+    border-radius: 0;
+    margin: 0
+}
+
+#fo4squad-formsearch .bodytypewrap .bodytype-large b {
+    border-radius: 0 3px 3px 0;
+    margin: 0
+}
+
+#fo4squad-formsearch .checkactive.active,#fo4squad-formsearch .bodytypewrap .foinputcheck input:checked+b {
+    background: #333;
+    color: #fff000
+}
+
+#fo4squad-formsearch .birthyearwrap input {
+    width: 60px;
+    padding-left: 5px
+}
+
+#fo4squad-formsearch .formposwrap {
+    text-align: center;
+    align-items: center;
+    width: 100%
+}
+
+#fo4squad-formsearch .formposwrap .fopostgroup {
+    display: inline-flex;
+    color: #aaa
+}
+
+#fo4squad-formsearch .formposwrap b {
+    background: #4e5258 linear-gradient(336deg, rgba(0, 0, 0, 0.35) 0%, rgba(255, 255, 255, 0) 100%);
+    border-radius: 3px
+}
+
+#fo4squad-formsearch .formposwrap .posatt input:checked+b {
+    background: #af1616
+}
+
+#fo4squad-formsearch .formposwrap .posmid input:checked+b {
+    background: #41a01c
+}
+
+#fo4squad-formsearch .formposwrap .posdef input:checked+b {
+    background: #1e4ca8
+}
+
+#fo4squad-formsearch .formposwrap .posdef.gk input:checked+b {
+    background: #cda20b
+}
+
+#fo4squad-formsearch .seasonswrap {
+    padding: 0
+}
+
+#fo4squad-formsearch .seasonswrap .foinputcheck {
+    margin: 0 0 0px 0;
+    font-size: 12px
+}
+
+#fo4squad-formsearch .seasonswrap .foinputcheck b {
+    border: none;
+    border-radius: 0;
+    border-bottom: 2px solid rgba(255,255,0,0)
+}
+
+#fo4squad-formsearch .seasonswrap .foinputcheck input:checked+b {
+    background: linear-gradient(0deg, rgb(255, 255, 0) 0%, rgb(167, 163, 0) 10%, rgba(142, 255, 0, 0) 60%);
+    border-bottom: 2px solid #ff0;
+    color: #fff000
+}
+
+#fo4squad-formsearch .seasonswrap .splitrow {
+    width: 100%;
+    clear: both;
+    padding: 0;
+    margin: 0;
+    height: 0
+}
+
+#fo4squad-formsearch .formattrwrap {
+    width: calc(100% + 5px);
+    position: relative;
+    left: -5px;
+    flex-wrap: wrap;
+    margin-bottom: 0
+}
+
+#fo4squad-formsearch .formattrwrap .left,#fo4squad-formsearch .formattrwrap .right {
+    flex-basis: 50%
+}
+
+#fo4squad-formsearch .formattrwrap .foattrset option[value=fp],#fo4squad-formsearch .formattrwrap .foattrset option[value=ovr] {
+    display: none
+}
+
+#fo4squad-formsearch .inputgroupflex {
+    display: flex;
+    padding: 0 0 0 5px;
+    margin-bottom: 3px;
+    height: 28px;
+    width: 100%
+}
+
+#fo4squad-formsearch .inputgroupflex .input-number {
+    width: 35px;
+    padding: 0 3px;
+    height: 28px;
+    margin: 0px;
+    text-align: center
+}
+
+#fo4squad-formsearch .inputgroupflex .btn {
+    margin: 0;
+    height: 28px;
+    cursor: pointer;
+    border-radius: 0 3px 3px 0
+}
+
+#fo4squad-formsearch .inputgroupflex .btn::before {
+    position: relative;
+    top: -1px
+}
+
+#fo4squad-formsearch .inputgroupflex .inputmerge {
+    padding: 0
+}
+
+#fo4squad-formsearch .inputgroupflex .inputmerge input {
+    border-radius: 0
+}
+
+#fo4squad-formsearch .inputgroupflex select {
+    border-radius: 3px 0 0 3px
+}
+
+#fo4squad-formsearch select.custom-select,#fo4squad-formsearch .input-number-3,#fo4squad-formsearch .input-number-4,#fo4squad-formsearch .inputnumberwrap label.title,#fo4squad-formsearch .bodytypewrap .inner b {
+    height: 28px;
+    color: #aaa
+}
+
+#fo4squad-formsearch .input-number {
+    font-size: 1em
+}
+
+#fo4squad-formsearch .inputnumberwrap b {
+    top: 0
+}
+
+#fo4squad-formsearch .orderbywrap {
+    display: none
+}
+
+#fo4squad-formsearch .btn-advance {
+    max-width: 55px;
+    width: 55px;
+    cursor: pointer;
+    position: relative;
+    background: #146874;
+    border-color: #146874
+}
+
+#fo4squad-formsearch .btn-advance i,#fo4squad-formsearch .btn-advance b {
+    font-weight: 400;
+    font-style: normal;
+    padding: 0px 0 0 0
+}
+
+#fo4squad-formsearch .btn-advance i {
+    display: none;
+    color: #eee
+}
+
+#fo4squad-formsearch .btn-advance b {
+    color: #fff000;
+    display: inline-block
+}
+
+#fo4squad-formsearch .btn-advance::after {
+    content: "";
+    position: absolute;
+    bottom: -12px;
+    right: 35%;
+    color: #fff000
+}
+
+#fo4squad-formsearch .btn-advance.active {
+    background: #1c8ea0;
+    border-color: #1c8ea0
+}
+
+#fo4squad-formsearch .btn-advance.active b {
+    display: none
+}
+
+#fo4squad-formsearch .btn-advance.active i {
+    display: inline-block
+}
+
+#fo4squad-formsearch .btn-advance.active::after {
+    content: "";
+    position: absolute;
+    bottom: -12px;
+    right: 35%;
+    color: #eee
+}
+
+#fo4squad-formsearch input:disabled+b.noselect {
+    background: rgba(0,0,0,0)
+}
+
+#fo4squad-formsearch .wrapforscroll {
+    padding: 0 20px;
+    overflow: auto
+}
+
+#fo4squad-formsearch #comp-fotable .araiwa_value::after,#fo4squad-formsearch #comp-fotable .foval:empty::after {
+    content: "99";
+    color: #444
+}
+
+#fo4squad-formsearch #comp-fotable .fovalbefore:empty::before {
+    content: "99";
+    color: #444
+}
+
+#fo4squad-formsearch #comp-fotable .fovalafter:empty::after {
+    content: "99";
+    color: #444
+}
+
+#fo4squad-formsearch #comp-fotable.onload table td {
+    filter: blur(4px);
+    opacity: .7
+}
+
+#fo4squad-formsearch #comp-fotable .araiwa:empty::before {
+    color: #444;
+    content: "99"
+}
+
+#fo4squad-formsearch #comp-fotable .badgedss {
+    width: 17px;
+    height: 14px;
+    display: inline-block;
+    margin: 0 3px 0 0;
+    position: relative;
+    top: -2px
+}
+
+#fo4squad-formsearch #comp-fotable .sortinfo {
+    font-family: "Tahoma",sans-serif;
+    font-size: .8em;
+    width: 130px;
+    line-height: 1em;
+    text-align: left
+}
+
+#fo4squad-formsearch #comp-fotable .sortinfo .titlelabel {
+    font-size: .9em;
+    display: block;
+    position: relative;
+    margin-bottom: 2px;
+    color: #666
+}
+
+#fo4squad-formsearch #comp-fotable .sortinfo b {
+    text-transform: uppercase;
+    color: #888
+}
+
+#fo4squad-formsearch #comp-fotable .sortinfo #sortinfo-title::after {
+    content: "|";
+    padding: 0 1px;
+    color: #777
+}
+
+#fo4squad-formsearch #comp-fotable th,#fo4squad-formsearch #comp-fotable .player-name {
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif;
+    font-weight: 700
+}
+
+#fo4squad-formsearch #comp-fotable th {
+    font-size: 1.1em;
+    font-weight: 600;
+    text-transform: uppercase;
+    border: none;
+    background: #323841;
+    border-bottom: 2px solid #c90;
+    outline: none;
+    cursor: default;
+    padding: 5px 12px 0
+}
+
+#fo4squad-formsearch #comp-fotable th.info {
+    position: relative;
+    z-index: 1
+}
+
+#fo4squad-formsearch #comp-fotable .customsort {
+    position: relative;
+    z-index: 3
+}
+
+#fo4squad-formsearch #comp-fotable .customsort::before,#fo4squad-formsearch #comp-fotable .customsort::after {
+    content: "";
+    display: none
+}
+
+#fo4squad-formsearch #comp-fotable .customsort .titlelabel {
+    padding: 0;
+    margin: 0;
+    cursor: n-resize;
+    position: relative;
+    display: inline-block
+}
+
+#fo4squad-formsearch #comp-fotable .customsort .titlelabel:hover {
+    color: #fff
+}
+
+#fo4squad-formsearch #comp-fotable .customsort .titlelabel.active {
+    color: #fff000
+}
+
+#fo4squad-formsearch #comp-fotable .customsort .titlelabel::before,#fo4squad-formsearch #comp-fotable .customsort .titlelabel::after {
+    font-family: "Font Awesome 5 Free","Font Awesome 5 Brands";
+    line-height: 0;
+    font-size: 1.1em;
+    position: absolute;
+    color: #444;
+    display: block;
+    clear: both;
+    width: 100%;
+    text-align: center
+}
+
+#fo4squad-formsearch #comp-fotable .customsort .titlelabel::before {
+    content: "";
+    left: -5px;
+    top: -3px
+}
+
+#fo4squad-formsearch #comp-fotable .customsort .titlelabel::after {
+    content: "";
+    left: 5px;
+    top: 5px
+}
+
+#fo4squad-formsearch #comp-fotable .customsort .titlelabel.active.desc::before,#fo4squad-formsearch #comp-fotable .customsort .titlelabel.active.asc::after {
+    color: #c90
+}
+
+#fo4squad-formsearch #comp-fotable .customsort.foflex .titlelabel {
+    margin: 0 10px 0 0;
+    position: relative
+}
+
+#fo4squad-formsearch #comp-fotable .btnsort.active.desc::before {
+    color: #fff000
+}
+
+#fo4squad-formsearch #comp-fotable .btnsort.active.asc::after {
+    color: #fff000
+}
+
+#fo4squad-formsearch #comp-fotable th.tablesorter-headerDesc .btnsort,#fo4squad-formsearch #comp-fotable th.tablesorter-headerAsc .btnsort {
+    color: #fff000
+}
+
+#fo4squad-formsearch #comp-fotable th.tablesorter-headerDesc .btnsort::before {
+    color: #fff000
+}
+
+#fo4squad-formsearch #comp-fotable th.tablesorter-headerAsc .btnsort::after {
+    color: #fff000
+}
+
+#fo4squad-formsearch #comp-fotable td {
+    border-color: #313131;
+    color: #999;
+    vertical-align: middle;
+    padding: 0 .75rem 0;
+    box-shadow: 0 -5px 5px 0 rgba(0,0,0,.05);
+    position: relative
+}
+
+#fo4squad-formsearch #comp-fotable td.info {
+    vertical-align: top;
+    text-align: left
+}
+
+#fo4squad-formsearch #comp-fotable td.smw,#fo4squad-formsearch #comp-fotable th.smw {
+    text-align: center;
+    width: 55px;
+    max-width: 55px
+}
+
+#fo4squad-formsearch #comp-fotable td.pos_rec,#fo4squad-formsearch #comp-fotable th.pos_rec {
+    width: 50px;
+    max-width: 50px;
+    padding-left: 7px;
+    padding-right: 20px
+}
+
+#fo4squad-formsearch #comp-fotable td.pos_rec span {
+    line-height: .8em;
+    font-family: "Fjalla One","Kanit","Tahoma",sans-serif;
+    text-transform: uppercase;
+    font-weight: 400;
+    font-size: 1.3em;
+    margin-top: 3px
+}
+
+#fo4squad-formsearch #comp-fotable td.fp .fpbg {
+    position: relative;
+    color: #aaa;
+    display: inline-block;
+    line-height: 1.9em;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background: url("imgfo4/fp-bg.png");
+    background-size: contain
+}
+
+#fo4squad-formsearch #comp-fotable td.numstyle {
+    font-size: 1.2em;
+    font-weight: bold;
+    font-family: "Arial","Helvetica","Tahoma",sans-serif;
+    color: #ccc;
+    text-shadow: 0 0 1px #111
+}
+
+#fo4squad-formsearch #comp-fotable th.numstyle {
+    padding: 0
+}
+
+#fo4squad-formsearch #comp-fotable th.numstyle::before {
+    left: 5px;
+    bottom: 5px
+}
+
+#fo4squad-formsearch #comp-fotable th.numstyle::after {
+    left: 15px;
+    bottom: 13px
+}
+
+#fo4squad-formsearch #comp-fotable .player-name {
+    font-size: 1.1em;
+    font-weight: 500;
+    color: #ddd;
+    display: inline-block;
+    padding-bottom: 2px;
+    word-spacing: -1px
+}
+
+#fo4squad-formsearch #comp-fotable .player-name:hover {
+    color: #c90
+}
+
+#fo4squad-formsearch #comp-fotable .player-name .liveperf {
+    right: 2px
+}
+
+#fo4squad-formsearch #comp-fotable th.info {
+    padding-left: 18px
+}
+
+#fo4squad-formsearch #comp-fotable th.info.sorting::before {
+    left: 18px
+}
+
+#fo4squad-formsearch #comp-fotable th.info.sorting::after {
+    left: 28px
+}
+
+#fo4squad-formsearch #comp-fotable .info-inner {
+    padding: 7px 0 0 20px;
+    min-height: 45px;
+    position: relative;
+    line-height: 1.2em
+}
+
+#fo4squad-formsearch #comp-fotable .info-inner .thumb {
+    position: absolute;
+    left: -28px;
+    bottom: 0;
+    width: 50px
+}
+
+#fo4squad-formsearch #comp-fotable .info-inner .skillwrap {
+    position: relative;
+    top: -2px
+}
+
+#fo4squad-formsearch #comp-fotable .info-inner .skillmove {
+    font-size: .8em;
+    color: #c90;
+    display: inline-block;
+    padding-right: 5px
+}
+
+#fo4squad-formsearch #comp-fotable .info-inner .poswrap {
+    display: inline-block;
+    font-size: .7em;
+    line-height: 1.4em;
+    position: relative;
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif
+}
+
+#fo4squad-formsearch #comp-fotable .info-inner .poswrap .pos b {
+    display: inline-block;
+    padding: 1px 3px 0 3px;
+    border-radius: 2px;
+    color: #ccc;
+    font-weight: 500;
+    text-transform: uppercase;
+    text-align: center
+}
+
+#fo4squad-formsearch #comp-fotable .info-inner .poswrap .pos b.gk {
+    color: #eee
+}
+
+#fo4squad-formsearch #comp-fotable .info-inner .poswrap .pos i {
+    font-style: normal;
+    display: inline-block;
+    padding: 1px 5px 0 2px;
+    background: rgba(0,0,0,0);
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif
+}
+
+#fo4squad-formsearch #comp-fotable .info-inner .poswrap .pos {
+    display: inline-block;
+    margin-bottom: 3px
+}
+
+#fo4squad-formsearch #comp-fotable .info-inner .crestswrap {
+    position: absolute;
+    right: 0;
+    top: 10px;
+    height: 100%
+}
+
+#fo4squad-formsearch #comp-fotable .info-inner .crestswrap .crests {
+    width: 25px
+}
+
+#fo4squad-formsearch #comp-fotable .info-inner .pricekr {
+    font-size: .7em;
+    font-weight: bold;
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif;
+    display: inline-block;
+    padding-right: 5px;
+    color: #999
+}
+
+#fo4squad-formsearch #comp-fotable .info-inner .pricekr img {
+    width: 20px;
+    margin: -2px 2px 0 0
+}
+
+#fo4squad-formsearch #comp-fotable .foselectsort-wrap {
+    background: #1d1d1d;
+    display: flex;
+    padding: 5px
+}
+
+#fo4squad-formsearch #comp-fotable .foselectsort-wrap .left,#fo4squad-formsearch #comp-fotable .foselectsort-wrap .right {
+    flex-basis: 50%
+}
+
+#fo4squad-formsearch #comp-fotable .foselectsort-wrap .sortinfo p {
+    margin: 0;
+    padding: 0;
+    line-height: 1em;
+    font-weight: 300;
+    color: #888
+}
+
+#fo4squad-formsearch #comp-fotable .foselectsort-wrap .sortinfo p:first-child {
+    padding-bottom: 2px
+}
+
+#fo4squad-formsearch #comp-fotable .foselectsort-wrap .sortinfo p b {
+    font-weight: 400
+}
+
+#fo4squad-formsearch #comp-fotable .foselectsort-wrap .right {
+    display: flex
+}
+
+#fo4squad-formsearch #comp-fotable .foselectsort-wrap .right select {
+    margin: 0 0 0 5px
+}
+
+#fo4squad-formsearch #comp-fotable tr:hover td {
+    background: #171e22
+}
+
+#fo4squad-formsearch #comp-fotable .addto {
+    padding: 0 7px 0 0;
+    width: 50px
+}
+
+#fo4squad-formsearch #comp-fotable .player-add {
+    cursor: pointer
+}
+
+#fo4squad-formsearch #comp-fotable .player-add::before {
+    content: "Add"
+}
+
+#fo4squad-formsearch #comp-fotable tr.disabled {
+    background: repeating-linear-gradient(45deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2) 10px, rgba(0, 0, 0, 0.3) 10px, rgba(0, 0, 0, 0.3) 20px)
+}
+
+#fo4squad-formsearch #comp-fotable tr.disabled .player-add {
+    cursor: not-allowed;
+    background: #555;
+    border-color: #555;
+    color: #555
+}
+
+#fo4squad-formsearch #comp-fotable tr.disabled .player-add::before {
+    content: "-"
+}
+
+#fo4squad-formsearch #comp-fotable tr.disabled:hover>td {
+    background: rgba(0,0,0,0)
+}
+
+#fo4squad-formsearch .notfoundwrap {
+    font-size: 2em;
+    border: 5px dashed #444;
+    padding: 50px
+}
+
+.team-builder-top {
+    padding-bottom: 38px
+}
+
+.team-builder-top .team-builder-stat-wrap {
+    height: 85px
+}
+
+.team-builder-top .team-builder-stat-wrap .fpstatwrap {
+    padding: 10px;
+    border-left: 5px solid #1c272d;
+    background: #1c1c1c
+}
+
+.team-builder-top .team-builder-stat-wrap .fpstatwrap:first-child {
+    border-left: none
+}
+
+.team-builder-top .title-fit {
+    letter-spacing: 1px;
+    font-size: .8em;
+    line-height: .9em;
+    padding-left: 2px;
+    margin-bottom: 5px;
+    color: #c90;
+    display: flex
+}
+
+.team-builder-top .title-fit::after {
+    content: "";
+    width: 100%;
+    background: rgba(204,153,0,.7);
+    display: flex;
+    margin-left: 3px
+}
+
+.team-builder-top .fpstatwrap .title {
+    letter-spacing: 1px;
+    font-size: .8em;
+    line-height: .9em;
+    padding-left: 2px;
+    margin-bottom: 5px;
+    color: #c90;
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif;
+    text-transform: uppercase;
+    display: flex
+}
+
+.team-builder-top .fpstatwrap .title::after {
+    content: "";
+    width: 100%;
+    background: rgba(204,153,0,.7);
+    display: flex;
+    margin-left: 5px
+}
+
+.team-builder-top .fpstatwrap .fpcurrent,.team-builder-top .fpstatwrap .fpmax,.team-builder-top .fpstatwrap .posscore {
+    font-size: 3.5em;
+    line-height: 1em;
+    display: inline-block
+}
+
+.team-builder-top .fpstatwrap .fpcurrent b,.team-builder-top .fpstatwrap .fpcurrent .flip-horizontal-top,.team-builder-top .fpstatwrap .fpmax b,.team-builder-top .fpstatwrap .fpmax .flip-horizontal-top,.team-builder-top .fpstatwrap .posscore b,.team-builder-top .fpstatwrap .posscore .flip-horizontal-top {
+    display: inline-block
+}
+
+.team-builder-top .fpstatwrap .fpmax {
+    color: #fff000;
+    position: relative
+}
+
+.team-builder-top .fpstatwrap .fpcurrent {
+    min-width: 75px;
+    max-width: 75px;
+    overflow: hidden;
+    text-align: right
+}
+
+.team-builder-top .fpstatwrap .fpcurrent.over {
+    color: #b30d0d
+}
+
+.team-builder-top .fpstatwrap .fpcurrent.full {
+    color: #fff000
+}
+
+.team-builder-top .fpstatwrap .fpcurrent b {
+    font-weight: 400;
+    width: 25px;
+    overflow: hidden;
+    text-align: right
+}
+
+.team-builder-top .fpstatwrap .fpmax::before {
+    content: "/";
+    display: inline-block;
+    padding: 0 3px;
+    opacity: .5
+}
+
+.team-builder-top .fpminmaxwrap {
+    min-width: 182px;
+    max-width: 182px;
+    white-space: pre
+}
+
+.team-builder-top .posscorewrap {
+    text-align: right
+}
+
+.team-builder-top .posscorewrap .title {
+    text-align: right;
+    padding: 0;
+    display: block
+}
+
+.team-builder-top .posscorewrap .title::after {
+    display: none
+}
+
+.team-builder-top .posscorewrap .posscore {
+    text-align: right;
+    width: 100%;
+    overflow: hidden;
+    white-space: pre
+}
+
+.team-builder-top .posscorewrap .posscore b {
+    font-weight: 400;
+    width: 25px;
+    overflow: hidden
+}
+
+.team-builder-top .centerwide {
+    flex-grow: 1 !important
+}
+
+.team-builder-top .fpstatwrap.attrgwrap {
+    padding: 5px 0
+}
+
+.team-builder-top .fpstatwrap.attrgwrap b {
+    text-transform: uppercase;
+    white-space: pre;
+    word-wrap: break-word;
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif;
+    font-size: 1.2em;
+    line-height: 1em;
+    display: inline-block;
+    width: 100%;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 10px
+}
+
+.team-builder-top .fpstatwrap.attrgwrap .value {
+    font-family: "Fjalla One","Kanit","Tahoma",sans-serif;
+    display: inline-block;
+    width: 100%;
+    font-size: 2.7em;
+    line-height: 1em;
+    position: relative;
+    z-index: 1;
+    text-shadow: 0 0 5px rgba(0,0,0,.3)
+}
+
+.team-builder-top .fpstatwrap.attrgwrap .list {
+    width: 80px;
+    text-align: center;
+    position: relative
+}
+
+.team-builder-top .fpstatwrap.attrgwrap .list .graphffadd {
+    position: absolute;
+    transition: all .1s ease-in-out;
+    width: 100%;
+    bottom: -5px;
+    height: 0;
+    background: #0c083d;
+    z-index: 0;
+    box-shadow: inset 0px -121px 65px -76px rgba(0,0,0,.75)
+}
+
+.team-builder-top .fpstatwrap.attrgwrap .list .graphffadd.foattrcolor4 {
+    background: #333
+}
+
+.team-builder-top .fpstatwrap.attrgwrap .list .graphffadd.foattrcolor3 {
+    background: #555
+}
+
+.team-builder-top .fpstatwrap.attrgwrap .list .graphffadd.foattrcolor2 {
+    background: #888
+}
+
+.team-builder-top .fpstatwrap.attrgwrap .list .graphffadd.foattrcolor1 {
+    background: #bbb
+}
+
+.focard {
+    background-image: url("/fo4squad/assets/img/fo4cards/c000.png?z");
+    background-size: cover;
+    width: 100px;
+    height: 160px;
+    display: inline-block;
+    position: relative;
+    transition: all .1s ease-in-out
+}
+
+.focard .cardplayerval {
+    font-size: 1em
+}
+
+.focard .cardplayerval.player-name-wrap {
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    bottom: 24px;
+    padding: 0 7px;
+    overflow: hidden
+}
+
+.focard .cardplayerval.player-name-wrap .player-name {
+    display: inline-block;
+    white-space: nowrap;
+    font-size: .8em;
+    line-height: .8em;
+    color: #323035;
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif;
+    font-weight: 600;
+    padding-top: 1px;
+    height: 12px;
+    overflow: visible
+}
+
+.focard .cardplayerval.player-name-wrap .player-name img {
+    display: inline-block;
+    width: 1.5em;
+    height: auto;
+    margin: 0px 2px 0 0;
+    position: relative;
+    top: -2px
+}
+
+.focard .cardplayerval.player-img {
+    width: 80%;
+    position: absolute;
+    bottom: 45.5px;
+    right: 0
+}
+
+.focard .cardplayerval.crests-team {
+    width: 19px;
+    position: absolute;
+    left: 8px;
+    bottom: 48px
+}
+
+.focard .cardplayerval.nation-flag {
+    width: 19px;
+    position: absolute;
+    left: 7px;
+    bottom: 88px
+}
+
+.focard .cardplayerval.pos-val {
+    color: #e4de8d;
+    text-align: left;
+    font-size: 1.2em;
+    position: absolute;
+    left: 4px;
+    bottom: 115px;
+    text-align: center;
+    display: block;
+    width: 25px
+}
+
+.focard .cardplayerval.salary-wrap {
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    bottom: 7px;
+    padding: 0 7px;
+    overflow: hidden
+}
+
+.focard .cardplayerval.salary-wrap .fpbg {
+    width: 19px;
+    height: 19px;
+    overflow: visible;
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif;
+    font-weight: 900;
+    font-size: .7em;
+    line-height: 1.9em;
+    color: #484848
+}
+
+.focard .gradewrap {
+    transform: scale(0.8);
+    position: absolute;
+    right: 2px;
+    bottom: 38px;
+    z-index: 2;
+    display: none
+}
+
+.focard.y100 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c100.png?y")
+}
+
+.focard.y101 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c101.png?y")
+}
+
+.focard.y102 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c102.png?y")
+}
+
+.focard.y103 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c103.png?y")
+}
+
+.focard.y104 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c104.png?y")
+}
+
+.focard.y105 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c105.png?y")
+}
+
+.focard.y106 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c106.png?y")
+}
+
+.focard.y107 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c107.png?y")
+}
+
+.focard.y110 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c110.png?y")
+}
+
+.focard.y111 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c111.png?y")
+}
+
+.focard.y112 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c112.png?y")
+}
+
+.focard.y113 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c113.png?y")
+}
+
+.focard.y114 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c114.png?y")
+}
+
+.focard.y1300 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c1300.png?y")
+}
+
+.focard.y296 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c1300.png?y")
+}
+
+.focard.y201 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c201.png?y")
+}
+
+.focard.y202 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c202.png?y")
+}
+
+.focard.y203 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c203.png?y")
+}
+
+.focard.y206 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c206.png?y")
+}
+
+.focard.y207 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c207.png?y")
+}
+
+.focard.y209 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c209.png?y")
+}
+
+.focard.y210 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c210.png?y")
+}
+
+.focard.y211 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c211.png?y")
+}
+
+.focard.y213 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c213.png?y")
+}
+
+.focard.y214 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c214.png?y")
+}
+
+.focard.y215 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c215.png?y")
+}
+
+.focard.y216 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c216.png?y")
+}
+
+.focard.y217 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c217.png?y")
+}
+
+.focard.y218 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c218.png?y")
+}
+
+.focard.y219 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c219.png?y")
+}
+
+.focard.y220 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c220.png?y")
+}
+
+.focard.y221 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c221.png?y")
+}
+
+.focard.y222 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c222.png?y")
+}
+
+.focard.y224 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c224.png?y")
+}
+
+.focard.y225 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c225.png?y")
+}
+
+.focard.y226 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c226.png?y")
+}
+
+.focard.y227 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c227.png?y")
+}
+
+.focard.y230 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c230.png?y")
+}
+
+.focard.y231 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c231.png?y")
+}
+
+.focard.y233 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c233.png?y")
+}
+
+.focard.y235 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c235.png?y")
+}
+
+.focard.y236 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c236.png?y")
+}
+
+.focard.y237 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c237.png?y")
+}
+
+.focard.y238 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c238.png?y")
+}
+
+.focard.y239 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c239.png?y")
+}
+
+.focard.y240 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c240.png?y")
+}
+
+.focard.y241 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c241.png?y")
+}
+
+.focard.y242 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c242.png?y")
+}
+
+.focard.y243 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c243.png?y")
+}
+
+.focard.y244 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c244.png?y")
+}
+
+.focard.y246 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c246.png?y")
+}
+
+.focard.y247 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c247.png?y")
+}
+
+.focard.y248 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c248.png?y")
+}
+
+.focard.y249 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c249.png?y")
+}
+
+.focard.y250 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c250.png?y")
+}
+
+.focard.y251 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c251.png?y")
+}
+
+.focard.y252 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c252.png?y")
+}
+
+.focard.y253 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c253.png?y")
+}
+
+.focard.y254 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c254.png?y")
+}
+
+.focard.y255 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c255.png?y")
+}
+
+.focard.y256 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c256.png?y")
+}
+
+.focard.y257 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c257.png?y")
+}
+
+.focard.y258 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c258.png?y")
+}
+
+.focard.y259 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c259.png?y")
+}
+
+.focard.y260 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c260.png?y")
+}
+
+.focard.y261 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c261.png?y")
+}
+
+.focard.y262 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c262.png?y")
+}
+
+.focard.y264 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c264.png?y")
+}
+
+.focard.y265 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c265.png?y")
+}
+
+.focard.y266 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c266.png?y")
+}
+
+.focard.y267 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c267.png?y")
+}
+
+.focard.y268 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c268.png?y")
+}
+
+.focard.y270 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c270.png?y")
+}
+
+.focard.y271 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c271.png?y")
+}
+
+.focard.y272 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c272.png?y")
+}
+
+.focard.y273 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c273.png?y")
+}
+
+.focard.y274 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c274.png?y")
+}
+
+.focard.y275 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c275.png?y")
+}
+
+.focard.y276 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c276.png?y")
+}
+
+.focard.y277 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c277.png?y")
+}
+
+.focard.y278 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c278.png?y")
+}
+
+.focard.y279 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c279.png?y")
+}
+
+.focard.y280 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c280.png?y")
+}
+
+.focard.y281 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c281.png?y")
+}
+
+.focard.y283 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c283.png?y")
+}
+
+.focard.y284 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c284.png?y")
+}
+
+.focard.y285 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c285.png?y")
+}
+
+.focard.y286 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c286.png?y")
+}
+
+.focard.y287 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c287.png?y")
+}
+
+.focard.y289 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c289.png?y")
+}
+
+.focard.y290 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c290.png?y")
+}
+
+.focard.y291 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c291.png?y")
+}
+
+.focard.y293 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c293.png?y")
+}
+
+.focard.y294 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c294.png?y")
+}
+
+.focard.y295 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c295.png?y")
+}
+
+.focard.y297 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c297.png?y")
+}
+
+.focard.y298 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c298.png?y")
+}
+
+.focard.y300 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c300.png?y")
+}
+
+.focard.y317 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c317.png?y")
+}
+
+.focard.y318 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c318.png?y")
+}
+
+.focard.y319 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c319.png?y")
+}
+
+.focard.y320 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c320.png?y")
+}
+
+.focard.y321 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c321.png?y")
+}
+
+.focard.y322 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c322.png?y")
+}
+
+.focard.y323 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c323.png?y")
+}
+
+.focard.y500 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c500.png?y")
+}
+
+.focard.y501 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c501.png?y")
+}
+
+.focard.y502 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c502.png?y")
+}
+
+.focard.y503 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c503.png?y")
+}
+
+.focard.y504 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c504.png?y")
+}
+
+.focard.y506 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c506.png?y")
+}
+
+.focard.y507 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c507.png?y")
+}
+
+.focard.y508 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c508.png?y")
+}
+
+.focard.y510 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c510.png?y")
+}
+
+.focard.y511 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c511.png?y")
+}
+
+.focard.y512 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c512.png?y")
+}
+
+.focard.y513 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c513.png?y")
+}
+
+.focard.y514 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c514.png?y")
+}
+
+.focard.y515 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c515.png?y")
+}
+
+.focard.y516 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c516.png?y")
+}
+
+.focard.y801 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c801.png?y")
+}
+
+.focard.y802 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c802.png?y")
+}
+
+.focard.y804 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c804.png?y")
+}
+
+.focard.y805 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c805.png?y")
+}
+
+.focard.y806 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c806.png?y")
+}
+
+.focard.y807 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c807.png?y")
+}
+
+.focard.y808 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c808.png?y")
+}
+
+.focard.y809 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c809.png?y")
+}
+
+.focard.y810 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c810.png?y")
+}
+
+.focard.y811 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c811.png?y")
+}
+
+.focard.y813 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c813.png?y")
+}
+
+.focard.y814 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c814.png?y")
+}
+
+.focard.y815 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c815.png?y")
+}
+
+.focard.y816 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c816.png?y")
+}
+
+.focard.y817 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c817.png?y")
+}
+
+.focard.y818 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c818.png?y")
+}
+
+.focard.y819 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c819.png?y")
+}
+
+.focard.y820 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c820.png?y")
+}
+
+.focard.y821 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c821.png?y")
+}
+
+.focard.y824 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c824.png?y")
+}
+
+.focard.y825 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c825.png?y")
+}
+
+.focard.y826 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c826.png?y")
+}
+
+.focard.y827 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c827.png?y")
+}
+
+.focard.y828 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c828.png?y")
+}
+
+.focard.y829 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c829.png?y")
+}
+
+.focard.y830 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c830.png?y")
+}
+
+.focard.y831 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c831.png?y")
+}
+
+.focard.y832 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c832.png?y")
+}
+
+.focard.y833 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c833.png?y")
+}
+
+.focard.y834 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c834.png?y")
+}
+
+.focard.y835 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c835.png?y")
+}
+
+.focard.y836 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c836.png?y")
+}
+
+.focard.y837 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c837.png?y")
+}
+
+.focard.y838 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c838.png?y")
+}
+
+.focard.y839 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c839.png?y")
+}
+
+.focard.y840 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c840.png?y")
+}
+
+.focard.y841 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c841.png?y")
+}
+
+.focard.y842 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c842.png?y")
+}
+
+.focard.y844 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c844.png?y")
+}
+
+.focard.y845 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c845.png?y")
+}
+
+.focard.y846 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c846.png?y")
+}
+
+.focard.y847 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c847.png?y")
+}
+
+.focard.y849 {
+    background-image: url("/fo4squad/assets/img/fo4cards/c849.png?y")
+}
+
+.focard.dark.y820 .player-name,.focard.dark.y829 .player-name,.focard.dark.y833 .player-name,.focard.dark.y836 .player-name,.focard.dark.y827 .player-name,.focard.dark.y828 .player-name,.focard.dark.y831 .player-name,.focard.dark.y832 .player-name,.focard.dark.y834 .player-name,.focard.dark.y835 .player-name,.focard.dark.y839 .player-name,.focard.dark.y842 .player-name,.focard.dark.y809 .player-name,.focard.dark.y819 .player-name,.focard.dark.y838 .player-name,.focard.dark.y840 .player-name,.focard.dark.y844 .player-name,.focard.dark.y845 .player-name,.focard.dark.y846 .player-name,.focard.dark.y847 .player-name,.focard.dark.y849 .player-name,.focard.dark.y113 .player-name {
+    color: #ddd
+}
+
+.focard.dark.y820 .fpbg.dark,.focard.dark.y829 .fpbg.dark,.focard.dark.y833 .fpbg.dark,.focard.dark.y836 .fpbg.dark,.focard.dark.y827 .fpbg.dark,.focard.dark.y828 .fpbg.dark,.focard.dark.y831 .fpbg.dark,.focard.dark.y832 .fpbg.dark,.focard.dark.y834 .fpbg.dark,.focard.dark.y835 .fpbg.dark,.focard.dark.y839 .fpbg.dark,.focard.dark.y842 .fpbg.dark,.focard.dark.y809 .fpbg.dark,.focard.dark.y819 .fpbg.dark,.focard.dark.y838 .fpbg.dark,.focard.dark.y840 .fpbg.dark,.focard.dark.y844 .fpbg.dark,.focard.dark.y845 .fpbg.dark,.focard.dark.y846 .fpbg.dark,.focard.dark.y847 .fpbg.dark,.focard.dark.y849 .fpbg.dark,.focard.dark.y113 .fpbg.dark {
+    background-image: url("/fo4squad/assets/imgfo4/fp-bg-light.png");
+    color: #ddd
+}
+
+.focard.y825 .player-name,.focard.y839 .player-name,.focard.y841 .player-name {
+    color: #ddd !important
+}
+
+.focard.y825 .fpbg.dark,.focard.y839 .fpbg.dark,.focard.y841 .fpbg.dark {
+    background-image: url("/fo4squad/assets/imgfo4/fp-bg-light.png");
+    color: #ddd
+}
+
+.focard .addplayer {
+    background: rgba(0,0,0,.5);
+    border-radius: 50%;
+    padding: 10px;
+    line-height: 1em;
+    display: inline-block;
+    font-size: 3em;
+    position: relative;
+    bottom: -10px;
+    cursor: pointer
+}
+
+.focard .addplayer::before {
+    content: "";
+    font-weight: 600;
+    font-family: "Font Awesome 5 Free","Font Awesome 5 Brands"
+}
+
+.focard .addplayer:hover {
+    color: #fff000
+}
+
+.focard.active .addplayer {
+    display: none
+}
+
+.focard.active .gradewrap {
+    display: block
+}
+
+.focard.active .poslabel {
+    color: #beb971;
+    text-align: left;
+    font-size: .8em;
+    position: absolute;
+    left: 4px;
+    bottom: 100px;
+    text-align: center;
+    display: block;
+    width: 25px
+}
+
+.focard.light .poslabel {
+    color: #756f16;
+    text-align: left;
+    font-size: .8em;
+    position: absolute;
+    left: 4px;
+    bottom: 100px;
+    text-align: center;
+    display: block;
+    width: 25px
+}
+
+.focard.light .pos-val {
+    color: #757022
+}
+
+.focard .poslabel {
+    margin: 10px 0 0 0;
+    font-size: 1.1rem
+}
+
+.focard .poslb {
+    display: none
+}
+
+.focard.pos-empty .poslb.empty {
+    display: inline-block
+}
+
+.focard.pos-gk .poslb.gk {
+    display: inline-block
+}
+
+.focard.pos-lb .poslb.lb {
+    display: inline-block
+}
+
+.focard.pos-rb .poslb.rb {
+    display: inline-block
+}
+
+.focard.pos-lwb .poslb.lwb {
+    display: inline-block
+}
+
+.focard.pos-rwb .poslb.rwb {
+    display: inline-block
+}
+
+.focard.pos-cb .poslb.cb {
+    display: inline-block
+}
+
+.focard.pos-rcb .poslb.rcb {
+    display: inline-block
+}
+
+.focard.pos-lcb .poslb.lcb {
+    display: inline-block
+}
+
+.focard.pos-ldm .poslb.ldm {
+    display: inline-block
+}
+
+.focard.pos-rdm .poslb.rdm {
+    display: inline-block
+}
+
+.focard.pos-cdm .poslb.cdm {
+    display: inline-block
+}
+
+.focard.pos-lm .poslb.lm {
+    display: inline-block
+}
+
+.focard.pos-rm .poslb.rm {
+    display: inline-block
+}
+
+.focard.pos-rcm .poslb.rcm {
+    display: inline-block
+}
+
+.focard.pos-lcm .poslb.lcm {
+    display: inline-block
+}
+
+.focard.pos-cm .poslb.cm {
+    display: inline-block
+}
+
+.focard.pos-ram .poslb.ram {
+    display: inline-block
+}
+
+.focard.pos-lam .poslb.lam {
+    display: inline-block
+}
+
+.focard.pos-cam .poslb.cam {
+    display: inline-block
+}
+
+.focard.pos-rf .poslb.rf {
+    display: inline-block
+}
+
+.focard.pos-lf .poslb.lf {
+    display: inline-block
+}
+
+.focard.pos-cf .poslb.cf {
+    display: inline-block
+}
+
+.focard.pos-rw .poslb.rw {
+    display: inline-block
+}
+
+.focard.pos-lw .poslb.lw {
+    display: inline-block
+}
+
+.focard.pos-rs .poslb.rs {
+    display: inline-block
+}
+
+.focard.pos-ls .poslb.ls {
+    display: inline-block
+}
+
+.focard.pos-st .poslb.st {
+    display: inline-block
+}
+
+.focard .panel {
+    position: absolute;
+    display: none;
+    flex-direction: column;
+    width: 40px;
+    right: -37px;
+    bottom: 13px;
+    text-align: center;
+    padding: 5px
+}
+
+.focard .panel .btnfo {
+    padding: 5px;
+    background: #fff000;
+    cursor: pointer;
+    color: #a17d0f;
+    border-bottom: 1px solid #a17d0f
+}
+
+.focard .panel .btnfo:hover {
+    background: #c90;
+    color: #3f3005
+}
+
+.focard .panel .btnfo:hover::before {
+    transform: scale(1.3)
+}
+
+.focard .panel .btnfo::before {
+    content: "";
+    font-weight: 600;
+    font-family: "Font Awesome 5 Free","Font Awesome 5 Brands"
+}
+
+.focard .panel .btnfo.player-replace::before {
+    content: ""
+}
+
+.focard .panel .btnfo.viewprofile::before {
+    content: ""
+}
+
+.focard .panel .btnfo:first-child {
+    border-radius: 3px 3px 0 0
+}
+
+.focard .panel .btnfo:last-child {
+    border-radius: 0 0 3px 3px;
+    border-bottom: none
+}
+
+.focard .panel.panel-left {
+    left: -37px
+}
+
+.focard .panel.panel-left .btnfo {
+    border-radius: 3px;
+    background: #7c0c0c;
+    color: #c2b60d
+}
+
+.focard .panel.panel-left .btnfo.player-remove::before {
+    content: ""
+}
+
+.focard .panel.panel-left .btnfo:hover {
+    background: #830000;
+    color: #fff000
+}
+
+.team-builder {
+    display: flex
+}
+
+.team-builder #field-builder {
+    position: relative;
+    width: 100%
+}
+
+.team-builder #field-builder .fieldpic {
+    width: 100%;
+    position: relative
+}
+
+.team-builder #field-builder .focard {
+    position: absolute;
+    display: inline-block;
+    transform-style: preserve-3d
+}
+
+.team-builder #field-builder .focard::after {
+    content: "";
+    display: block;
+    position: absolute;
+    z-index: -1;
+    background: rgba(0,0,0,.2);
+    height: 25px;
+    border-radius: 50%;
+    width: 100%;
+    bottom: -10%;
+    transform: translateZ(-1px)
+}
+
+.team-builder #field-builder .focard.pos-gk {
+    position: relative;
+    bottom: -5px;
+    z-index: 5
+}
+
+.team-builder #field-builder .focard.pos-lb {
+    left: 10%;
+    top: -55%
+}
+
+.team-builder #field-builder .focard.pos-rb {
+    right: 10%;
+    top: -55%
+}
+
+.team-builder #field-builder .focard.pos-lwb {
+    left: 5%;
+    top: -65%
+}
+
+.team-builder #field-builder .focard.pos-rwb {
+    right: 5%;
+    top: -65%
+}
+
+.team-builder #field-builder .focard.pos-cb {
+    left: calc(50% - 50px);
+    top: -45%;
+    z-index: 4
+}
+
+.team-builder #field-builder .focard.pos-rcb {
+    right: 32%;
+    top: -50%;
+    z-index: 1
+}
+
+.team-builder #field-builder .focard.pos-lcb {
+    left: 32%;
+    top: -50%;
+    z-index: 1
+}
+
+.team-builder #field-builder .focard.pos-cdm {
+    top: -10%;
+    left: calc(50% - 50px);
+    z-index: 3
+}
+
+.team-builder #field-builder .focard.pos-rdm {
+    right: 32%;
+    top: -5%;
+    z-index: 1
+}
+
+.team-builder #field-builder .focard.pos-ldm {
+    left: 32%;
+    top: -5%;
+    z-index: 1
+}
+
+.team-builder #field-builder .focard.pos-lm {
+    left: 10%;
+    top: -40%
+}
+
+.team-builder #field-builder .focard.pos-rm {
+    right: 10%;
+    top: -40%
+}
+
+.team-builder #field-builder .focard.pos-rcm {
+    right: 28%;
+    top: -25%
+}
+
+.team-builder #field-builder .focard.pos-lcm {
+    left: 28%;
+    top: -25%
+}
+
+.team-builder #field-builder .focard.pos-cm {
+    top: -25%;
+    left: calc(50% - 50px);
+    z-index: 2
+}
+
+.team-builder #field-builder .focard.pos-ram {
+    right: 32%;
+    top: -55%;
+    z-index: 0
+}
+
+.team-builder #field-builder .focard.pos-lam {
+    left: 32%;
+    top: -55%;
+    z-index: 0
+}
+
+.team-builder #field-builder .focard.pos-cam {
+    top: -70%;
+    left: calc(50% - 50px);
+    z-index: 1
+}
+
+.team-builder #field-builder .focard.pos-cf {
+    top: -10%;
+    left: calc(50% - 50px);
+    z-index: 1
+}
+
+.team-builder #field-builder .focard.pos-rf {
+    right: 32%;
+    top: -15px
+}
+
+.team-builder #field-builder .focard.pos-lf {
+    left: 32%;
+    top: -15px
+}
+
+.team-builder #field-builder .focard.pos-rs {
+    right: 32%;
+    top: -50px
+}
+
+.team-builder #field-builder .focard.pos-ls {
+    left: 32%;
+    top: -50px
+}
+
+.team-builder #field-builder .focard.pos-st {
+    top: -30%;
+    left: calc(50% - 50px);
+    z-index: 0
+}
+
+.team-builder #field-builder .focard.pos-lw {
+    left: 14%;
+    top: -15%
+}
+
+.team-builder #field-builder .focard.pos-rw {
+    right: 14%;
+    top: -15%
+}
+
+.team-builder #field-builder.fo343 .focard.pos-rcm,.team-builder #field-builder.fo343f .focard.pos-rcm,.team-builder #field-builder.fo31213 .focard.pos-rcm,.team-builder #field-builder.fo3142 .focard.pos-rcm,.team-builder #field-builder.fo32212 .focard.pos-rcm,.team-builder #field-builder.fo3232 .focard.pos-rcm,.team-builder #field-builder.fo3412 .focard.pos-rcm,.team-builder #field-builder.fo51211 .focard.pos-rcm,.team-builder #field-builder.fo532 .focard.pos-rcm,.team-builder #field-builder.fo5212 .focard.pos-rcm,.team-builder #field-builder.fo541 .focard.pos-rcm,.team-builder #field-builder.fo523 .focard.pos-rcm {
+    right: 33%;
+    top: -30%
+}
+
+.team-builder #field-builder.fo343 .focard.pos-lcm,.team-builder #field-builder.fo343f .focard.pos-lcm,.team-builder #field-builder.fo31213 .focard.pos-lcm,.team-builder #field-builder.fo3142 .focard.pos-lcm,.team-builder #field-builder.fo32212 .focard.pos-lcm,.team-builder #field-builder.fo3232 .focard.pos-lcm,.team-builder #field-builder.fo3412 .focard.pos-lcm,.team-builder #field-builder.fo51211 .focard.pos-lcm,.team-builder #field-builder.fo532 .focard.pos-lcm,.team-builder #field-builder.fo5212 .focard.pos-lcm,.team-builder #field-builder.fo541 .focard.pos-lcm,.team-builder #field-builder.fo523 .focard.pos-lcm {
+    left: 33%;
+    top: -30%
+}
+
+.team-builder #field-builder.fo343 .focard.pos-rcb,.team-builder #field-builder.fo343f .focard.pos-rcb,.team-builder #field-builder.fo31213 .focard.pos-rcb,.team-builder #field-builder.fo3142 .focard.pos-rcb,.team-builder #field-builder.fo32212 .focard.pos-rcb,.team-builder #field-builder.fo3232 .focard.pos-rcb,.team-builder #field-builder.fo3412 .focard.pos-rcb,.team-builder #field-builder.fo51211 .focard.pos-rcb,.team-builder #field-builder.fo532 .focard.pos-rcb,.team-builder #field-builder.fo5212 .focard.pos-rcb,.team-builder #field-builder.fo541 .focard.pos-rcb,.team-builder #field-builder.fo523 .focard.pos-rcb {
+    right: 25%
+}
+
+.team-builder #field-builder.fo343 .focard.pos-lcb,.team-builder #field-builder.fo343f .focard.pos-lcb,.team-builder #field-builder.fo31213 .focard.pos-lcb,.team-builder #field-builder.fo3142 .focard.pos-lcb,.team-builder #field-builder.fo32212 .focard.pos-lcb,.team-builder #field-builder.fo3232 .focard.pos-lcb,.team-builder #field-builder.fo3412 .focard.pos-lcb,.team-builder #field-builder.fo51211 .focard.pos-lcb,.team-builder #field-builder.fo532 .focard.pos-lcb,.team-builder #field-builder.fo5212 .focard.pos-lcb,.team-builder #field-builder.fo541 .focard.pos-lcb,.team-builder #field-builder.fo523 .focard.pos-lcb {
+    left: 25%
+}
+
+.team-builder #field-builder.fo3142 .focard.pos-rcm,.team-builder #field-builder.fo3412 .focard.pos-rcm,.team-builder #field-builder.fo5212 .focard.pos-rcm {
+    right: 30%
+}
+
+.team-builder #field-builder.fo3142 .focard.pos-lcm,.team-builder #field-builder.fo3412 .focard.pos-lcm,.team-builder #field-builder.fo5212 .focard.pos-lcm {
+    left: 30%
+}
+
+.team-builder #field-builder.fo3232 .focard.pos-cf,.team-builder #field-builder.fo442f .focard.pos-cf {
+    top: 10%
+}
+
+.team-builder #field-builder.fo4222a .focard.pos-ram,.team-builder #field-builder.fo4231 .focard.pos-ram {
+    right: 25%;
+    top: -58%
+}
+
+.team-builder #field-builder.fo4222a .focard.pos-lam,.team-builder #field-builder.fo4231 .focard.pos-lam {
+    left: 25%;
+    top: -58%
+}
+
+.team-builder #field-builder.fo4321 .focard.pos-ram {
+    right: 28%;
+    top: -60%
+}
+
+.team-builder #field-builder.fo4321 .focard.pos-lam {
+    left: 28%;
+    top: -60%
+}
+
+.team-builder #field-builder.fo4132 .focard.pos-cm {
+    top: -55%
+}
+
+.team-builder #field-builder.fo4132 .focard.pos-cdm {
+    top: -5%
+}
+
+.team-builder #field-builder.fo4312 .focard.pos-cam {
+    top: -75%
+}
+
+.team-builder #field-builder.fo4312 .focard.pos-cm {
+    top: -17%
+}
+
+.team-builder #field-builder.fo532 .focard.pos-rcm {
+    right: 28%;
+    top: -30%
+}
+
+.team-builder #field-builder.fo532 .focard.pos-lcm {
+    left: 28%;
+    top: -30%
+}
+
+.team-builder #field-builder .frow-wrap {
+    display: flex;
+    flex-direction: column;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    position: absolute;
+    z-index: 1;
+    width: 100%;
+    height: 100%
+}
+
+.team-builder #field-builder .frow-wrap .frow {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    text-align: center
+}
+
+.team-builder .focard:hover,.team-builder .focard.staybig {
+    transform: scale(1.3);
+    z-index: 9 !important
+}
+
+.team-builder .focard:hover::after,.team-builder .focard.staybig::after {
+    display: none !important
+}
+
+.team-builder .focard:hover.active .panel,.team-builder .focard.staybig.active .panel {
+    display: flex
+}
+
+.team-builder .benchsub {
+    text-align: center;
+    padding: 20px 0 0 0
+}
+
+.team-builder .benchsub .focard {
+    margin: 0 3px;
+    vertical-align: top
+}
+
+.team-builder .teamlist-wrap,.team-builder .field-builder-wrap {
+    position: relative;
+    flex: 1 1 auto !important
+}
+
+.team-builder .teamlist-wrap {
+    padding-left: 15px;
+    min-width: 320px
+}
+
+.team-builder .adsbgdark {
+    margin-bottom: 10px
+}
+
+.webui-popover {
+    width: 220px;
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif;
+    border: none
+}
+
+.webui-popover .webui-popover-content {
+    padding: 7px 7px 3px;
+    overflow: hidden;
+    position: relative
+}
+
+.webui-popover .webui-popover-title {
+    padding: 3px 7px
+}
+
+.webui-popover .close {
+    position: absolute;
+    right: -7px;
+    top: 0
+}
+
+.webui-popover .close:after {
+    font-size: 2em
+}
+
+.webui-popover .gradeFormWrap {
+    display: flex;
+    flex-wrap: wrap;
+    min-width: calc(100% + 4px);
+    position: relative;
+    left: -2px
+}
+
+.webui-popover .gradeFormWrap label {
+    flex-basis: 20%;
+    margin: 0 0px 2px;
+    padding: 0 2px 2px
+}
+
+.webui-popover .gradeFormWrap b {
+    border: none;
+    color: #eee;
+    border-radius: 3px;
+    font-weight: 900
+}
+
+.webui-popover .gradeFormWrap .grade1 b {
+    background: #45494f
+}
+
+.webui-popover .gradeFormWrap .grade2 b,.webui-popover .gradeFormWrap .grade3 b,.webui-popover .gradeFormWrap .grade4 b {
+    background: #c27656
+}
+
+.webui-popover .gradeFormWrap .grade5 b,.webui-popover .gradeFormWrap .grade6 b,.webui-popover .gradeFormWrap .grade7 b {
+    background: #a4aab3
+}
+
+.webui-popover .gradeFormWrap .grade8 b,.webui-popover .gradeFormWrap .grade9 b,.webui-popover .gradeFormWrap .grade10 b {
+    background: #c0a02e
+}
+
+.webui-popover .gradeFormWrap .grade11 b,.webui-popover .gradeFormWrap .grade12 b,.webui-popover .gradeFormWrap .grade13 b {
+    background: #2ea2e5
+}
+
+.webui-popover .gradeFormWrap input:checked+b {
+    border: none;
+    color: #fff000;
+    text-shadow: 0 0 3px rgba(0,0,0,.3);
+    box-shadow: 0 0 0 2px #6d4b18
+}
+
+.webui-popover .gradeFormWrap .grade1 input:checked+b {
+    box-shadow: 0 0 0 2px #d8b98b
+}
+
+.adsblockmsg {
+    border: 5px dashed #444;
+    padding: 40px;
+    text-align: center;
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif;
+    font-size: 2em
+}
+
+.adsblockmsg b {
+    color: #c90;
+    display: inline-block
+}
+
+.table-fifaaddict-dark {
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif
+}
+
+.table-fifaaddict-dark thead {
+    border-top: 3px solid #111
+}
+
+.table-fifaaddict-dark thead th,.table-fifaaddict-dark .devidesub {
+    border-top: none;
+    line-height: 14px;
+    border-bottom: 2px solid #c90;
+    background: #111;
+    font-size: 13px;
+    font-weight: 700
+}
+
+.table-fifaaddict-dark th,.table-fifaaddict-dark td {
+    border-bottom: none;
+    padding: 3px 5px
+}
+
+.table-fifaaddict-dark th {
+    text-transform: uppercase;
+    padding: 7px 5px;
+    line-height: 14px
+}
+
+.table-fifaaddict-dark th b {
+    font-weight: 700
+}
+
+.table-fifaaddict-dark tr td {
+    border-top: none;
+    border-bottom: 1px solid #333
+}
+
+.table-fifaaddict-dark td.ovr,.table-fifaaddict-dark td.grade,.table-fifaaddict-dark td.fp,.table-fifaaddict-dark th.ovr,.table-fifaaddict-dark th.grade,.table-fifaaddict-dark th.fp {
+    text-align: center;
+    vertical-align: middle
+}
+
+.table-fifaaddict-dark td.pos {
+    width: 43px;
+    max-width: 43px;
+    overflow: hidden
+}
+
+.table-fifaaddict-dark th.fp,.table-fifaaddict-dark td.fp {
+    width: 30px;
+    padding: 0
+}
+
+.table-fifaaddict-dark .fpbg {
+    width: 22px;
+    height: 22px;
+    line-height: 22px;
+    font-size: 12px
+}
+
+.table-fifaaddict-dark th.ovr,.table-fifaaddict-dark td.ovr {
+    width: 40px;
+    padding: 3px 0;
+    text-align: right;
+    padding-right: 5px
+}
+
+.table-fifaaddict-dark th.grade,.table-fifaaddict-dark td.grade {
+    width: 50px;
+    padding: 0px 0
+}
+
+.table-fifaaddict-dark td.ovr {
+    font-weight: 700
+}
+
+.table-fifaaddict-dark td.ovr .cardplayerval {
+    display: inline-block;
+    width: 100%;
+    text-align: right
+}
+
+.table-fifaaddict-dark td.pos {
+    font-family: "Fjalla One","Kanit","Tahoma",sans-serif;
+    vertical-align: middle
+}
+
+.table-fifaaddict-dark b.pos {
+    text-transform: uppercase;
+    line-height: 11px;
+    font-size: 16px;
+    position: relative;
+    top: 1px;
+    left: -4px
+}
+
+.table-fifaaddict-dark .player-name {
+    font-weight: 700;
+    padding: 0px 0 0 0;
+    position: relative;
+    font-size: 1em;
+    font-weight: 500;
+    line-height: 1em;
+    bottom: -1px
+}
+
+.table-fifaaddict-dark .player-name img {
+    width: 20px;
+    margin-right: 3px;
+    top: -2px;
+    position: relative
+}
+
+.table-fifaaddict-dark .gradewrap {
+    position: relative;
+    top: 2px
+}
+
+.table-fifaaddict-dark .devidesub {
+    font-size: 13px;
+    text-transform: uppercase;
+    background: #181818;
+    border-top: 5px solid #1c272d
+}
+
+.table-fifaaddict-dark tr {
+    background: rgba(0,0,0,0);
+    transition: all .5s ease-in-out
+}
+
+.table-fifaaddict-dark tr.active {
+    background: #000
+}
+
+.table-fifaaddict-dark tr.active * {
+    color: #fff000
+}
+
+.btn {
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif;
+    text-transform: uppercase
+}
+
+#cleardatafo4sq {
+    position: absolute;
+    right: 0;
+    font-weight: 500;
+    background: #121212;
+    cursor: pointer;
+    color: #666;
+    border: none
+}
+
+#cleardatafo4sq::before {
+    content: "";
+    font-family: "Font Awesome 5 Free","Font Awesome 5 Brands";
+    font-weight: 900;
+    position: relative;
+    margin-right: 5px;
+    top: -1px
+}
+
+#cleardatafo4sq:hover {
+    background: #b30000;
+    cursor: pointer;
+    color: #fff000
+}
+
+.shortlist-pop-btn {
+    display: none
+}
+
+#thefooter .textlink a,#thefooter .powerbywrap {
+    font-family: "Noto Sans SC","Noto Sans KR","Noto Sans Thai UI",Tahoma,sans-serif;
+    word-spacing: normal
+}
+
+#thefooter .powerbywrap {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center
+}
+
+#thefooter .inner {
+    display: flex;
+    flex-direction: column;
+    height: 100%
+}
+
+#thefooter .inner>div {
+    flex: 1
+}
+
+.adsfooter {
+    margin: 20px 0 30px;
+    height: 100%
+}
+
+.adsbgdark {
+    background: #1d1d1d;
+    padding: 20px
+}
+
+#neodubug {
+    position: fixed;
+    width: 300px;
+    font-size: 13px;
+    padding: 50px 0 0;
+    right: 0;
+    top: 0
+}
+
+#neodubug pre {
+    height: 300
+}
+
+.focard.fadeIn,.focard.fadeOut {
+    animation-duration: .15s
+}
+
+.spinnow {
+    animation-name: spinner;
+    animation-timing-function: linear;
+    animation-iteration-count: 1;
+    animation-duration: .05s;
+    transform-style: preserve-3d
+}
+
+@keyframes spinner {
+    from {
+        transform: rotateY(0deg)
+    }
+
+    to {
+        transform: rotateY(-360deg)
+    }
+}
+
+.flip-horizontal-top {
+    animation: flip-horizontal-top .1s cubic-bezier(0.455, 0.03, 0.515, 0.955) 3 both
+}
+
+.flip-horizontal-top-inf {
+    animation: flip-horizontal-top .1s cubic-bezier(0.455, 0.03, 0.515, 0.955) infinite both
+}
+
+@keyframes flip-horizontal-top {
+    0% {
+        transform: rotateX(0)
+    }
+
+    100% {
+        transform: rotateX(180deg)
+    }
+}
+
+.fade-in-top {
+    animation: fade-in-top .3s cubic-bezier(0.39, 0.575, 0.565, 1) both
+}
+
+@keyframes fade-in-top {
+    0% {
+        transform: translateY(-50px);
+        opacity: 0
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1
+    }
+}
+
+.draggable--is-dragging .focard.draggable-source--is-dragging {
+    border: 2px dashed #900;
+    background-image: none
+}
+
+.draggable--is-dragging .focard.draggable-source--is-dragging .cardplayerval {
+    display: none
+}
+
+.locale-vn .fpstatwrap.attrgwrap b {
+    font-size: .92em
+}
+
+.locale-th .table-fifaaddict-dark th.name b {
+    font-weight: 600;
+    font-size: 1.2em;
+    position: relative;
+    top: 0px
+}
+
+.locale-th .formationswrap h3 b {
+    font-size: .9em !important
+}

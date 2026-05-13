@@ -1,0 +1,751 @@
+{
+    "dbrelate": [
+        {
+            "uid": "aanrrnoyr",
+            "pos1": "CDM",
+            "pos2": "CM",
+            "pos1val": 109,
+            "pos2val": 107,
+            "team_id": "325",
+            "team_name": "Galatasaray",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Torreira",
+            "pos": "CDM",
+            "year": "840",
+            "skill_level": "3",
+            "attrA": 26,
+            "attrB": 109,
+            "attrC": 116,
+            "year_short": "LE"
+        },
+        {
+            "uid": "aavznqdgw",
+            "pos1": "CDM",
+            "pos2": "CM",
+            "pos1val": 104,
+            "pos2val": 103,
+            "team_id": "325",
+            "team_name": "Galatasaray",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Torreira",
+            "pos": "CDM",
+            "year": "856",
+            "skill_level": "3",
+            "attrA": 23,
+            "attrB": 104,
+            "attrC": 110,
+            "year_short": "25UCL"
+        },
+        {
+            "uid": "agykykqq",
+            "pos1": "CDM",
+            "pos2": "CM",
+            "pos1val": 99,
+            "pos2val": 98,
+            "team_id": "325",
+            "team_name": "Galatasaray",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Torreira",
+            "pos": "CDM",
+            "year": "273",
+            "skill_level": "3",
+            "attrA": 21,
+            "attrB": 99,
+            "attrC": 109,
+            "year_short": "WC22"
+        },
+        {
+            "uid": "avwnjblkn",
+            "pos1": "CDM",
+            "pos2": "CM",
+            "pos1val": 82,
+            "pos2val": 80,
+            "team_id": "325",
+            "team_name": "Galatasaray",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Torreira",
+            "pos": "CDM",
+            "year": "508",
+            "skill_level": "3",
+            "attrA": 14,
+            "attrB": 82,
+            "attrC": 87,
+            "year_short": "21PL"
+        },
+        {
+            "uid": "avdbonqbb",
+            "pos1": "CDM",
+            "pos2": "CM",
+            "pos1val": 81,
+            "pos2val": 79,
+            "team_id": "325",
+            "team_name": "Galatasaray",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Torreira",
+            "pos": "CDM",
+            "year": "506",
+            "skill_level": "3",
+            "attrA": 14,
+            "attrB": 81,
+            "attrC": 84,
+            "year_short": "20A"
+        },
+        {
+            "uid": "avdrlazam",
+            "pos1": "CDM",
+            "pos2": "CM",
+            "pos1val": 80,
+            "pos2val": 78,
+            "team_id": "325",
+            "team_name": "Galatasaray",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Torreira",
+            "pos": "CDM",
+            "year": "502",
+            "skill_level": "3",
+            "attrA": 13,
+            "attrB": 80,
+            "attrC": 85,
+            "year_short": "19A"
+        },
+        {
+            "uid": "avdrnajby",
+            "pos1": "CDM",
+            "pos2": "CM",
+            "pos1val": 78,
+            "pos2val": 76,
+            "team_id": "325",
+            "team_name": "Galatasaray",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Torreira",
+            "pos": "CDM",
+            "year": "501",
+            "skill_level": "3",
+            "attrA": 12,
+            "attrB": 78,
+            "attrC": 82,
+            "year_short": "18S"
+        },
+        {
+            "uid": "azobvgjg",
+            "pos1": "CM",
+            "pos1val": 77,
+            "team_id": "325",
+            "team_name": "Galatasaray",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Torreira",
+            "pos": "CM",
+            "year": "207",
+            "skill_level": "3",
+            "attrA": 12,
+            "attrB": 77,
+            "attrC": 85,
+            "year_short": "TT"
+        },
+        {
+            "uid": "aqnqagdd",
+            "pos1": "CDM",
+            "pos2": "CM",
+            "pos1val": 75,
+            "pos2val": 74,
+            "team_id": "325",
+            "team_name": "Galatasaray",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Torreira",
+            "pos": "CDM",
+            "year": "242",
+            "skill_level": "3",
+            "attrA": 10,
+            "attrB": 75,
+            "attrC": 79,
+            "year_short": "20UCL"
+        },
+        {
+            "uid": "azowaala",
+            "pos1": "CM",
+            "pos1val": 74,
+            "team_id": "325",
+            "team_name": "Galatasaray",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Torreira",
+            "pos": "CM",
+            "year": "206",
+            "skill_level": "3",
+            "attrA": 9,
+            "attrB": 74,
+            "attrC": 82,
+            "year_short": "TB"
+        },
+        {
+            "uid": "avdlydplr",
+            "pos1": "CM",
+            "pos2": "CDM",
+            "pos1val": 74,
+            "pos2val": 75,
+            "team_id": "325",
+            "team_name": "Galatasaray",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Torreira",
+            "pos": "CM",
+            "year": "500",
+            "skill_level": "4",
+            "attrA": 11,
+            "attrB": 74,
+            "attrC": 81,
+            "year_short": "18A"
+        },
+        {
+            "uid": "alkkqvdj",
+            "pos1": "CDM",
+            "pos2": "CM",
+            "pos1val": 72,
+            "pos2val": 71,
+            "team_id": "325",
+            "team_name": "Galatasaray",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Torreira",
+            "pos": "CDM",
+            "year": "300",
+            "skill_level": "3",
+            "attrA": 9,
+            "attrB": 72,
+            "attrC": 81,
+            "year_short": "LIVE"
+        }
+    ],
+    "attr": {
+        "sprintspeed": {
+            "name": "T\u1ed1c \u0111\u1ed9",
+            "value": 64
+        },
+        "acceleration": {
+            "name": "T\u0103ng t\u1ed1c",
+            "value": 71
+        },
+        "finishing": {
+            "name": "D\u1ee9t \u0111i\u1ec3m",
+            "value": 63
+        },
+        "shotpower": {
+            "name": "L\u1ef1c s\u00fat",
+            "value": 71
+        },
+        "longshots": {
+            "name": "S\u00fat xa",
+            "value": 65
+        },
+        "positioning": {
+            "name": "Ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 67
+        },
+        "volleys": {
+            "name": "V\u00f4-l\u00ea",
+            "value": 60
+        },
+        "penalties": {
+            "name": "Penalty",
+            "value": 42
+        },
+        "shortpassing": {
+            "name": "Ch.ng\u1eafn",
+            "value": 73
+        },
+        "vision": {
+            "name": "T\u1ea7m nh\u00ecn",
+            "value": 70
+        },
+        "crossing": {
+            "name": "T\u1ea1t b\u00f3ng",
+            "value": 64
+        },
+        "longpassing": {
+            "name": "Ch.d\u00e0i",
+            "value": 70
+        },
+        "freekickaccuracy": {
+            "name": "\u0110\u00e1 ph\u1ea1t",
+            "value": 64
+        },
+        "curve": {
+            "name": "S\u00fat xo\u00e1y",
+            "value": 62
+        },
+        "dribbling": {
+            "name": "R\u00ea b\u00f3ng",
+            "value": 70
+        },
+        "ballcontrol": {
+            "name": "Gi\u1eef b\u00f3ng",
+            "value": 72
+        },
+        "agility": {
+            "name": "Kh\u00e9o l\u00e9o",
+            "value": 72
+        },
+        "balance": {
+            "name": "Th\u0103ng b\u1eb1ng",
+            "value": 73
+        },
+        "reactions": {
+            "name": "Ph\u1ea3n \u1ee9ng",
+            "value": 74
+        },
+        "marking": {
+            "name": "K\u00e8m ng\u01b0\u1eddi",
+            "value": 74
+        },
+        "standingtackle": {
+            "name": "L\u1eafy b\u00f3ng",
+            "value": 72
+        },
+        "interceptions": {
+            "name": "C\u1eaft b\u00f3ng",
+            "value": 73
+        },
+        "headingaccuracy": {
+            "name": "\u0110\u00e1nh \u0111\u1ea7u",
+            "value": 55
+        },
+        "slidingtackle": {
+            "name": "Xo\u1ea1c b\u00f3ng",
+            "value": 72
+        },
+        "strength": {
+            "name": "S\u1ee9c m\u1ea1nh",
+            "value": 61
+        },
+        "stamina": {
+            "name": "Th\u1ec3 l\u1ef1c",
+            "value": 81
+        },
+        "aggression": {
+            "name": "Quy\u1ebft \u0111o\u00e1n",
+            "value": 78
+        },
+        "jumping": {
+            "name": "Nh\u1ea3y",
+            "value": 67
+        },
+        "composure": {
+            "name": "Binh t\u0129nh",
+            "value": 74
+        },
+        "gkdiving": {
+            "name": "TM \u0111\u1ed5 ng\u01b0\u1eddi",
+            "value": 4
+        },
+        "gkhandling": {
+            "name": "TM b\u1eaft b\u00f3ng",
+            "value": 4
+        },
+        "gkkicking": {
+            "name": "TM ph\u00e1t b\u00f3ng",
+            "value": 11
+        },
+        "gkreflexes": {
+            "name": "TM ph\u1ea3n x\u1ea1",
+            "value": 8
+        },
+        "gkpositioning": {
+            "name": "TM ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 6
+        }
+    },
+    "traits": {
+        "team-player": {
+            "id": "40",
+            "name": "Team Player (Hidden)",
+            "desc": "Team Player"
+        },
+        "long-passer": {
+            "id": "15",
+            "name": "Chuy\u1ec1n d\u00e0i (AI)",
+            "desc": "H\u00e3y th\u1ef1c hi\u1ec7n nh\u1eefng \u0111\u01b0\u1eddng chuy\u1ec1n d\u00e0i"
+        },
+        "leadership": {
+            "id": "10",
+            "name": "L\u00e3nh \u0111\u1ea1o (Hidden)",
+            "desc": "Ph\u1ea9m ch\u1ea5t \u0111\u1ed9i tr\u01b0\u1edfng c\u1ee7a \u0111\u1ed9i, c\u00f3 kh\u1ea3 n\u0103ng l\u00e3nh \u0111\u1ea1o t\u1ed1t"
+        },
+        "dives-into-tackles": {
+            "id": "7",
+            "name": "Xo\u1ea1c b\u00f3ng (AI)",
+            "desc": "Th\u01b0\u1eddng xuy\u00ean xo\u1ea1c b\u00f3ng"
+        }
+    },
+    "db": {
+        "uid": "alkkqvdj",
+        "year": 300,
+        "name": "Lucas Torreira",
+        "name_short": "L. Torreira",
+        "ovr_ori": "0",
+        "height": 166,
+        "weight": 60,
+        "birthdate": "11.2.1996",
+        "age": 30,
+        "number": 34,
+        "league_id": 68,
+        "league_name": "T\u00fcrkiye S\u00fcper Lig",
+        "team_id": 325,
+        "team_name": "Galatasaray",
+        "team_search": "Galatasaray \uac08\ub77c\ud0c0\uc0ac\ub77c\uc774  \u52a0\u62c9\u5854\u8428\u96f7 \u0e01\u0e32\u0e25\u0e32\u0e15\u0e32\u0e0b\u0e32\u0e44\u0e23 ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 60,
+        "nation_search": "Uruguay \uc6b0\ub8e8\uacfc\uc774 \u4e4c\u62c9\u572d \u0e2d\u0e38\u0e23\u0e38\u0e01\u0e27\u0e31\u0e22",
+        "pos1": "CDM",
+        "pos2": "CM",
+        "pos1val": 72,
+        "pos2val": 71,
+        "foot_pref": "right",
+        "foot_weak": "3",
+        "salary": 9,
+        "salary_kr": "0",
+        "allstat": 2007,
+        "workrate_def": "high",
+        "workrate_att": "mid",
+        "skill_level": 3,
+        "liveperf": 0,
+        "liveperfamount": 0,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "2",
+        "server": "th,vn,kr,cn",
+        "data_hash": "bab5dba35ef6d869d374480cda921b50",
+        "updated_at": null,
+        "team_slug": "galatasaray",
+        "league_slug": "turkiye-super-lig",
+        "nation_name": "Uruguay",
+        "bodytype_name": "TB",
+        "attrgroup": {
+            "labels": [
+                "T\u1ed1c \u0111\u1ed9",
+                "S\u00fat",
+                "Chuy\u1ec1n",
+                "R\u00ea b\u00f3ng",
+                "Ph\u00f2ng th\u1ee7",
+                "Th\u1ec3 l\u1ef1c"
+            ],
+            "data": [
+                70,
+                67,
+                72,
+                74,
+                74,
+                72
+            ]
+        },
+        "season_full": "2025 LIVE",
+        "season_name": "live",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 72,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 66,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 68,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 69,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 69,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 69,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 71,
+                "rec_direction": "rec-right"
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 72,
+                "rec_direction": "rec-right"
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 71,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 71,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 69,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 13,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "cdm",
+        "reputation": "Top Class",
+        "clubcareer": {
+            "1": {
+                "year": "2022",
+                "loan": false,
+                "teamname": "Galatasaray",
+                "teamlink": "league=turkiye-super-lig&team=galatasaray",
+                "teamcolor": false
+            },
+            "2": {
+                "year": "2022 - 2022",
+                "loan": false,
+                "teamname": "Arsenal",
+                "teamlink": "teamcolor=arsenal",
+                "teamcolor": true
+            },
+            "3": {
+                "year": "2021 - 2022",
+                "loan": true,
+                "teamname": "Fiorentina",
+                "teamlink": "league=italy-serie-a&team=fiorentina",
+                "teamcolor": false
+            },
+            "4": {
+                "year": "2020 - 2021",
+                "loan": true,
+                "teamname": "Atl\u00e9tico de Madrid",
+                "teamlink": "teamcolor=atletico-de-madrid",
+                "teamcolor": true
+            },
+            "5": {
+                "year": "2018 - 2020",
+                "loan": false,
+                "teamname": "Arsenal",
+                "teamlink": "teamcolor=arsenal",
+                "teamcolor": true
+            },
+            "6": {
+                "year": "2016 - 2018",
+                "loan": false,
+                "teamname": "Sampdoria",
+                "teamlink": "league=italy-serie-b&team=sampdoria",
+                "teamcolor": false
+            },
+            "7": {
+                "year": "2014 - 2016",
+                "loan": false,
+                "teamname": "Pescara",
+                "teamlink": "league=italy-serie-b&team=pescara",
+                "teamcolor": false
+            }
+        }
+    },
+    "pre": {
+        "uid": "alkkqvdj",
+        "year": 300,
+        "name": "Lucas Torreira",
+        "name_short": "L. Torreira",
+        "ovr_ori": "0",
+        "height": 166,
+        "weight": 60,
+        "birthdate": "11.2.1996",
+        "age": 30,
+        "number": 34,
+        "league_id": 68,
+        "league_name": "T\u00fcrkiye S\u00fcper Lig",
+        "team_id": 325,
+        "team_name": "Galatasaray",
+        "team_search": "Galatasaray \uac08\ub77c\ud0c0\uc0ac\ub77c\uc774  \u52a0\u62c9\u5854\u8428\u96f7 \u0e01\u0e32\u0e25\u0e32\u0e15\u0e32\u0e0b\u0e32\u0e44\u0e23 ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 60,
+        "nation_search": "Uruguay \uc6b0\ub8e8\uacfc\uc774 \u4e4c\u62c9\u572d \u0e2d\u0e38\u0e23\u0e38\u0e01\u0e27\u0e31\u0e22",
+        "pos1": "CDM",
+        "pos2": "CM",
+        "foot_pref": "right",
+        "foot_weak": "3",
+        "salary": 9,
+        "salary_kr": "0",
+        "workrate_def": "high",
+        "workrate_att": "mid",
+        "skill_level": 3,
+        "class": 3,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "2",
+        "server": "th,vn,kr,cn",
+        "data_hash": "bab5dba35ef6d869d374480cda921b50",
+        "updated_at": null,
+        "nation_slug": "uruguay",
+        "team_slug": "galatasaray",
+        "league_slug": "turkiye-super-lig",
+        "nation_name": "Uruguay",
+        "bodytype_name": "TB",
+        "attrgroup": {
+            "labels": [
+                "T\u1ed1c \u0111\u1ed9",
+                "S\u00fat",
+                "Chuy\u1ec1n",
+                "R\u00ea b\u00f3ng",
+                "Ph\u00f2ng th\u1ee7",
+                "Th\u1ec3 l\u1ef1c"
+            ],
+            "data": [
+                70,
+                67,
+                72,
+                74,
+                74,
+                72
+            ]
+        },
+        "season_full": "2025 LIVE",
+        "season_name": "live",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 72,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 66,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 68,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 69,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 69,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 69,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 71,
+                "rec_direction": "rec-right"
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 72,
+                "rec_direction": "rec-right"
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 71,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 71,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 69,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 13,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "cdm",
+        "reputation": "Top Class",
+        "clubcareer": true
+    },
+    "meta": {
+        "title": "Lucas Torreira LIVE - FC Online - D\u1eef li\u1ec7u c\u1ea7u th\u1ee7 - FIFA Online 4",
+        "desc": "Lucas Torreira (m\u00f9a gi\u1ea3i 2025 LIVE, sinh ng\u00e0y 11 th\u00e1ng 2 n\u0103m 1996), 30 tu\u1ed5i, l\u00e0 m\u1ed9t c\u1ea7u th\u1ee7 b\u00f3ng \u0111\u00e1 ng\u01b0\u1eddi Uruguay hi\u1ec7n \u0111ang ch\u01a1i \u1edf v\u1ecb tr\u00ed CDM cho c\u00e2u l\u1ea1c b\u1ed9 Galatasaray thu\u1ed9c gi\u1ea3i T\u00fcrkiye S\u00fcper Lig. Anh c\u00f3 chi\u1ec1u cao 166 cm, c\u00e2n n\u1eb7ng 60 kg. Trong game, Torreira c\u00f3 ch\u1ec9 s\u1ed1 OVR 75, k\u1ef9 thu\u1eadt \u2605\u2605\u2605\u2606\u2606, ch\u00e2n thu\u1eadn: ph\u1ea3i, ch\u00e2n kh\u00f4ng thu\u1eadn 3 v\u00e0 mang \u00e1o s\u1ed1 34.\n\nC\u00e1c ch\u1ec9 s\u1ed1 ch\u00ednh: Th\u1ec3 l\u1ef1c 84, Quy\u1ebft \u0111o\u00e1n 81, Binh t\u0129nh 77, K\u00e8m ng\u01b0\u1eddi 77, Ph\u1ea3n \u1ee9ng 77, Th\u0103ng b\u1eb1ng 76."
+    }
+}

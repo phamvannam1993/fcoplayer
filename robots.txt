@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /assets/images/clubs/
+Disallow: /client/img/traits/
+Disallow: /assets/images/tournaments/
+Disallow: /*.svg$
+
+Sitemap: https://fcoplayers.com/sitemap_index.xml

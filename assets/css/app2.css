@@ -1,0 +1,1212 @@
+@import url(https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Saira+Extra+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap);.foattrcolor0 {
+    color: #5a5a5a
+}
+
+.foattrcolor1 {
+    color: #75869a
+}
+
+.foattrcolor2 {
+    color: #557e3b
+}
+
+.foattrcolor3 {
+    color: #2194d6
+}
+
+.foattrcolor4 {
+    color: #175dde
+}
+
+.foattrcolor5 {
+    color: #4f4cd6
+}
+
+.foattrcolor6 {
+    color: #873ac0
+}
+
+.foattrcolor7 {
+    color: #d9aa02
+}
+
+.page-enter,.page-enter-active,.page-leave-active,.page-leave-to {
+    transition: none
+}
+
+.hide {
+    display: none!important
+}
+
+body {
+    height: 100vh;
+}
+
+.main-container {
+    min-height: 60vh
+}
+
+#mainlayout .laycenter {
+    width: 100%;
+    padding: 0 10px
+}
+
+#mainlayout .layright {
+    width: 250px;
+    min-width: 250px
+}
+
+ul {
+    padding: 0
+}
+
+.badged {
+    width: 25px;
+    max-width: 100%;
+    background-size: 100%;
+    background-image: url(/ffaddv2/img/74982c3.png)
+}
+
+.badgedss.y101 {
+    background-position: 0 0;
+    background-size: 100%
+}
+
+.badgedss.y102 {
+    background-position: 0 5%;
+    background-size: 100%
+}
+
+.badgedss.y1300 {
+    background-position: 0 10%;
+    background-size: 100%
+}
+
+.badgedss.y201 {
+    background-position: 0 15%;
+    background-size: 100%
+}
+
+.badgedss.y202 {
+    background-position: 0 20%;
+    background-size: 100%
+}
+
+.badgedss.y203 {
+    background-position: 0 25%;
+    background-size: 100%
+}
+
+.badgedss.y206 {
+    background-position: 0 30%;
+    background-size: 100%
+}
+
+.badgedss.y207 {
+    background-position: 0 35%;
+    background-size: 100%
+}
+
+.badgedss.y209 {
+    background-position: 0 40%;
+    background-size: 100%
+}
+
+.badgedss.y210 {
+    background-position: 0 45%;
+    background-size: 100%
+}
+
+.badgedss.y211 {
+    background-position: 0 50%;
+    background-size: 100%
+}
+
+.badgedss.y213 {
+    background-position: 0 55%;
+    background-size: 100%
+}
+
+.badgedss.y214 {
+    background-position: 0 60%;
+    background-size: 100%
+}
+
+.badgedss.y215 {
+    background-position: 0 65%;
+    background-size: 100%
+}
+
+.badgedss.y295 {
+    background-position: 0 70%;
+    background-size: 100%
+}
+
+.badgedss.y297 {
+    background-position: 0 75%;
+    background-size: 100%
+}
+
+.badgedss.y298 {
+    background-position: 0 80%;
+    background-size: 100%
+}
+
+.badgedss.y300 {
+    background-position: 0 85%;
+    background-size: 100%
+}
+
+.badgedss.y317 {
+    background-position: 0 90%;
+    background-size: 100%
+}
+
+.badgedss.y500 {
+    background-position: 0 95%;
+    background-size: 100%
+}
+
+.badgedss.y501 {
+    background-position: 0 100%;
+    background-size: 100%
+}
+
+.skillmove {
+    font-family: Font Awesome\ 5 Free,Font Awesome\ 5 Brands;
+    font-weight: 900
+}
+
+.skillmove.sklv1:before {
+    content: "\f005"
+}
+
+.skillmove.sklv1:after {
+    content: "\f005\f005\f005\f005";
+    color: #444
+}
+
+.skillmove.sklv2:before {
+    content: "\f005\f005"
+}
+
+.skillmove.sklv2:after {
+    color: #444
+}
+
+.skillmove.sklv2:after,.skillmove.sklv3:before {
+    content: "\f005\f005\f005"
+}
+
+.skillmove.sklv3:after {
+    content: "\f005\f005";
+    color: #444
+}
+
+.skillmove.sklv4:before {
+    content: "\f005\f005\f005\f005"
+}
+
+.skillmove.sklv4:after {
+    content: "\f005";
+    color: #444
+}
+
+.skillmove.sklv5:before {
+    content: "\f005\f005\f005\f005\f005"
+}
+
+.skillmove.sklv6:before {
+    content: "\f005\f005\f005\f005\f005\f005"
+}
+
+input[type=number] {
+    -webkit-appearance: textfield;
+    -moz-appearance: textfield;
+    appearance: textfield
+}
+
+input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    appearance: none;
+    margin: 0
+}
+
+.foflex {
+    display: flex
+}
+
+button {
+    font-family: Kanit,Tahoma,sans-serif
+}
+
+.btn-fa:after,.btn-fa:before {
+    font-family: Font Awesome\ 5 Free,Font Awesome\ 5 Brands;
+    font-weight: 900
+}
+
+.btn-reset:before {
+    content: "\f01e"
+}
+
+.btn-submit:before {
+    content: "\f002";
+    position: relative;
+    bottom: -1px;
+    margin-right: 3px
+}
+
+.btn-advance {
+    margin-left: 5px
+}
+
+.btn-advance:after {
+    content: "\f13a";
+    margin-left: 3px;
+    position: relative;
+    bottom: -1px
+}
+
+.btn-advance.active:after {
+    content: "\f139"
+}
+
+select::-ms-expand {
+    display: none
+}
+
+.foglobal::-webkit-input-placeholder {
+    color: #444;
+    font-family: Kanit,Tahoma,sans-serif
+}
+
+.foglobal:-ms-input-placeholder {
+    color: #444;
+    font-family: Kanit,Tahoma,sans-serif
+}
+
+.foglobal::-ms-input-placeholder {
+    color: #444;
+    font-family: Kanit,Tahoma,sans-serif
+}
+
+.foglobal input[type=number]:focus,.foglobal input[type=text]:focus {
+    background: #fff
+}
+
+.foglobal .foinputcheck input:checked+b,.foglobal input[type=number].active,.foglobal input[type=text].active,.foglobal select.active {
+    background: #333;
+    color: #fff000
+}
+
+.foglobal #input-top .left {
+    width: 100%
+}
+
+.foglobal #input-top .right {
+    max-width: 300px;
+    display: flex
+}
+
+.foglobal #input-top .right button {
+    margin: 0 0 0 5px
+}
+
+.foglobal #select-leagues option:disabled {
+    background: #dff8e3;
+    color: #89c793;
+    margin: 7px 0 0
+}
+
+.foglobal .fotitle {
+    text-transform: uppercase;
+    margin: 0 0 3px;
+    font-size: .6em;
+    line-height: 1em;
+    letter-spacing: 1px;
+    color: #888
+}
+
+.foglobal .formposwrap {
+    text-align: center;
+    margin: 3px 0 0
+}
+
+.foglobal .formposwrap .posinputwrap {
+    margin: 0 5px
+}
+
+.foglobal .foinputcheck {
+    display: inline-block;
+    padding: 0
+}
+
+.foglobal .foinputcheck input {
+    display: none
+}
+
+.foglobal .foinputcheck label {
+    display: block
+}
+
+.foglobal .foinputcheck b {
+    padding: 2px 8px;
+    font-weight: 400;
+    background: #C3C3C5;
+    color: #7c7c7c;
+    cursor: pointer
+}
+
+.foglobal .formposwrap .foinputcheck b {
+    background: #524F51;
+    color: #fff
+}
+
+.foglobal .foinputcheck b:hover {
+    background: #0663c6;
+    color: #fff
+}
+
+.foglobal .foinputcheck input:checked+b {
+    background: #0663c6
+}
+
+.foglobal .fw input:checked+b {
+    background: #af1616
+}
+
+.foglobal .mf input:checked+b {
+    background: #41a01c
+}
+
+.foglobal .df input:checked+b {
+    background: #1e4ca8
+}
+
+.foglobal .gk input:checked+b {
+    background: #cda20b
+}
+
+.foglobal .seasonswrap {
+    padding: 3px 5px 0;
+    margin: 0 0 5px;
+    border-radius: 5px
+}
+
+.foglobal .seasonswrap .foinputcheck {
+    flex-grow: 0;
+    margin: 2px 2px 3px 0
+}
+
+.foglobal .seasonswrap .foinputcheck img {
+    min-width: 30px;
+    width: 30px;
+    display: inline-block;
+    margin-top: -1px
+}
+
+.foglobal .seasonswrap .foinputcheck b {
+    font-weight: 400;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 0;
+    display: block;
+    width: 100%;
+    border: 1px solid #fcf7f7;
+    background: 0 0;
+    background-color: #959697;
+    color: #fff;
+    opacity: .6
+}
+
+.foglobal .seasonswrap .foinputcheck u {
+    text-decoration: none;
+    display: block;
+    clear: both;
+    line-height: 1.2em
+}
+
+.foglobal .seasonswrap .foinputcheck input:checked+b {
+    border: 2px solid #cf0202;
+    background: #0663c6;
+    opacity: 1
+}
+
+.foglobal .seasonswrap .classwrap {
+    display: flex;
+    flex-wrap: wrap;
+    width: calc(100% + 4px)
+}
+
+.foglobal .btn-add:before {
+    content: "\f055";
+    font-weight: 900;
+    font-family: Font Awesome\ 5 Free,Font Awesome\ 5 Brands
+}
+
+a:hover {
+    text-decoration: none
+}
+
+a.ex-active-link {
+    color: #eee
+}
+
+.mainwidth {
+    margin: 0 auto;
+    max-width: 1000px;
+    padding: 0 10px
+}
+
+.topnav nav .navmenu {
+    margin-bottom: 0;
+    display: flex;
+    list-style: none;
+    font-size: 1.5em;
+    font-family: Kanit,Tahoma,sans-serif;
+    text-shadow: 0 0 1px #111
+}
+
+.topnav nav .navmenu i {
+    font-style: normal
+}
+
+.topnav nav .navmenu li {
+    line-height: 2em;
+    padding: 0 7px 0 20px;
+    min-height: 40px;
+    border-right: 1px solid #222;
+    position: relative;
+    line-height: 1em
+}
+
+.topnav nav .navmenu li a {
+    font-weight: 300
+}
+
+.topnav nav .navmenu li b {
+    font-weight: 600
+}
+
+.topnav nav .navmenu li a:hover {
+    color: #fff000
+}
+
+.topnav nav .navmenu li.home {
+    width: 100%;
+    padding: 0;
+    font-weight: 300;
+    font-size: 1.6em
+}
+
+.topnav nav .navmenu li.home .flagnow {
+    margin: 0 0 0 5px
+}
+
+.topnav nav .navmenu li.home a {
+    color: #a4ec09
+}
+
+.topnav nav .navmenu li.home b {
+    font-weight: 600
+}
+
+.topnav nav .navmenu li.fo4tax {
+    padding: 0 5px 0 6px
+}
+
+.topnav nav .navmenu li.fo4tax a {
+    display: block;
+    width: 30px;
+    height: 30px;
+    background-image: url(/ffaddv2/img/6b4814e.png);
+    background-size: contain;
+    position: relative;
+    top: 5px
+}
+
+.topnav nav .navmenu li.fo3db,.topnav nav .navmenu li.fo4db,.topnav nav .navmenu li.login {
+    line-height: 1.8em
+}
+
+.topnav nav .navmenu li.fo3db a,.topnav nav .navmenu li.fo4db a,.topnav nav .navmenu li.login a {
+    padding-left: 18px
+}
+
+.topnav nav .navmenu li.fo3db a:before,.topnav nav .navmenu li.fo4db a:before,.topnav nav .navmenu li.login a:before {
+    display: block;
+    left: 7px;
+    top: 7px;
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    content: ""
+}
+
+.topnav nav .navmenu li.fo4db a:before {
+    background: url(/ffaddv2/img/6124740.png);
+    background-size: cover
+}
+
+.topnav nav .navmenu li.fo3db a:before {
+    background: url(/ffaddv2/img/a99a684.png);
+    background-size: cover
+}
+
+.topnav nav .navmenu li.login {
+    padding: 0 10px;
+    cursor: pointer
+}
+
+.topnav nav .navmenu li.login:hover {
+    color: #fff000
+}
+
+.topnav nav .navmenu li.login:before {
+    content: "\f2bd";
+    font-family: Font Awesome\ 5 Free,Font Awesome\ 5 Brands;
+    font-weight: 900;
+    margin-right: 5px;
+    bottom: -3px;
+    position: relative;
+    font-size: 1.2em;
+    line-height: 0
+}
+
+.swal2-popup.loginpanel {
+    max-width: 320px;
+    padding: 0
+}
+
+.swal2-popup.loginpanel h2.swal2-title {
+    font-size: 1.3em;
+    line-height: 1em;
+    margin: 0;
+    padding: 10px 0 0;
+    font-family: Kanit,Tahoma,sans-serif
+}
+
+.comp-fotable.onload td,.comp-fotable table.onload td {
+    -webkit-filter: blur(4px);
+    filter: blur(4px);
+    opacity: .7
+}
+
+.comp-fotable .badgedss,.formation-item .badgedss {
+    width: 20px;
+    display: inline-block;
+    margin: 0 5px 0 0;
+    position: relative;
+    top: -1px
+}
+
+.comp-fotable .pricekrhide {
+    display: none
+}
+
+.comp-fotable th {
+    font-size: 1.2em;
+    font-weight: 600;
+    background: #fff;
+    border: none;
+    border-bottom: 2px solid #c90;
+    outline: none;
+    cursor: default;
+    padding: 10px 12px 5px
+}
+
+.comp-fotable th.info {
+    position: relative;
+    z-index: 1
+}
+
+.comp-fotable td {
+    border-color: #fff;
+    vertical-align: middle;
+    padding: 5px .75rem 0;
+    position: relative;
+    border-bottom: 1px solid #dee2e6
+}
+
+.comp-fotable td.info {
+    vertical-align: top
+}
+
+.comp-fotable td.pos_rec .pos {
+    line-height: .8em;
+    font-family: UTM Bebas,Roboto;
+    font-weight: 400;
+    font-size: 1.3em
+}
+
+.comp-fotable td.fp .fpbg {
+    position: relative;
+    display: inline-block;
+    line-height: 1.9em;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background: url(/ffaddv2/img/7f8e593.png);
+    background-size: contain
+}
+
+.comp-fotable .numstyle {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #939393
+}
+
+.comp-fotable th.numstyle {
+    padding: 0 0 6px
+}
+
+.comp-fotable th.numstyle:before {
+    left: 5px;
+    bottom: 5px
+}
+
+.comp-fotable th.numstyle:after {
+    left: 15px;
+    bottom: 13px
+}
+
+.comp-fotable .player-name {
+    font-size: 1.1em;
+    font-weight: 500;
+    display: inline-block;
+    padding-bottom: 3px
+}
+
+.comp-fotable .player-name:hover {
+    color: #28a745
+}
+
+.comp-fotable th.info {
+    padding-left: 18px
+}
+
+.comp-fotable .info-inner {
+    position: relative;
+    line-height: 1.2em
+}
+
+.comp-fotable .info-inner .thumb {
+    position: absolute;
+    left: -42px;
+    bottom: 0;
+    width: 50px
+}
+
+.comp-fotable .info-inner .skillwrap {
+    position: relative
+}
+
+.comp-fotable .info-inner .skillmove {
+    font-size: .8em;
+    color: #d9a303;
+    display: inline-block;
+    padding-right: 5px
+}
+
+.skillwrap .text-warning {
+    color: #d9a303!important
+}
+
+.comp-fotable .info-inner .poswrap {
+    font-size: 1em;
+    position: relative;
+    font-family: UTM Bebas,Roboto
+}
+
+.comp-fotable .info-inner .poswrap .pos b {
+    display: inline-block;
+    border-radius: 2px;
+    font-weight: 500
+}
+
+.comp-fotable .info-inner .poswrap .pos i {
+    font-style: normal;
+    display: inline-block;
+    padding: 0 5px 0 1px
+}
+
+.comp-fotable .info-inner .poswrap .pos {
+    display: inline-block;
+    margin-bottom: 3px
+}
+
+.comp-fotable .info-inner .crestswrap {
+    position: absolute;
+    right: 0;
+    top: 20%
+}
+
+.comp-fotable .info-inner .crestswrap .crests {
+    width: 25px
+}
+
+.comp-fotable .info-inner .pricekr {
+    font-size: .8em;
+    font-weight: 700;
+    font-family: Arial,Helvetica,Tahoma,sans-serif;
+    display: inline-block;
+    padding-right: 5px
+}
+
+.comp-fotable .info-inner .pricekr img {
+    width: 20px;
+    margin: -2px 2px 0 0
+}
+
+#comp-foplayerattr {
+    padding: 0
+}
+
+#comp-foplayerattr .playername,#comp-foplayerattr h1 {
+    font-size: 2em;
+    font-weight: 500;
+    margin: 0;
+    line-height: 1em;
+    color: #bbb;
+    display: block
+}
+
+#comp-foplayerattr .badgedss {
+    width: 30px;
+    position: relative;
+    top: -2px;
+    margin-right: 5px
+}
+
+#comp-foplayerattr .season_name {
+    text-transform: uppercase;
+    font-size: .9em;
+    color: #777;
+    line-height: 1em
+}
+
+#comp-foplayerattr .foflex-left {
+    width: 100%;
+    padding: 0 0 5px 1px;
+    line-height: 1em;
+    position: relative
+}
+
+#comp-foplayerattr .foflex-right {
+    position: relative;
+    width: 128px
+}
+
+@media (min-width: 768px) {
+    #comp-foplayerattr .thumb {
+        position:absolute;
+        bottom: 0;
+        right: 0;
+        z-index: 1
+    }
+}
+
+#comp-foplayerattr .nation-flag {
+    position: relative;
+    width: 26px;
+    margin-left: 2px
+}
+
+#comp-foplayerattr .fpbg {
+    position: relative;
+    display: inline-block;
+    text-align: center;
+    line-height: 1.7em;
+    height: 25px;
+    width: 25px;
+    background: url(/ffaddv2/img/7f8e593.png);
+    background-size: contain;
+    margin-left: 2px
+}
+
+#comp-foplayerattr .top {
+    background: url(/ffaddv2/img/2a4ab6f.png) 100% 100% no-repeat;
+    background-size: contain;
+    position: relative
+}
+
+#comp-foplayerattr .poswrap {
+    font-size: 1.5em;
+    line-height: 1em;
+    position: relative
+}
+
+#comp-foplayerattr .poswrap b,#comp-foplayerattr .poswrap i {
+    font-family: UTM Bebas,Roboto;
+    font-style: normal;
+    line-height: 1em
+}
+
+#comp-foplayerattr .poswrap i {
+    font-size: 1.05em
+}
+
+#comp-foplayerattr .poswrap .pos {
+    display: inline-block;
+    padding-right: 7px
+}
+
+#comp-foplayerattr .poswrap .pos b {
+    padding-right: 2px;
+    font-size: .9em
+}
+
+.pos.posatt b,.pos.cf b,.pos.fw b,.pos.lw b,.pos.rw b,.pos.ss b,.pos.st b,.pos.cf b,.pos.fw b,.pos.lw b,.pos.rw b,.pos.ss b,.pos.st b {
+    color: #af1616
+}
+
+.pos.posmid b,.pos.cam b,.pos.cdm b,.pos.cm b,.pos.lm b,.pos.rm b,.pos.cam b,.pos.cdm b,.pos.cm b,.pos.lm b,.pos.rm b {
+    color: #41a01c
+}
+
+.pos.posdef b,.pos.cb b,.pos.lb b,.pos.lwb b,.pos.rb b,.pos.rwb b,.pos.sw b,.pos.cb b,.pos.lb b,.pos.lwb b,.pos.rb b,.pos.rwb b,.pos.sw b {
+    color: #1e4ca8
+}
+
+.pos.gk b,.pos.gk b {
+    color: #cda20b
+}
+
+#comp-foplayerattr .crests-team .crests-team {
+    width: 20px;
+    top: 0;
+    left: -1px
+}
+
+.loader {
+    color: #777;
+    font-size: 30px;
+    text-align: center
+}
+
+.loader .subMessage {
+    font-size: 20px
+}
+
+@-webkit-keyframes dots {
+    30% {
+        -webkit-transform: scale(1);
+        transform: scale(1)
+    }
+
+    50% {
+        -webkit-transform: scale(1.8);
+        transform: scale(1.8)
+    }
+
+    70% {
+        -webkit-transform: scale(1);
+        transform: scale(1)
+    }
+}
+
+@keyframes dots {
+    30% {
+        -webkit-transform: scale(1);
+        transform: scale(1)
+    }
+
+    50% {
+        -webkit-transform: scale(1.8);
+        transform: scale(1.8)
+    }
+
+    70% {
+        -webkit-transform: scale(1);
+        transform: scale(1)
+    }
+}
+
+.loader .dots {
+    position: relative;
+    margin: 20px 0
+}
+
+.loader .dots:before {
+    content: "";
+    position: absolute;
+    top: calc(50% - 5px);
+    left: calc(50% - 40px);
+    -webkit-animation: dots 1.5s linear 0s infinite;
+    animation: dots 1.5s linear 0s infinite
+}
+
+.loader .dots .center,.loader .dots:before {
+    display: inline-block;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    border: 8px solid #ff5900
+}
+
+.loader .dots .center {
+    background: #fff;
+    -webkit-animation: dots 1.5s linear .3s infinite;
+    animation: dots 1.5s linear .3s infinite
+}
+
+.loader .dots:after {
+    content: "";
+    position: absolute;
+    display: inline-block;
+    width: 0;
+    height: 0;
+    top: calc(50% - 5px);
+    right: calc(50% - 40px);
+    border-radius: 50%;
+    border: 8px solid #ff5900;
+    -webkit-animation: dots 1.5s linear .6s infinite;
+    animation: dots 1.5s linear .6s infinite
+}
+
+.comp-fotable.table-player-relate-wrap {
+    margin: 0
+}
+
+.comp-fotable.table-player-relate-wrap a.player-name.active-link {
+    color: #28a745
+}
+
+.comp-fotable.table-player-relate-wrap .active-link:after {
+    content: "Current";
+    display: inline-block;
+    font-size: .7em;
+    font-weight: 300;
+    position: relative;
+    top: -1px;
+    background: #181818;
+    color: #444;
+    padding: 0 3px;
+    border-radius: 3px;
+    margin-left: 8px;
+    text-shadow: none
+}
+
+#comp-fo4teamcolor h1 {
+    font-family: Kanit,Tahoma,sans-serif;
+    font-size: 2em;
+    color: #28a745;
+    text-align: center;
+    margin-bottom: 0
+}
+
+#comp-fo4teamcolor .formfilter {
+    margin: 0 auto 5px;
+    background: #181818;
+    border-radius: 5px;
+    justify-content: center;
+    padding: 7px 5px 3px
+}
+
+#comp-fo4teamcolor .formfilter #select-team-type {
+    max-width: 150px;
+    height: 25px;
+    position: relative;
+    top: -2px
+}
+
+#comp-fo4teamcolor .formfilter .poswrap {
+    padding: 0 2px;
+    margin: 0;
+    min-width: 130px;
+    text-align: center
+}
+
+#comp-fo4teamcolor .formfilter .btn-sm {
+    height: 25px;
+    padding: 0 7px;
+    position: relative;
+    top: -2px;
+    margin-left: 5px
+}
+
+#comp-fo4teamcolor .formfilter .foinputcheck {
+    margin: 0
+}
+
+#comp-fo4teamcolor .formfilter .foinputcheck b {
+    margin: 0 2px 3px
+}
+
+#comp-fo4teamcolor .formfilter .foinputcheck input:checked+b {
+    background: #384a81
+}
+
+#comp-fo4teamcolor .formfilter .foinputcheck.level input:checked+b {
+    background: #3b5024
+}
+
+.page-errbox {
+    border: 5px dashed #444;
+    padding: 10px;
+    text-align: center
+}
+
+.swal2-modal.animated.fadeIn {
+    -webkit-animation-duration: .5s;
+    animation-duration: .5s
+}
+
+@media screen and (max-width: 960px) {
+    .navmenu li.home {
+        display:flex;
+        position: relative;
+        top: -3px
+    }
+
+    #mainlayout {
+        display: block
+    }
+
+    #mainlayout .layright {
+        width: 100%;
+        min-width: 100%
+    }
+
+    #mainlayout .laycenter {
+        padding: 20px 0
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .mainwidth {
+        padding:0 5px
+    }
+}
+
+@media screen and (max-width: 640px) {
+    .comp-fotable .info-inner .thumb {
+        position:absolute;
+        left: -10px
+    }
+}
+
+@media screen and (max-width: 540px) {
+    .topnav nav .navmenu .fo3db,.topnav nav .navmenu .fo4db {
+        padding:0 7px 0 20px
+    }
+
+    .topnav nav .navmenu .fo3db i,.topnav nav .navmenu .fo4db i {
+        display: none
+    }
+}
+
+.advcenter {
+    text-align: center
+}
+
+.adsunderform-wrap {
+    margin: 0 0 10px
+}
+
+.advwrap {
+    background: #192327
+}
+
+.adsbygoogle {
+    width: 100%;
+    height: 100%
+}
+
+@media(max-width: 500px) {
+    .topnav nav .navmenu {
+        margin-bottom:10px
+    }
+
+    #mainlayout {
+        display: block
+    }
+
+    #mainlayout .laycenter {
+        padding: 10px 0 0;
+        width: 100%;
+        min-width: 100%;
+        max-width: 100%
+    }
+
+    #mainlayout .layright {
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        min-width: 100%;
+        max-width: 100%
+    }
+
+    .adsright-wrap {
+        padding: 10px 0 0
+    }
+
+    .foglobal .seasonswrap .foinputcheck b {
+        padding: 2px 3px 3px;
+        border: solid #fff0;
+        border-width: 1px 1px 2px
+    }
+
+    .foglobal .seasonswrap .foinputcheck b img {
+        margin-right: 0
+    }
+
+    .foglobal .seasonswrap .foinputcheck b u {
+        display: none
+    }
+
+    .foglobal .seasonswrap .foinputcheck input:checked+b {
+        border: 1px solid #fff0;
+        border-bottom: 2px solid #c90;
+        background: #000
+    }
+}
+
+@media screen and (max-width: 440px) {
+    .comp-fotable .info-inner .poswrap {
+        bottom:-2px
+    }
+
+    #comp-foplayerattr .foflex.top {
+        overflow: hidden
+    }
+
+    #comp-foplayerattr .foflex-left {
+        padding-top: 38px
+    }
+
+    #comp-foplayerattr h1 {
+        font-size: 2em
+    }
+
+    #comp-foplayerattr h1 .badgedss {
+        width: 25px
+    }
+
+    #comp-foplayerattr .season_name {
+        position: absolute;
+        top: 0
+    }
+
+    .topnav nav .navmenu .fo3db,.topnav nav .navmenu .fo4db {
+        padding: 0 7px 0 14px
+    }
+
+    .topnav nav .navmenu .fo3db:after,.topnav nav .navmenu .fo4db:after {
+        content: "DB";
+        border-radius: 50%;
+        height: 18px;
+        width: 18px;
+        overflow: hidden;
+        display: block;
+        position: absolute;
+        background: rgb(0 0 0 / .8);
+        color: #fff000;
+        padding: 3px;
+        line-height: 1.2em;
+        z-index: 3;
+        font-size: .5em;
+        bottom: 2px;
+        right: 2px
+    }
+}

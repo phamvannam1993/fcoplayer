@@ -1,0 +1,846 @@
+{
+    "dbrelate": [
+        {
+            "uid": "pwkzayvw",
+            "pos1": "RB",
+            "pos1val": 121,
+            "team_id": "130172",
+            "team_name": "ICON THE MOMENT",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Cafu",
+            "pos": "RB",
+            "year": "100",
+            "skill_level": "4",
+            "attrA": 31,
+            "attrB": 121,
+            "attrC": 127,
+            "year_short": "ICONTM"
+        },
+        {
+            "uid": "pwrjvlkr",
+            "pos1": "RB",
+            "pos1val": 121,
+            "team_id": "130172",
+            "team_name": "ICON THE MOMENT",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Cafu",
+            "pos": "RB",
+            "year": "110",
+            "skill_level": "4",
+            "attrA": 41,
+            "attrB": 121,
+            "attrC": 127,
+            "year_short": "ICONTMB"
+        },
+        {
+            "uid": "pkvdkwpmp",
+            "pos1": "RB",
+            "pos1val": 115,
+            "team_id": "130492",
+            "team_name": "Continental Heroes",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Cafu",
+            "pos": "RB",
+            "year": "845",
+            "skill_level": "4",
+            "attrA": 29,
+            "attrB": 115,
+            "attrC": 119,
+            "year_short": "CH"
+        },
+        {
+            "uid": "pkvypkaqg",
+            "pos1": "RB",
+            "pos2": "RWB",
+            "pos1val": 112,
+            "pos2val": 112,
+            "team_id": "130520",
+            "team_name": "25 FCO Super Champions League",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Cafu",
+            "pos": "RB",
+            "year": "850",
+            "skill_level": "4",
+            "attrA": 27,
+            "attrB": 112,
+            "attrC": 115,
+            "year_short": "FSL"
+        },
+        {
+            "uid": "pkdgnmdzy",
+            "pos1": "RB",
+            "pos1val": 111,
+            "team_id": "130400",
+            "team_name": "Greatest Runner-Ups",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Cafu",
+            "pos": "RB",
+            "year": "829",
+            "skill_level": "4",
+            "attrA": 27,
+            "attrB": 111,
+            "attrC": 112,
+            "year_short": "GRU"
+        },
+        {
+            "uid": "pwykgmwq",
+            "pos1": "RB",
+            "pos2": "RWB",
+            "pos3": "RM",
+            "pos1val": 109,
+            "pos2val": 109,
+            "pos3val": 109,
+            "team_id": "112658",
+            "team_name": "ICON",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Cafu",
+            "pos": "RB",
+            "year": "101",
+            "skill_level": "4",
+            "attrA": 26,
+            "attrB": 109,
+            "attrC": 115,
+            "year_short": "ICON"
+        },
+        {
+            "uid": "pwapyzgz",
+            "pos1": "RB",
+            "pos1val": 108,
+            "team_id": "130251",
+            "team_name": "23 World Legend",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Cafu",
+            "pos": "RB",
+            "year": "106",
+            "skill_level": "4",
+            "attrA": 25,
+            "attrB": 108,
+            "attrC": 113,
+            "year_short": "23WL"
+        },
+        {
+            "uid": "pkdydqnlv",
+            "pos1": "RB",
+            "pos1val": 108,
+            "team_id": "130371",
+            "team_name": "Champions of Europe",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Cafu",
+            "pos": "RB",
+            "year": "825",
+            "skill_level": "4",
+            "attrA": 26,
+            "attrB": 108,
+            "attrC": 111,
+            "year_short": "CU"
+        },
+        {
+            "uid": "pporwrgg",
+            "pos1": "RB",
+            "pos2": "RWB",
+            "pos1val": 107,
+            "pos2val": 107,
+            "team_id": "130086",
+            "team_name": "Century Club",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Cafu",
+            "pos": "RB",
+            "year": "289",
+            "skill_level": "4",
+            "attrA": 25,
+            "attrB": 107,
+            "attrC": 114,
+            "year_short": "CC"
+        },
+        {
+            "uid": "ppwrmgqg",
+            "pos1": "RB",
+            "pos1val": 105,
+            "team_id": "130178",
+            "team_name": "Best of World Cup",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Cafu",
+            "pos": "RB",
+            "year": "272",
+            "skill_level": "4",
+            "attrA": 24,
+            "attrB": 105,
+            "attrC": 111,
+            "year_short": "BWC"
+        },
+        {
+            "uid": "ppvmnkoy",
+            "pos1": "RB",
+            "pos2": "RWB",
+            "pos1val": 104,
+            "pos2val": 104,
+            "team_id": "115400",
+            "team_name": "Legendary Numbers",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Cafu",
+            "pos": "RB",
+            "year": "268",
+            "skill_level": "4",
+            "attrA": 24,
+            "attrB": 104,
+            "attrC": 107,
+            "year_short": "LN"
+        },
+        {
+            "uid": "pkdwzmodk",
+            "pos1": "RB",
+            "pos1val": 103,
+            "team_id": "130391",
+            "team_name": "Ballon d'Or",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Cafu",
+            "pos": "RB",
+            "year": "827",
+            "skill_level": "4",
+            "attrA": 23,
+            "attrB": 103,
+            "attrC": 104,
+            "year_short": "BDO"
+        },
+        {
+            "uid": "plzjwjlm",
+            "pos1": "RWB",
+            "pos2": "RB",
+            "pos1val": 101,
+            "pos2val": 100,
+            "team_id": "115436",
+            "team_name": "Captain",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Cafu",
+            "pos": "RWB",
+            "year": "252",
+            "skill_level": "4",
+            "attrA": 22,
+            "attrB": 101,
+            "attrC": 105,
+            "year_short": "CAP"
+        },
+        {
+            "uid": "plgagbdk",
+            "pos1": "RB",
+            "pos2": "RWB",
+            "pos3": "RM",
+            "pos1val": 101,
+            "pos2val": 101,
+            "pos3val": 99,
+            "team_id": "115416",
+            "team_name": "Nostalgia",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "-1",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Cafu",
+            "pos": "RB",
+            "year": "249",
+            "skill_level": "4",
+            "attrA": 22,
+            "attrB": 101,
+            "attrC": 105,
+            "year_short": ""
+        },
+        {
+            "uid": "prqbpajq",
+            "pos1": "RB",
+            "pos2": "RWB",
+            "pos3": "RM",
+            "pos1val": 93,
+            "pos2val": 94,
+            "pos3val": 93,
+            "team_id": "114889",
+            "team_name": "Multi-League Champions",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Cafu",
+            "pos": "RB",
+            "year": "237",
+            "skill_level": "4",
+            "attrA": 19,
+            "attrB": 93,
+            "attrC": 102,
+            "year_short": "MC"
+        },
+        {
+            "uid": "pjgrlbdm",
+            "pos1": "RB",
+            "pos2": "RWB",
+            "pos3": "RM",
+            "pos1val": 82,
+            "pos2val": 83,
+            "pos3val": 82,
+            "team_id": "113885",
+            "team_name": "NHD",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Cafu",
+            "pos": "RB",
+            "year": "201",
+            "skill_level": "4",
+            "attrA": 16,
+            "attrB": 82,
+            "attrC": 88,
+            "year_short": "NHD"
+        },
+        {
+            "uid": "pjrqjkwb",
+            "pos1": "RB",
+            "pos2": "RWB",
+            "pos3": "RM",
+            "pos1val": 81,
+            "pos2val": 82,
+            "pos3val": 82,
+            "team_id": "113979",
+            "team_name": "Top Transfer",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "Cafu",
+            "pos": "RB",
+            "year": "207",
+            "skill_level": "4",
+            "attrA": 14,
+            "attrB": 81,
+            "attrC": 87,
+            "year_short": "TT"
+        }
+    ],
+    "attr": {
+        "sprintspeed": {
+            "name": "T\u1ed1c \u0111\u1ed9",
+            "value": 112
+        },
+        "acceleration": {
+            "name": "T\u0103ng t\u1ed1c",
+            "value": 111
+        },
+        "finishing": {
+            "name": "D\u1ee9t \u0111i\u1ec3m",
+            "value": 85
+        },
+        "shotpower": {
+            "name": "L\u1ef1c s\u00fat",
+            "value": 105
+        },
+        "longshots": {
+            "name": "S\u00fat xa",
+            "value": 98
+        },
+        "positioning": {
+            "name": "Ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 110
+        },
+        "volleys": {
+            "name": "V\u00f4-l\u00ea",
+            "value": 91
+        },
+        "penalties": {
+            "name": "Penalty",
+            "value": 93
+        },
+        "shortpassing": {
+            "name": "Ch.ng\u1eafn",
+            "value": 104
+        },
+        "vision": {
+            "name": "T\u1ea7m nh\u00ecn",
+            "value": 102
+        },
+        "crossing": {
+            "name": "T\u1ea1t b\u00f3ng",
+            "value": 113
+        },
+        "longpassing": {
+            "name": "Ch.d\u00e0i",
+            "value": 95
+        },
+        "freekickaccuracy": {
+            "name": "\u0110\u00e1 ph\u1ea1t",
+            "value": 98
+        },
+        "curve": {
+            "name": "S\u00fat xo\u00e1y",
+            "value": 107
+        },
+        "dribbling": {
+            "name": "R\u00ea b\u00f3ng",
+            "value": 106
+        },
+        "ballcontrol": {
+            "name": "Gi\u1eef b\u00f3ng",
+            "value": 108
+        },
+        "agility": {
+            "name": "Kh\u00e9o l\u00e9o",
+            "value": 103
+        },
+        "balance": {
+            "name": "Th\u0103ng b\u1eb1ng",
+            "value": 109
+        },
+        "reactions": {
+            "name": "Ph\u1ea3n \u1ee9ng",
+            "value": 107
+        },
+        "marking": {
+            "name": "K\u00e8m ng\u01b0\u1eddi",
+            "value": 109
+        },
+        "standingtackle": {
+            "name": "L\u1eafy b\u00f3ng",
+            "value": 110
+        },
+        "interceptions": {
+            "name": "C\u1eaft b\u00f3ng",
+            "value": 106
+        },
+        "headingaccuracy": {
+            "name": "\u0110\u00e1nh \u0111\u1ea7u",
+            "value": 98
+        },
+        "slidingtackle": {
+            "name": "Xo\u1ea1c b\u00f3ng",
+            "value": 105
+        },
+        "strength": {
+            "name": "S\u1ee9c m\u1ea1nh",
+            "value": 99
+        },
+        "stamina": {
+            "name": "Th\u1ec3 l\u1ef1c",
+            "value": 111
+        },
+        "aggression": {
+            "name": "Quy\u1ebft \u0111o\u00e1n",
+            "value": 105
+        },
+        "jumping": {
+            "name": "Nh\u1ea3y",
+            "value": 99
+        },
+        "composure": {
+            "name": "Binh t\u0129nh",
+            "value": 109
+        },
+        "gkdiving": {
+            "name": "TM \u0111\u1ed5 ng\u01b0\u1eddi",
+            "value": 18
+        },
+        "gkhandling": {
+            "name": "TM b\u1eaft b\u00f3ng",
+            "value": 18
+        },
+        "gkkicking": {
+            "name": "TM ph\u00e1t b\u00f3ng",
+            "value": 14
+        },
+        "gkreflexes": {
+            "name": "TM ph\u1ea3n x\u1ea1",
+            "value": 12
+        },
+        "gkpositioning": {
+            "name": "TM ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 16
+        }
+    },
+    "traits": {
+        "speed-dribbler": {
+            "id": "17",
+            "name": "Ma t\u1ed1c \u0111\u1ed9 (AI)",
+            "desc": "C\u1ea7u th\u1ee7 c\u00f3 kh\u1ea3 n\u0103ng ch\u1ea1y nhanh"
+        },
+        "flair": {
+            "id": "14",
+            "name": "Tinh t\u1ebf",
+            "desc": "Kh\u1ea3 n\u0103ng th\u1ef1c .hi\u1ec7n nh\u1eefng k\u0129 n\u0103ng di\u1ec7u ngh\u1ec7"
+        },
+        "early-crosser": {
+            "id": "12",
+            "name": "T\u1ea1t b\u00f3ng s\u1edbm (AI)",
+            "desc": "Th\u01b0\u1eddng xuy\u00ean tung ra \u0111\u01b0\u1eddng t\u1ea1t b\u00f3ng s\u1edbm"
+        }
+    },
+    "db": {
+        "uid": "pkdydqnlv",
+        "year": 825,
+        "name": "Cafu",
+        "name_short": "Cafu",
+        "ovr_ori": "108",
+        "height": 176,
+        "weight": 75,
+        "birthdate": "7.6.1970",
+        "age": 55,
+        "number": 2,
+        "league_id": 2028,
+        "league_name": "World League",
+        "team_id": 130371,
+        "team_name": "Champions of Europe",
+        "team_search": "Champions of Europe Champions of Europe Champions of Europe  ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 54,
+        "nation_search": "Brazil \ube0c\ub77c\uc9c8 \u5df4\u897f \u0e1a\u0e23\u0e32\u0e0b\u0e34\u0e25",
+        "pos1": "RB",
+        "pos1val": 108,
+        "foot_pref": "right",
+        "foot_weak": "3",
+        "salary": 26,
+        "salary_kr": "0",
+        "allstat": 3086,
+        "workrate_def": "mid",
+        "workrate_att": "high",
+        "skill_level": 4,
+        "liveperf": 0,
+        "liveperfamount": 0,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "5",
+        "server": "th,vn,kr,cn",
+        "data_hash": "9c68557da825919b377fffc9274d16d2",
+        "updated_at": null,
+        "team_slug": "champions-of-europe",
+        "league_slug": "world-league",
+        "nation_name": "Brazil",
+        "bodytype_name": "TB",
+        "attrgroup": {
+            "labels": [
+                "T\u1ed1c \u0111\u1ed9",
+                "S\u00fat",
+                "Chuy\u1ec1n",
+                "R\u00ea b\u00f3ng",
+                "Ph\u00f2ng th\u1ee7",
+                "Th\u1ec3 l\u1ef1c"
+            ],
+            "data": [
+                114,
+                96,
+                106,
+                109,
+                110,
+                106
+            ]
+        },
+        "season_full": "Champions of Europe",
+        "season_name": "cu",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 108,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 101,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 105,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 104,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 103,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 106,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 104,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 105,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 108,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 108,
+                "rec_direction": "rec-right"
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 105,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 25,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "rb",
+        "reputation": "Legendary",
+        "clubcareer": {
+            "1": {
+                "year": "2008 - 2009",
+                "loan": false,
+                "teamname": "Garforth Town AFC",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "2": {
+                "year": "2003 - 2008",
+                "loan": false,
+                "teamname": "Milano FC",
+                "teamlink": "teamcolor=milano-fc",
+                "teamcolor": true
+            },
+            "3": {
+                "year": "1997 - 2003",
+                "loan": false,
+                "teamname": "Roma",
+                "teamlink": "teamcolor=roma",
+                "teamcolor": true
+            },
+            "4": {
+                "year": "1995 - 1997",
+                "loan": false,
+                "teamname": "Palmeiras",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "5": {
+                "year": "1995 - 1995",
+                "loan": false,
+                "teamname": "Juventude",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "6": {
+                "year": "1995 - 1995",
+                "loan": false,
+                "teamname": "Real Zaragoza",
+                "teamlink": "league=spain-la-liga-2&team=real-zaragoza",
+                "teamcolor": false
+            },
+            "7": {
+                "year": "1988 - 1994",
+                "loan": false,
+                "teamname": "S\u00e3o Paulo",
+                "teamlink": false,
+                "teamcolor": false
+            }
+        }
+    },
+    "pre": {
+        "uid": "pkdydqnlv",
+        "year": 825,
+        "name": "Cafu",
+        "name_short": "Cafu",
+        "ovr_ori": "108",
+        "height": 176,
+        "weight": 75,
+        "birthdate": "7.6.1970",
+        "age": 55,
+        "number": 2,
+        "league_id": 2028,
+        "league_name": "World League",
+        "team_id": 130371,
+        "team_name": "Champions of Europe",
+        "team_search": "Champions of Europe Champions of Europe Champions of Europe  ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 54,
+        "nation_search": "Brazil \ube0c\ub77c\uc9c8 \u5df4\u897f \u0e1a\u0e23\u0e32\u0e0b\u0e34\u0e25",
+        "pos1": "RB",
+        "foot_pref": "right",
+        "foot_weak": "3",
+        "salary": 26,
+        "salary_kr": "0",
+        "workrate_def": "mid",
+        "workrate_att": "high",
+        "skill_level": 4,
+        "class": 5,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "5",
+        "server": "th,vn,kr,cn",
+        "data_hash": "9c68557da825919b377fffc9274d16d2",
+        "updated_at": null,
+        "nation_slug": "brazil",
+        "team_slug": "champions-of-europe",
+        "league_slug": "world-league",
+        "nation_name": "Brazil",
+        "bodytype_name": "TB",
+        "attrgroup": {
+            "labels": [
+                "T\u1ed1c \u0111\u1ed9",
+                "S\u00fat",
+                "Chuy\u1ec1n",
+                "R\u00ea b\u00f3ng",
+                "Ph\u00f2ng th\u1ee7",
+                "Th\u1ec3 l\u1ef1c"
+            ],
+            "data": [
+                114,
+                96,
+                106,
+                109,
+                110,
+                106
+            ]
+        },
+        "season_full": "Champions of Europe",
+        "season_name": "cu",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 108,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 101,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 105,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 104,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 103,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 106,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 104,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 105,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 108,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 108,
+                "rec_direction": "rec-right"
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 105,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 25,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "rb",
+        "reputation": "Legendary",
+        "clubcareer": true
+    },
+    "meta": {
+        "title": "Cafu CU - FC Online - D\u1eef li\u1ec7u c\u1ea7u th\u1ee7 - FIFA Online 4",
+        "desc": "Marcos De moraes (m\u00f9a gi\u1ea3i Champions of Europe, sinh ng\u00e0y 7 th\u00e1ng 6 n\u0103m 1970), 55 tu\u1ed5i, l\u00e0 m\u1ed9t c\u1ea7u th\u1ee7 b\u00f3ng \u0111\u00e1 ng\u01b0\u1eddi Brazil hi\u1ec7n \u0111ang ch\u01a1i \u1edf v\u1ecb tr\u00ed RB cho c\u00e2u l\u1ea1c b\u1ed9 Champions of Europe thu\u1ed9c gi\u1ea3i World League. Anh c\u00f3 chi\u1ec1u cao 176 cm, c\u00e2n n\u1eb7ng 75 kg. Trong game, Cafu c\u00f3 ch\u1ec9 s\u1ed1 OVR 111, k\u1ef9 thu\u1eadt \u2605\u2605\u2605\u2605\u2606, ch\u00e2n thu\u1eadn: ph\u1ea3i, ch\u00e2n kh\u00f4ng thu\u1eadn 3 v\u00e0 mang \u00e1o s\u1ed1 2.\n\nC\u00e1c ch\u1ec9 s\u1ed1 ch\u00ednh: T\u1ea1t b\u00f3ng 116, T\u1ed1c \u0111\u1ed9 115, T\u0103ng t\u1ed1c 114, Th\u1ec3 l\u1ef1c 114, Ch\u1ecdn v\u1ecb tr\u00ed 113, L\u1eafy b\u00f3ng 113."
+    }
+}

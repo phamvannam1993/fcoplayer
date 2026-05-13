@@ -1,0 +1,631 @@
+{
+    "dbrelate": [
+        {
+            "uid": "govjmlzav",
+            "pos1": "ST",
+            "pos2": "CAM",
+            "pos1val": 79,
+            "pos2val": 78,
+            "team_id": "131488",
+            "team_name": "Qingdao West Coast FC",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "Brazil",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "A Lan",
+            "pos": "ST",
+            "year": "502",
+            "skill_level": "4",
+            "attrA": 12,
+            "attrB": 79,
+            "attrC": 78,
+            "year_short": "19A"
+        },
+        {
+            "uid": "govlrlpmm",
+            "pos1": "ST",
+            "pos2": "LW",
+            "pos1val": 74,
+            "pos2val": 74,
+            "team_id": "131488",
+            "team_name": "Qingdao West Coast FC",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "Brazil",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "A Lan",
+            "pos": "ST",
+            "year": "501",
+            "skill_level": "3",
+            "attrA": 9,
+            "attrB": 74,
+            "attrC": 74,
+            "year_short": "18S"
+        },
+        {
+            "uid": "gqnamgmd",
+            "pos1": "ST",
+            "pos2": "LW",
+            "pos3": "RW",
+            "pos4": "LM",
+            "pos1val": 73,
+            "pos2val": 74,
+            "pos3val": 74,
+            "pos4val": 73,
+            "team_id": "113979",
+            "team_name": "Top Transfer",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "A Lan",
+            "pos": "ST",
+            "year": "207",
+            "skill_level": "3",
+            "attrA": 9,
+            "attrB": 73,
+            "attrC": 76,
+            "year_short": "TT"
+        },
+        {
+            "uid": "gjyvpzyg",
+            "pos1": "ST",
+            "pos2": "LW",
+            "pos3": "LM",
+            "pos1val": 67,
+            "pos2val": 67,
+            "pos3val": 66,
+            "team_id": "131488",
+            "team_name": "Qingdao West Coast FC",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "China PR",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "A Lan",
+            "pos": "ST",
+            "year": "321",
+            "skill_level": "4",
+            "attrA": 7,
+            "attrB": 67,
+            "attrC": 68,
+            "year_short": "21"
+        },
+        {
+            "uid": "gjkyqlar",
+            "pos1": "ST",
+            "pos2": "LW",
+            "pos3": "LM",
+            "pos1val": 61,
+            "pos2val": 60,
+            "pos3val": 59,
+            "team_id": "131488",
+            "team_name": "Qingdao West Coast FC",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "A Lan",
+            "pos": "ST",
+            "year": "324",
+            "skill_level": "4",
+            "attrA": 5,
+            "attrB": 61,
+            "attrC": 64,
+            "year_short": "24"
+        }
+    ],
+    "attr": {
+        "sprintspeed": {
+            "name": "T\u1ed1c \u0111\u1ed9",
+            "value": 78
+        },
+        "acceleration": {
+            "name": "T\u0103ng t\u1ed1c",
+            "value": 77
+        },
+        "finishing": {
+            "name": "D\u1ee9t \u0111i\u1ec3m",
+            "value": 73
+        },
+        "shotpower": {
+            "name": "L\u1ef1c s\u00fat",
+            "value": 72
+        },
+        "longshots": {
+            "name": "S\u00fat xa",
+            "value": 68
+        },
+        "positioning": {
+            "name": "Ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 78
+        },
+        "volleys": {
+            "name": "V\u00f4-l\u00ea",
+            "value": 74
+        },
+        "penalties": {
+            "name": "Penalty",
+            "value": 74
+        },
+        "shortpassing": {
+            "name": "Ch.ng\u1eafn",
+            "value": 68
+        },
+        "vision": {
+            "name": "T\u1ea7m nh\u00ecn",
+            "value": 72
+        },
+        "crossing": {
+            "name": "T\u1ea1t b\u00f3ng",
+            "value": 64
+        },
+        "longpassing": {
+            "name": "Ch.d\u00e0i",
+            "value": 59
+        },
+        "freekickaccuracy": {
+            "name": "\u0110\u00e1 ph\u1ea1t",
+            "value": 45
+        },
+        "curve": {
+            "name": "S\u00fat xo\u00e1y",
+            "value": 75
+        },
+        "dribbling": {
+            "name": "R\u00ea b\u00f3ng",
+            "value": 80
+        },
+        "ballcontrol": {
+            "name": "Gi\u1eef b\u00f3ng",
+            "value": 77
+        },
+        "agility": {
+            "name": "Kh\u00e9o l\u00e9o",
+            "value": 86
+        },
+        "balance": {
+            "name": "Th\u0103ng b\u1eb1ng",
+            "value": 75
+        },
+        "reactions": {
+            "name": "Ph\u1ea3n \u1ee9ng",
+            "value": 73
+        },
+        "marking": {
+            "name": "K\u00e8m ng\u01b0\u1eddi",
+            "value": 13
+        },
+        "standingtackle": {
+            "name": "L\u1eafy b\u00f3ng",
+            "value": 12
+        },
+        "interceptions": {
+            "name": "C\u1eaft b\u00f3ng",
+            "value": 39
+        },
+        "headingaccuracy": {
+            "name": "\u0110\u00e1nh \u0111\u1ea7u",
+            "value": 72
+        },
+        "slidingtackle": {
+            "name": "Xo\u1ea1c b\u00f3ng",
+            "value": 18
+        },
+        "strength": {
+            "name": "S\u1ee9c m\u1ea1nh",
+            "value": 54
+        },
+        "stamina": {
+            "name": "Th\u1ec3 l\u1ef1c",
+            "value": 76
+        },
+        "aggression": {
+            "name": "Quy\u1ebft \u0111o\u00e1n",
+            "value": 42
+        },
+        "jumping": {
+            "name": "Nh\u1ea3y",
+            "value": 81
+        },
+        "composure": {
+            "name": "Binh t\u0129nh",
+            "value": 70
+        },
+        "gkdiving": {
+            "name": "TM \u0111\u1ed5 ng\u01b0\u1eddi",
+            "value": 11
+        },
+        "gkhandling": {
+            "name": "TM b\u1eaft b\u00f3ng",
+            "value": 7
+        },
+        "gkkicking": {
+            "name": "TM ph\u00e1t b\u00f3ng",
+            "value": 14
+        },
+        "gkreflexes": {
+            "name": "TM ph\u1ea3n x\u1ea1",
+            "value": 16
+        },
+        "gkpositioning": {
+            "name": "TM ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 7
+        }
+    },
+    "traits": {
+        "speed-dribbler": {
+            "id": "17",
+            "name": "Ma t\u1ed1c \u0111\u1ed9 (AI)",
+            "desc": "C\u1ea7u th\u1ee7 c\u00f3 kh\u1ea3 n\u0103ng ch\u1ea1y nhanh"
+        },
+        "tries-to-beat-offside-trap": {
+            "id": "8",
+            "name": "Tries To Beat Offside Trap (Hidden)",
+            "desc": "Make well-timed runs to beat the offside trap and find open space to score"
+        },
+        "injury-prone": {
+            "id": "4",
+            "name": "D\u1ec5 ch\u1ea5n th\u01b0\u01a1ng",
+            "desc": "D\u1ec5 b\u1ecb ch\u1ea5n th\u01b0\u01a1ng"
+        }
+    },
+    "db": {
+        "uid": "gqnamgmd",
+        "year": 207,
+        "name": "A Lan",
+        "name_short": "A Lan",
+        "ovr_ori": "73",
+        "height": 184,
+        "weight": 72,
+        "birthdate": "10.7.1989",
+        "age": 36,
+        "number": 7,
+        "league_id": 2028,
+        "league_name": "World League",
+        "team_id": 113979,
+        "team_name": "Top Transfer",
+        "team_search": "Top Transfer Top Transfer \u6807\u738b\u8d5b\u5b63  ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 54,
+        "nation_search": "Brazil \ube0c\ub77c\uc9c8 \u5df4\u897f \u0e1a\u0e23\u0e32\u0e0b\u0e34\u0e25",
+        "pos1": "ST",
+        "pos2": "LW",
+        "pos3": "RW",
+        "pos4": "LM",
+        "pos1val": 73,
+        "pos2val": 74,
+        "pos3val": 74,
+        "pos4val": 73,
+        "foot_pref": "right",
+        "foot_weak": "3",
+        "salary": 9,
+        "salary_kr": "9",
+        "allstat": 1900,
+        "workrate_def": "mid",
+        "workrate_att": "mid",
+        "skill_level": 3,
+        "liveperf": 0,
+        "liveperfamount": 0,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "6",
+        "server": "th,vn,kr,cn",
+        "data_hash": "a165c7a73925f8f1cf577e4a016b4ae8",
+        "updated_at": null,
+        "team_slug": "top-transfer",
+        "league_slug": "world-league",
+        "nation_name": "Brazil",
+        "bodytype_name": "Nh\u1ecf",
+        "attrgroup": {
+            "labels": [
+                "T\u1ed1c \u0111\u1ed9",
+                "S\u00fat",
+                "Chuy\u1ec1n",
+                "R\u00ea b\u00f3ng",
+                "Ph\u00f2ng th\u1ee7",
+                "Th\u1ec3 l\u1ef1c"
+            ],
+            "data": [
+                80,
+                75,
+                68,
+                82,
+                27,
+                61
+            ]
+        },
+        "season_full": "Top Transfer",
+        "season_name": "tt",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 73,
+                "rec_direction": "rec-right"
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 74,
+                "rec_direction": "rec-right"
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 74,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 73,
+                "rec_direction": "rec-left"
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 66,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 48,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 53,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 49,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 40,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 17,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "st",
+        "reputation": "Famous Player",
+        "clubcareer": {
+            "1": {
+                "year": "2024",
+                "loan": false,
+                "teamname": "Qingdao West Coast FC",
+                "teamlink": "league=china-pr-super-league&team=qingdao-west-coast-fc",
+                "teamcolor": false
+            },
+            "2": {
+                "year": "2022 - 2023",
+                "loan": false,
+                "teamname": "Fluminense",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "3": {
+                "year": "2021 - 2022",
+                "loan": false,
+                "teamname": "Guangzhou FC",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "4": {
+                "year": "2020 - 2020",
+                "loan": true,
+                "teamname": "Beijing Guoan",
+                "teamlink": "league=china-pr-super-league&team=beijing-guoan",
+                "teamcolor": false
+            },
+            "5": {
+                "year": "2020 - 2020",
+                "loan": false,
+                "teamname": "Guangzhou FC",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "6": {
+                "year": "2019 - 2019",
+                "loan": true,
+                "teamname": "Tianjin Tianhai FC",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "7": {
+                "year": "2015 - 2018",
+                "loan": false,
+                "teamname": "Guangzhou FC",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "8": {
+                "year": "2010 - 2015",
+                "loan": false,
+                "teamname": "RB Salzburg",
+                "teamlink": "league=austria-bundesliga&team=rb-salzburg",
+                "teamcolor": false
+            },
+            "9": {
+                "year": "2008 - 2010",
+                "loan": false,
+                "teamname": "Fluminense",
+                "teamlink": false,
+                "teamcolor": false
+            }
+        }
+    },
+    "pre": {
+        "uid": "gqnamgmd",
+        "year": 207,
+        "name": "A Lan",
+        "name_short": "A Lan",
+        "ovr_ori": "73",
+        "height": 184,
+        "weight": 72,
+        "birthdate": "10.7.1989",
+        "age": 36,
+        "number": 7,
+        "league_id": 2028,
+        "league_name": "World League",
+        "team_id": 113979,
+        "team_name": "Top Transfer",
+        "team_search": "Top Transfer Top Transfer \u6807\u738b\u8d5b\u5b63  ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 54,
+        "nation_search": "Brazil \ube0c\ub77c\uc9c8 \u5df4\u897f \u0e1a\u0e23\u0e32\u0e0b\u0e34\u0e25",
+        "pos1": "ST",
+        "pos2": "LW",
+        "pos3": "RW",
+        "pos4": "LM",
+        "foot_pref": "right",
+        "foot_weak": "3",
+        "salary": 9,
+        "salary_kr": "9",
+        "workrate_def": "mid",
+        "workrate_att": "mid",
+        "skill_level": 3,
+        "class": 2,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "6",
+        "server": "th,vn,kr,cn",
+        "data_hash": "a165c7a73925f8f1cf577e4a016b4ae8",
+        "updated_at": null,
+        "nation_slug": "brazil",
+        "team_slug": "top-transfer",
+        "league_slug": "world-league",
+        "nation_name": "Brazil",
+        "bodytype_name": "Nh\u1ecf",
+        "attrgroup": {
+            "labels": [
+                "T\u1ed1c \u0111\u1ed9",
+                "S\u00fat",
+                "Chuy\u1ec1n",
+                "R\u00ea b\u00f3ng",
+                "Ph\u00f2ng th\u1ee7",
+                "Th\u1ec3 l\u1ef1c"
+            ],
+            "data": [
+                80,
+                75,
+                68,
+                82,
+                27,
+                61
+            ]
+        },
+        "season_full": "Top Transfer",
+        "season_name": "tt",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 73,
+                "rec_direction": "rec-right"
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 74,
+                "rec_direction": "rec-right"
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 74,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 73,
+                "rec_direction": "rec-left"
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 66,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 48,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 53,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 49,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 40,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 17,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "st",
+        "reputation": "Famous Player",
+        "clubcareer": true
+    },
+    "meta": {
+        "title": "A Lan TT - FC Online - D\u1eef li\u1ec7u c\u1ea7u th\u1ee7 - FIFA Online 4",
+        "desc": "A Lan (m\u00f9a gi\u1ea3i Top Transfer, sinh ng\u00e0y 10 th\u00e1ng 7 n\u0103m 1989), 36 tu\u1ed5i, l\u00e0 m\u1ed9t c\u1ea7u th\u1ee7 b\u00f3ng \u0111\u00e1 ng\u01b0\u1eddi Brazil hi\u1ec7n \u0111ang ch\u01a1i \u1edf v\u1ecb tr\u00ed ST cho c\u00e2u l\u1ea1c b\u1ed9 Top Transfer thu\u1ed9c gi\u1ea3i World League. Anh c\u00f3 chi\u1ec1u cao 184 cm, c\u00e2n n\u1eb7ng 72 kg. Trong game, A Lan c\u00f3 ch\u1ec9 s\u1ed1 OVR 76, k\u1ef9 thu\u1eadt \u2605\u2605\u2605\u2606\u2606, ch\u00e2n thu\u1eadn: ph\u1ea3i, ch\u00e2n kh\u00f4ng thu\u1eadn 3 v\u00e0 mang \u00e1o s\u1ed1 7.\n\nC\u00e1c ch\u1ec9 s\u1ed1 ch\u00ednh: Kh\u00e9o l\u00e9o 89, Nh\u1ea3y 84, R\u00ea b\u00f3ng 83, Ch\u1ecdn v\u1ecb tr\u00ed 81, T\u1ed1c \u0111\u1ed9 81, T\u0103ng t\u1ed1c 80."
+    }
+}

@@ -1,0 +1,771 @@
+{
+    "dbrelate": [
+        {
+            "uid": "jgjzlzmyp",
+            "pos1": "LWB",
+            "pos2": "LB",
+            "pos3": "RB",
+            "pos1val": 110,
+            "pos2val": 109,
+            "pos3val": 109,
+            "team_id": "48",
+            "team_name": "Napoli",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Spinazzola",
+            "pos": "LWB",
+            "year": "840",
+            "skill_level": "4",
+            "attrA": 26,
+            "attrB": 110,
+            "attrC": 112,
+            "year_short": "LE"
+        },
+        {
+            "uid": "jnbdndrd",
+            "pos1": "LB",
+            "pos2": "LWB",
+            "pos3": "RB",
+            "pos1val": 101,
+            "pos2val": 101,
+            "pos3val": 101,
+            "team_id": "48",
+            "team_name": "Napoli",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Spinazzola",
+            "pos": "LB",
+            "year": "253",
+            "skill_level": "3",
+            "attrA": 22,
+            "attrB": 101,
+            "attrC": 104,
+            "year_short": "BOE21"
+        },
+        {
+            "uid": "jnvzmoja",
+            "pos1": "LWB",
+            "pos2": "LB",
+            "pos3": "LM",
+            "pos1val": 100,
+            "pos2val": 99,
+            "pos3val": 99,
+            "team_id": "48",
+            "team_name": "Napoli",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Spinazzola",
+            "pos": "LWB",
+            "year": "265",
+            "skill_level": "4",
+            "attrA": 21,
+            "attrB": 100,
+            "attrC": 105,
+            "year_short": "LOL"
+        },
+        {
+            "uid": "jnlryrzb",
+            "pos1": "LWB",
+            "pos2": "LB",
+            "pos3": "LM",
+            "pos1val": 99,
+            "pos2val": 99,
+            "pos3val": 96,
+            "team_id": "48",
+            "team_name": "Napoli",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Spinazzola",
+            "pos": "LWB",
+            "year": "259",
+            "skill_level": "4",
+            "attrA": 21,
+            "attrB": 99,
+            "attrC": 103,
+            "year_short": "22TYN"
+        },
+        {
+            "uid": "jpmdorqvj",
+            "pos1": "LM",
+            "pos2": "LB",
+            "pos1val": 89,
+            "pos2val": 89,
+            "team_id": "48",
+            "team_name": "Napoli",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Spinazzola",
+            "pos": "LM",
+            "year": "515",
+            "skill_level": "4",
+            "attrA": 17,
+            "attrB": 89,
+            "attrC": 82,
+            "year_short": "24PL"
+        },
+        {
+            "uid": "jpmqjappw",
+            "pos1": "LWB",
+            "pos2": "LM",
+            "pos1val": 86,
+            "pos2val": 85,
+            "team_id": "48",
+            "team_name": "Napoli",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "Italy",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Spinazzola",
+            "pos": "LWB",
+            "year": "511",
+            "skill_level": "4",
+            "attrA": 16,
+            "attrB": 87,
+            "attrC": 82,
+            "year_short": "22PL"
+        },
+        {
+            "uid": "jpmjwlybd",
+            "pos1": "LWB",
+            "pos2": "LB",
+            "pos3": "LM",
+            "pos1val": 84,
+            "pos2val": 84,
+            "pos3val": 83,
+            "team_id": "48",
+            "team_name": "Napoli",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "Italy",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Spinazzola",
+            "pos": "LWB",
+            "year": "508",
+            "skill_level": "4",
+            "attrA": 15,
+            "attrB": 84,
+            "attrC": 85,
+            "year_short": "21PL"
+        },
+        {
+            "uid": "jpqzawqmg",
+            "pos1": "LM",
+            "pos2": "LB",
+            "pos3": "RB",
+            "pos1val": 77,
+            "pos2val": 78,
+            "pos3val": 78,
+            "team_id": "48",
+            "team_name": "Napoli",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "Italy",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Spinazzola",
+            "pos": "LM",
+            "year": "502",
+            "skill_level": "3",
+            "attrA": 14,
+            "attrB": 77,
+            "attrC": 88,
+            "year_short": "19A"
+        },
+        {
+            "uid": "jryjdmgr",
+            "pos1": "LM",
+            "pos2": "RB",
+            "pos3": "LB",
+            "pos1val": 76,
+            "pos2val": 77,
+            "pos3val": 77,
+            "team_id": "48",
+            "team_name": "Napoli",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Spinazzola",
+            "pos": "LM",
+            "year": "227",
+            "skill_level": "3",
+            "attrA": 13,
+            "attrB": 76,
+            "attrC": 90,
+            "year_short": "BOE"
+        },
+        {
+            "uid": "jpqlvwajn",
+            "pos1": "LM",
+            "pos2": "LB",
+            "pos1val": 73,
+            "pos2val": 74,
+            "team_id": "48",
+            "team_name": "Napoli",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "Italy",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Spinazzola",
+            "pos": "LM",
+            "year": "501",
+            "skill_level": "3",
+            "attrA": 9,
+            "attrB": 73,
+            "attrC": 86,
+            "year_short": "18S"
+        },
+        {
+            "uid": "jlyydzdq",
+            "pos1": "LB",
+            "pos2": "LM",
+            "pos1val": 67,
+            "pos2val": 67,
+            "team_id": "48",
+            "team_name": "Napoli",
+            "nation_squad_id": "1343",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "L. Spinazzola",
+            "pos": "LB",
+            "year": "300",
+            "skill_level": "4",
+            "attrA": 7,
+            "attrB": 67,
+            "attrC": 59,
+            "year_short": "LIVE"
+        }
+    ],
+    "attr": {
+        "sprintspeed": {
+            "name": "T\u1ed1c \u0111\u1ed9",
+            "value": 116
+        },
+        "acceleration": {
+            "name": "T\u0103ng t\u1ed1c",
+            "value": 116
+        },
+        "finishing": {
+            "name": "D\u1ee9t \u0111i\u1ec3m",
+            "value": 86
+        },
+        "shotpower": {
+            "name": "L\u1ef1c s\u00fat",
+            "value": 100
+        },
+        "longshots": {
+            "name": "S\u00fat xa",
+            "value": 88
+        },
+        "positioning": {
+            "name": "Ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 105
+        },
+        "volleys": {
+            "name": "V\u00f4-l\u00ea",
+            "value": 85
+        },
+        "penalties": {
+            "name": "Penalty",
+            "value": 91
+        },
+        "shortpassing": {
+            "name": "Ch.ng\u1eafn",
+            "value": 105
+        },
+        "vision": {
+            "name": "T\u1ea7m nh\u00ecn",
+            "value": 101
+        },
+        "crossing": {
+            "name": "T\u1ea1t b\u00f3ng",
+            "value": 114
+        },
+        "longpassing": {
+            "name": "Ch.d\u00e0i",
+            "value": 102
+        },
+        "freekickaccuracy": {
+            "name": "\u0110\u00e1 ph\u1ea1t",
+            "value": 75
+        },
+        "curve": {
+            "name": "S\u00fat xo\u00e1y",
+            "value": 105
+        },
+        "dribbling": {
+            "name": "R\u00ea b\u00f3ng",
+            "value": 113
+        },
+        "ballcontrol": {
+            "name": "Gi\u1eef b\u00f3ng",
+            "value": 105
+        },
+        "agility": {
+            "name": "Kh\u00e9o l\u00e9o",
+            "value": 108
+        },
+        "balance": {
+            "name": "Th\u0103ng b\u1eb1ng",
+            "value": 102
+        },
+        "reactions": {
+            "name": "Ph\u1ea3n \u1ee9ng",
+            "value": 110
+        },
+        "marking": {
+            "name": "K\u00e8m ng\u01b0\u1eddi",
+            "value": 108
+        },
+        "standingtackle": {
+            "name": "L\u1eafy b\u00f3ng",
+            "value": 110
+        },
+        "interceptions": {
+            "name": "C\u1eaft b\u00f3ng",
+            "value": 109
+        },
+        "headingaccuracy": {
+            "name": "\u0110\u00e1nh \u0111\u1ea7u",
+            "value": 102
+        },
+        "slidingtackle": {
+            "name": "Xo\u1ea1c b\u00f3ng",
+            "value": 108
+        },
+        "strength": {
+            "name": "S\u1ee9c m\u1ea1nh",
+            "value": 95
+        },
+        "stamina": {
+            "name": "Th\u1ec3 l\u1ef1c",
+            "value": 112
+        },
+        "aggression": {
+            "name": "Quy\u1ebft \u0111o\u00e1n",
+            "value": 106
+        },
+        "jumping": {
+            "name": "Nh\u1ea3y",
+            "value": 101
+        },
+        "composure": {
+            "name": "Binh t\u0129nh",
+            "value": 104
+        },
+        "gkdiving": {
+            "name": "TM \u0111\u1ed5 ng\u01b0\u1eddi",
+            "value": 13
+        },
+        "gkhandling": {
+            "name": "TM b\u1eaft b\u00f3ng",
+            "value": 16
+        },
+        "gkkicking": {
+            "name": "TM ph\u00e1t b\u00f3ng",
+            "value": 14
+        },
+        "gkreflexes": {
+            "name": "TM ph\u1ea3n x\u1ea1",
+            "value": 18
+        },
+        "gkpositioning": {
+            "name": "TM ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 20
+        }
+    },
+    "traits": {
+        "speed-dribbler": {
+            "id": "17",
+            "name": "Ma t\u1ed1c \u0111\u1ed9 (AI)",
+            "desc": "C\u1ea7u th\u1ee7 c\u00f3 kh\u1ea3 n\u0103ng ch\u1ea1y nhanh"
+        }
+    },
+    "db": {
+        "uid": "jgjzlzmyp",
+        "year": 840,
+        "name": "Leonardo Spinazzola",
+        "name_short": "L. Spinazzola",
+        "ovr_ori": "0",
+        "height": 186,
+        "weight": 75,
+        "birthdate": "25.3.1993",
+        "age": 32,
+        "number": 37,
+        "league_id": 31,
+        "league_name": "Italy Serie A",
+        "team_id": 48,
+        "team_name": "Napoli",
+        "team_search": "Napoli SSC \ub098\ud3f4\ub9ac  \u0e19\u0e32\u0e42\u0e1b\u0e25\u0e35 ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 27,
+        "nation_search": "Italy \uc774\ud0c8\ub9ac\uc544 \u610f\u5927\u5229 \u0e2d\u0e34\u0e15\u0e32\u0e25\u0e35",
+        "pos1": "LWB",
+        "pos2": "LB",
+        "pos3": "RB",
+        "pos1val": 110,
+        "pos2val": 109,
+        "pos3val": 109,
+        "foot_pref": "right",
+        "foot_weak": "4",
+        "salary": 26,
+        "salary_kr": "0",
+        "allstat": 3063,
+        "workrate_def": "mid",
+        "workrate_att": "high",
+        "skill_level": 4,
+        "liveperf": 0,
+        "liveperfamount": 0,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "5",
+        "server": "th,vn,kr,cn",
+        "data_hash": "3e014a3267316d7380d2c500de609f96",
+        "updated_at": null,
+        "team_slug": "napoli",
+        "league_slug": "italy-serie-a",
+        "nation_name": "Italy",
+        "bodytype_name": "Nh\u1ecf",
+        "attrgroup": {
+            "labels": [
+                "T\u1ed1c \u0111\u1ed9",
+                "S\u00fat",
+                "Chuy\u1ec1n",
+                "R\u00ea b\u00f3ng",
+                "Ph\u00f2ng th\u1ee7",
+                "Th\u1ec3 l\u1ef1c"
+            ],
+            "data": [
+                119,
+                93,
+                107,
+                112,
+                111,
+                104
+            ]
+        },
+        "season_full": "Legend of Europa",
+        "season_name": "le",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 110,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 101,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 106,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 104,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 104,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 107,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 104,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 106,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 110,
+                "rec_direction": "rec-left"
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 109,
+                "rec_direction": "rec-right"
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 106,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 26,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "rwb",
+        "reputation": "Top Class",
+        "clubcareer": {
+            "1": {
+                "year": "2024",
+                "loan": false,
+                "teamname": "Napoli",
+                "teamlink": "teamcolor=napoli",
+                "teamcolor": true
+            },
+            "2": {
+                "year": "2019 - 2024",
+                "loan": false,
+                "teamname": "Roma",
+                "teamlink": "teamcolor=roma",
+                "teamcolor": true
+            },
+            "3": {
+                "year": "2018 - 2019",
+                "loan": false,
+                "teamname": "Juventus",
+                "teamlink": "teamcolor=juventus",
+                "teamcolor": true
+            },
+            "4": {
+                "year": "2016 - 2018",
+                "loan": true,
+                "teamname": "Atalanta",
+                "teamlink": "league=italy-serie-a&team=atalanta",
+                "teamcolor": false
+            },
+            "5": {
+                "year": "2015 - 2016",
+                "loan": true,
+                "teamname": "Perugia",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "6": {
+                "year": "2015 - 2015",
+                "loan": true,
+                "teamname": "Vicenza",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "7": {
+                "year": "2014 - 2015",
+                "loan": true,
+                "teamname": "Atalanta",
+                "teamlink": "league=italy-serie-a&team=atalanta",
+                "teamcolor": false
+            },
+            "8": {
+                "year": "2014 - 2014",
+                "loan": false,
+                "teamname": "Juventus",
+                "teamlink": "teamcolor=juventus",
+                "teamcolor": true
+            },
+            "9": {
+                "year": "2013 - 2014",
+                "loan": false,
+                "teamname": "Siena",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "10": {
+                "year": "2013 - 2013",
+                "loan": true,
+                "teamname": "Lanciano",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "11": {
+                "year": "2012 - 2013",
+                "loan": true,
+                "teamname": "Empoli",
+                "teamlink": "league=italy-serie-a&team=empoli",
+                "teamcolor": false
+            },
+            "12": {
+                "year": "2011 - 2012",
+                "loan": false,
+                "teamname": "Juventus",
+                "teamlink": "teamcolor=juventus",
+                "teamcolor": true
+            }
+        }
+    },
+    "pre": {
+        "uid": "jgjzlzmyp",
+        "year": 840,
+        "name": "Leonardo Spinazzola",
+        "name_short": "L. Spinazzola",
+        "ovr_ori": "0",
+        "height": 186,
+        "weight": 75,
+        "birthdate": "25.3.1993",
+        "age": 32,
+        "number": 37,
+        "league_id": 31,
+        "league_name": "Italy Serie A",
+        "team_id": 48,
+        "team_name": "Napoli",
+        "team_search": "Napoli SSC \ub098\ud3f4\ub9ac  \u0e19\u0e32\u0e42\u0e1b\u0e25\u0e35 ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 27,
+        "nation_search": "Italy \uc774\ud0c8\ub9ac\uc544 \u610f\u5927\u5229 \u0e2d\u0e34\u0e15\u0e32\u0e25\u0e35",
+        "pos1": "LWB",
+        "pos2": "LB",
+        "pos3": "RB",
+        "foot_pref": "right",
+        "foot_weak": "4",
+        "salary": 26,
+        "salary_kr": "0",
+        "workrate_def": "mid",
+        "workrate_att": "high",
+        "skill_level": 4,
+        "class": 3,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "5",
+        "server": "th,vn,kr,cn",
+        "data_hash": "3e014a3267316d7380d2c500de609f96",
+        "updated_at": null,
+        "nation_slug": "italy",
+        "team_slug": "napoli",
+        "league_slug": "italy-serie-a",
+        "nation_name": "Italy",
+        "bodytype_name": "Nh\u1ecf",
+        "attrgroup": {
+            "labels": [
+                "T\u1ed1c \u0111\u1ed9",
+                "S\u00fat",
+                "Chuy\u1ec1n",
+                "R\u00ea b\u00f3ng",
+                "Ph\u00f2ng th\u1ee7",
+                "Th\u1ec3 l\u1ef1c"
+            ],
+            "data": [
+                119,
+                93,
+                107,
+                112,
+                111,
+                104
+            ]
+        },
+        "season_full": "Legend of Europa",
+        "season_name": "le",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 110,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 101,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 106,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 104,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 104,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 107,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 104,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 106,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 110,
+                "rec_direction": "rec-left"
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 109,
+                "rec_direction": "rec-right"
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 106,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 26,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "rwb",
+        "reputation": "Top Class",
+        "clubcareer": true
+    },
+    "meta": {
+        "title": "Leonardo Spinazzola LE - FC Online - D\u1eef li\u1ec7u c\u1ea7u th\u1ee7 - FIFA Online 4",
+        "desc": "Leonardo Spinazzola (m\u00f9a gi\u1ea3i Legend of Europa, sinh ng\u00e0y 25 th\u00e1ng 3 n\u0103m 1993), 32 tu\u1ed5i, l\u00e0 m\u1ed9t c\u1ea7u th\u1ee7 b\u00f3ng \u0111\u00e1 ng\u01b0\u1eddi Italy hi\u1ec7n \u0111ang ch\u01a1i \u1edf v\u1ecb tr\u00ed LWB cho c\u00e2u l\u1ea1c b\u1ed9 Napoli thu\u1ed9c gi\u1ea3i Italy Serie A. Anh c\u00f3 chi\u1ec1u cao 186 cm, c\u00e2n n\u1eb7ng 75 kg. Trong game, Spinazzola c\u00f3 ch\u1ec9 s\u1ed1 OVR 113, k\u1ef9 thu\u1eadt \u2605\u2605\u2605\u2605\u2606, ch\u00e2n thu\u1eadn: ph\u1ea3i, ch\u00e2n kh\u00f4ng thu\u1eadn 4 v\u00e0 mang \u00e1o s\u1ed1 37.\n\nC\u00e1c ch\u1ec9 s\u1ed1 ch\u00ednh: T\u0103ng t\u1ed1c 119, T\u1ed1c \u0111\u1ed9 119, T\u1ea1t b\u00f3ng 117, R\u00ea b\u00f3ng 116, Th\u1ec3 l\u1ef1c 115, Ph\u1ea3n \u1ee9ng 113."
+    }
+}

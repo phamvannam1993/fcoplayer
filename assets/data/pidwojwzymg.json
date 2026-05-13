@@ -1,0 +1,449 @@
+{
+    "dbrelate": false,
+    "attr": {
+        "sprintspeed": {
+            "name": "T\u1ed1c \u0111\u1ed9",
+            "value": 14
+        },
+        "acceleration": {
+            "name": "T\u0103ng t\u1ed1c",
+            "value": 19
+        },
+        "finishing": {
+            "name": "D\u1ee9t \u0111i\u1ec3m",
+            "value": 4
+        },
+        "shotpower": {
+            "name": "L\u1ef1c s\u00fat",
+            "value": 44
+        },
+        "longshots": {
+            "name": "S\u00fat xa",
+            "value": 5
+        },
+        "positioning": {
+            "name": "Ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 4
+        },
+        "volleys": {
+            "name": "V\u00f4-l\u00ea",
+            "value": 3
+        },
+        "penalties": {
+            "name": "Penalty",
+            "value": 15
+        },
+        "shortpassing": {
+            "name": "Ch.ng\u1eafn",
+            "value": 48
+        },
+        "vision": {
+            "name": "T\u1ea7m nh\u00ecn",
+            "value": 46
+        },
+        "crossing": {
+            "name": "T\u1ea1t b\u00f3ng",
+            "value": 8
+        },
+        "longpassing": {
+            "name": "Ch.d\u00e0i",
+            "value": 40
+        },
+        "freekickaccuracy": {
+            "name": "\u0110\u00e1 ph\u1ea1t",
+            "value": 8
+        },
+        "curve": {
+            "name": "S\u00fat xo\u00e1y",
+            "value": 10
+        },
+        "dribbling": {
+            "name": "R\u00ea b\u00f3ng",
+            "value": 10
+        },
+        "ballcontrol": {
+            "name": "Gi\u1eef b\u00f3ng",
+            "value": 15
+        },
+        "agility": {
+            "name": "Kh\u00e9o l\u00e9o",
+            "value": 28
+        },
+        "balance": {
+            "name": "Th\u0103ng b\u1eb1ng",
+            "value": 19
+        },
+        "reactions": {
+            "name": "Ph\u1ea3n \u1ee9ng",
+            "value": 54
+        },
+        "marking": {
+            "name": "K\u00e8m ng\u01b0\u1eddi",
+            "value": 8
+        },
+        "standingtackle": {
+            "name": "L\u1eafy b\u00f3ng",
+            "value": 8
+        },
+        "interceptions": {
+            "name": "C\u1eaft b\u00f3ng",
+            "value": 14
+        },
+        "headingaccuracy": {
+            "name": "\u0110\u00e1nh \u0111\u1ea7u",
+            "value": 8
+        },
+        "slidingtackle": {
+            "name": "Xo\u1ea1c b\u00f3ng",
+            "value": 9
+        },
+        "strength": {
+            "name": "S\u1ee9c m\u1ea1nh",
+            "value": 42
+        },
+        "stamina": {
+            "name": "Th\u1ec3 l\u1ef1c",
+            "value": 23
+        },
+        "aggression": {
+            "name": "Quy\u1ebft \u0111o\u00e1n",
+            "value": 14
+        },
+        "jumping": {
+            "name": "Nh\u1ea3y",
+            "value": 37
+        },
+        "composure": {
+            "name": "Binh t\u0129nh",
+            "value": 48
+        },
+        "gkdiving": {
+            "name": "TM \u0111\u1ed5 ng\u01b0\u1eddi",
+            "value": 52
+        },
+        "gkhandling": {
+            "name": "TM b\u1eaft b\u00f3ng",
+            "value": 48
+        },
+        "gkkicking": {
+            "name": "TM ph\u00e1t b\u00f3ng",
+            "value": 58
+        },
+        "gkreflexes": {
+            "name": "TM ph\u1ea3n x\u1ea1",
+            "value": 55
+        },
+        "gkpositioning": {
+            "name": "TM ch\u1ecdn v\u1ecb tr\u00ed",
+            "value": 54
+        }
+    },
+    "traits": {
+        "gk-cautious-with-crosses": {
+            "id": "48",
+            "name": "TM l\u01b0u \u00fd t\u1ea1t b\u00f3ng",
+            "desc": "TM \u00edt lao ra khi b\u1ecb t\u1ea1t b\u00f3ng m\u00e0 gi\u1eef v\u1ecb tr\u00ed trong khung g\u1ed7"
+        }
+    },
+    "db": {
+        "uid": "wojwzymg",
+        "year": 300,
+        "name": "Lorenzo Torriani",
+        "name_short": "L. Torriani",
+        "ovr_ori": "0",
+        "height": 197,
+        "weight": 85,
+        "birthdate": "31.1.2005",
+        "age": 21,
+        "number": 96,
+        "league_id": 31,
+        "league_name": "Italy Serie A",
+        "team_id": 131681,
+        "team_name": "Milano FC",
+        "team_search": "Milano FC \ubc00\ub77c\ub178 FC \u00a0\u0e21\u0e34\u0e25\u0e32\u0e19 \u0e40\u0e2d\u0e1f\u0e0b\u0e35 AC Milan",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 27,
+        "nation_search": "Italy \uc774\ud0c8\ub9ac\uc544 \u610f\u5927\u5229 \u0e2d\u0e34\u0e15\u0e32\u0e25\u0e35",
+        "pos1": "GK",
+        "pos1val": 52,
+        "foot_pref": "right",
+        "foot_weak": "4",
+        "salary": 5,
+        "salary_kr": "0",
+        "allstat": 872,
+        "workrate_def": "mid",
+        "workrate_att": "mid",
+        "skill_level": 1,
+        "liveperf": 0,
+        "liveperfamount": 0,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "2",
+        "server": "th,vn,kr,cn",
+        "data_hash": "58af1958efa3a7f2835f7105f5a0c4f7",
+        "updated_at": null,
+        "team_slug": "milano-fc",
+        "league_slug": "italy-serie-a",
+        "nation_name": "Italy",
+        "bodytype_name": "Nh\u1ecf",
+        "attrgroup": {
+            "labels": [
+                "Bay ng\u01b0\u1eddi",
+                "B\u1eaft b\u00f3ng",
+                "Ph\u00e1t b\u00f3ng",
+                "Ph\u1ea3n x\u1ea1",
+                "T\u1ed1c \u0111\u1ed9",
+                "Ch\u1ecdn v\u1ecb tr\u00ed"
+            ],
+            "data": [
+                55,
+                51,
+                61,
+                58,
+                19,
+                57
+            ]
+        },
+        "season_full": "2025 LIVE",
+        "season_name": "live",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 52,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 19,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 19,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 21,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 25,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 22,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 29,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 25,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 19,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 18,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 18,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 52,
+                "rec_direction": "rec-right"
+            }
+        },
+        "post_current": "gk",
+        "reputation": "Regular Player",
+        "clubcareer": {
+            "1": {
+                "year": "2024",
+                "loan": false,
+                "teamname": "AC Milan U23",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "2": {
+                "year": "2024",
+                "loan": false,
+                "teamname": "Milano FC",
+                "teamlink": "teamcolor=milano-fc",
+                "teamcolor": true
+            }
+        }
+    },
+    "pre": {
+        "uid": "wojwzymg",
+        "year": 300,
+        "name": "Lorenzo Torriani",
+        "name_short": "L. Torriani",
+        "ovr_ori": "0",
+        "height": 197,
+        "weight": 85,
+        "birthdate": "31.1.2005",
+        "age": 21,
+        "number": 96,
+        "league_id": 31,
+        "league_name": "Italy Serie A",
+        "team_id": 131681,
+        "team_name": "Milano FC",
+        "team_search": "Milano FC \ubc00\ub77c\ub178 FC \u00a0\u0e21\u0e34\u0e25\u0e32\u0e19 \u0e40\u0e2d\u0e1f\u0e0b\u0e35 AC Milan",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 27,
+        "nation_search": "Italy \uc774\ud0c8\ub9ac\uc544 \u610f\u5927\u5229 \u0e2d\u0e34\u0e15\u0e32\u0e25\u0e35",
+        "pos1": "GK",
+        "foot_pref": "right",
+        "foot_weak": "4",
+        "salary": 5,
+        "salary_kr": "0",
+        "workrate_def": "mid",
+        "workrate_att": "mid",
+        "skill_level": 1,
+        "class": 1,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "2",
+        "server": "th,vn,kr,cn",
+        "data_hash": "58af1958efa3a7f2835f7105f5a0c4f7",
+        "updated_at": null,
+        "nation_slug": "italy",
+        "team_slug": "milano-fc",
+        "league_slug": "italy-serie-a",
+        "nation_name": "Italy",
+        "bodytype_name": "Nh\u1ecf",
+        "attrgroup": {
+            "labels": [
+                "Bay ng\u01b0\u1eddi",
+                "B\u1eaft b\u00f3ng",
+                "Ph\u00e1t b\u00f3ng",
+                "Ph\u1ea3n x\u1ea1",
+                "T\u1ed1c \u0111\u1ed9",
+                "Ch\u1ecdn v\u1ecb tr\u00ed"
+            ],
+            "data": [
+                55,
+                51,
+                61,
+                58,
+                19,
+                57
+            ]
+        },
+        "season_full": "2025 LIVE",
+        "season_name": "live",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 52,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 19,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 19,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 21,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 25,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 22,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 29,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 25,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 19,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 18,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 18,
+                "rec_direction": ""
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 52,
+                "rec_direction": "rec-right"
+            }
+        },
+        "post_current": "gk",
+        "reputation": "Regular Player",
+        "clubcareer": true
+    },
+    "meta": {
+        "title": "Lorenzo Torriani LIVE - FC Online - D\u1eef li\u1ec7u c\u1ea7u th\u1ee7 - FIFA Online 4",
+        "desc": "Lorenzo Torriani (m\u00f9a gi\u1ea3i 2025 LIVE, sinh ng\u00e0y 31 th\u00e1ng 1 n\u0103m 2005), 21 tu\u1ed5i, l\u00e0 m\u1ed9t c\u1ea7u th\u1ee7 b\u00f3ng \u0111\u00e1 ng\u01b0\u1eddi Italy hi\u1ec7n \u0111ang ch\u01a1i \u1edf v\u1ecb tr\u00ed GK cho c\u00e2u l\u1ea1c b\u1ed9 Milano FC thu\u1ed9c gi\u1ea3i Italy Serie A. Anh c\u00f3 chi\u1ec1u cao 197 cm, c\u00e2n n\u1eb7ng 85 kg. Trong game, Torriani c\u00f3 ch\u1ec9 s\u1ed1 OVR 55, k\u1ef9 thu\u1eadt \u2605\u2606\u2606\u2606\u2606, ch\u00e2n thu\u1eadn: ph\u1ea3i, ch\u00e2n kh\u00f4ng thu\u1eadn 4 v\u00e0 mang \u00e1o s\u1ed1 96.\n\nC\u00e1c ch\u1ec9 s\u1ed1 ch\u00ednh: TM ph\u00e1t b\u00f3ng 61, TM ph\u1ea3n x\u1ea1 58, TM ch\u1ecdn v\u1ecb tr\u00ed 57, Ph\u1ea3n \u1ee9ng 57, TM \u0111\u1ed5 ng\u01b0\u1eddi 55, Binh t\u0129nh 51."
+    }
+}

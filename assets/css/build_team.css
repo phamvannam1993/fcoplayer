@@ -1,0 +1,280 @@
+.team-builder-top .team-builder-stat-wrap .fpstatwrap:first-child {
+    border-left: none;
+}
+.inline-player-search__result {
+    margin-bottom: 10px;
+ }
+ .loader {
+    border: 10px solid #ec3802;
+    border-radius: 50%;
+    border-top: 10px solid #3498db;
+    width: 80px;
+    height: 80px;
+    -webkit-animation: spin 2s linear infinite; /* Safari */
+    animation: spin 2s linear infinite;
+ }
+ /* Safari */
+ @-webkit-keyframes spin {
+    0% { -webkit-transform: rotate(0deg); }
+    100% { -webkit-transform: rotate(360deg); }
+ }
+ 
+ @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+ }
+ .m-hidden,
+ .bt-hidden,
+ thead,
+ .pagination, 
+ #bigpagination {
+    display:none
+ }
+ td a {
+    color: #fff;
+ }
+ td,
+ th {
+    text-align: left !important;
+ }
+ .btn-add-person a {
+    padding: 5px;
+    background: #e03702;
+    color: #fff;
+    border-radius: 5px;
+ }
+ @media only screen and (min-width: 990px) {
+   .mobile {
+       display:none;
+   }
+   .image-person {
+       width: 100px !important;
+       margin-top: 40px !important;
+    }
+    .image-card {
+       margin-left: 15px;
+       width: 124px;
+       height: 180px;
+       margin-top: 20px;
+    }
+ }
+ .align-content-stretch {
+    -ms-flex-line-pack: stretch !important;
+    align-content: stretch !important;
+}
+.team-builder-top .fpstatwrap.attrgwrap .list {
+    width: 80px;
+    text-align: center;
+    position: relative;
+}
+.team-builder-top .fpstatwrap.attrgwrap b {
+    text-transform: uppercase;
+    white-space: pre;
+    word-wrap: break-word;
+    font-family: "Noto Sans SC", "Noto Sans KR", "Noto Sans Thai UI", Tahoma, sans-serif;
+    font-size: 14px;
+    line-height: 1em;
+    display: inline-block;
+    width: 100%;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 10px;
+}
+.locale-vn .fpstatwrap.attrgwrap b {
+    font-size: .92em;
+}
+.team-builder-top .fpstatwrap.attrgwrap .value {
+    font-family: "Fjalla One", "Kanit", "Tahoma", sans-serif;
+    display: inline-block;
+    width: 100%;
+    font-size: 2.7em;
+    line-height: 1em;
+    position: relative;
+    z-index: 1;
+    text-shadow: 0 0 5px rgba(0, 0, 0, .3);
+}
+.foattrcolor7 {
+    color: #cf13c0;
+}
+.foattrcolor7 {
+    color: #d9aa02;
+}
+.team-builder-top .team-builder-stat-wrap .fpstatwrap {
+    padding: 10px;
+    border-left: 5px solid #1c272d;
+    background: #1c1c1c;
+}
+.team-builder-top .posscorewrap {
+    text-align: right;
+}
+.team-builder-top .posscorewrap .title {
+    text-align: right;
+    padding: 0;
+    display: block;
+}
+.team-builder-top .posscorewrap .posscore {
+    text-align: right;
+    width: 100%;
+    overflow: hidden;
+    white-space: pre;
+}
+.team-builder-top .posscorewrap .posscore b {
+    font-weight: 400;
+    width: 25px;
+    overflow: hidden;
+}
+.fofontpos {
+    font-family: "Fjalla One", "Kanit", "Tahoma", sans-serif;
+}
+.foflex {
+    display: flex
+;
+}
+.team-builder-top .fpstatwrap .fpcurrent.over {
+    color: #b30d0d;
+}
+.team-builder-top .fpstatwrap .fpcurrent {
+    min-width: 75px;
+    max-width: 75px;
+    overflow: hidden;
+    text-align: right;
+}
+.team-builder-top .fpstatwrap .fpcurrent, .team-builder-top .fpstatwrap .fpmax, .team-builder-top .fpstatwrap .posscore {
+    font-size: 3.5em;
+    line-height: 1em;
+    display: inline-block;
+}
+.team-builder-top .fpstatwrap .fpcurrent b {
+    font-weight: 400;
+    width: 25px;
+    overflow: hidden;
+    text-align: right;
+}
+.team-builder-top .fpstatwrap .fpcurrent b, .team-builder-top .fpstatwrap .fpcurrent .flip-horizontal-top, .team-builder-top .fpstatwrap .fpmax b, .team-builder-top .fpstatwrap .fpmax .flip-horizontal-top, .team-builder-top .fpstatwrap .posscore b, .team-builder-top .fpstatwrap .posscore .flip-horizontal-top {
+    display: inline-block;
+}
+.team-builder-top .fpstatwrap .fpmax {
+    color: #fff000;
+    position: relative;
+}
+.team-builder-top .fpstatwrap .fpcurrent, .team-builder-top .fpstatwrap .fpmax, .team-builder-top .fpstatwrap .posscore {
+    font-size: 3.5em;
+    line-height: 1em;
+    display: inline-block;
+}
+.team-builder-top .fpstatwrap .fpmax::before {
+    content: "/";
+    display: inline-block;
+    padding: 0 3px;
+    opacity: .5;
+}
+.team-builder-top .fpstatwrap .title::after {
+    content: "";
+    width: 100%;
+    background: rgba(204, 153, 0, .7);
+    display: flex
+;
+    margin-left: 5px;
+}
+.team-builder-top .team-builder-stat-wrap {
+    height: 85px;
+}
+.flex-fill {
+    -ms-flex: 1 1 auto !important;
+    flex: 1 1 auto !important;
+}
+.fpstatwrap.attrgwrap b {
+    font-size: .92em;
+}
+
+@media only screen and (max-width: 599px) {
+    .team-builder-top .fpstatwrap.attrgwrap b {
+        font-size: 5px !important;
+    }
+    .team-builder-top .fpstatwrap.attrgwrap .value {
+        font-size: 6px  !important;
+    }
+    .team-builder-top .team-builder-stat-wrap {
+        height: 40px;
+    }
+    .team-builder-top .fpstatwrap .title {
+        font-size: 6px  !important;
+    }
+    .team-builder-top .fpstatwrap .fpcurrent, .team-builder-top .fpstatwrap .fpmax, .team-builder-top .fpstatwrap .posscore {
+        font-size: 6px !important;
+    }
+    .team-builder-top .posscorewrap .posscore b {
+        width: 10px;
+    }
+    .team-builder-top .fpstatwrap.attrgwrap .list {
+        width: 30px;
+    }
+    .team-builder-top .fpstatwrap .title::after {
+        content: "";
+        width: 100%;
+        background: rgba(204, 153, 0, .7);
+        display: flex
+    ;
+        margin-left: 5px;
+    }
+    .team-builder-top .fpstatwrap .title {
+        letter-spacing: 1px;
+        font-size: .8em;
+        line-height: .9em;
+        padding-left: 2px;
+        margin-bottom: 5px;
+        color: #c90;
+        font-family: "Noto Sans SC", "Noto Sans KR", "Noto Sans Thai UI", Tahoma, sans-serif;
+        text-transform: uppercase;
+        display: flex
+    ;
+    }
+    .team-builder-top .fpstatwrap .fpcurrent b {
+        width: 5px !important;
+    }
+    .desktop {
+        display: none;
+    }
+}
+
+@media only screen and (min-width: 600px) { 
+    .mobile {
+        display: none;
+    }
+}
+.foattrcolor0 {
+    color: #6b6e76;
+}
+.foattrcolor1 {
+    color: #9ea6b2;
+}
+.foattrcolor2 {
+    color: #deded8;
+}
+.foattrcolor3 {
+    color: #2194d6;
+}
+.foattrcolor4 {
+    color: #175dde;
+}
+.foattrcolor5 {
+    color: #6e3bff;
+}
+.foattrcolor6 {
+    color: #b33bff;
+}
+.foattrcolor7 {
+    color: #cf13c0;
+}
+.foattrcolor8 {
+    color: #dc0000;
+}
+.foattrcolor9 {
+    color: #c99b00;
+}
+.foattrcolor10 {
+    color: #ffa800;
+}
+.foattrcolor11 {
+    color: #11caaa;
+}

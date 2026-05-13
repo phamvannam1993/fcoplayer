@@ -1,0 +1,603 @@
+{
+    "dbrelate": [
+        {
+            "uid": "kpnnbqyo",
+            "pos1": "CB",
+            "pos1val": 73,
+            "team_id": "698",
+            "team_name": "Houston Dynamo",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "D. Lowe",
+            "pos": "CB",
+            "year": "217",
+            "skill_level": "2",
+            "attrA": 9,
+            "attrB": 73,
+            "attrC": 77,
+            "year_short": "COC"
+        },
+        {
+            "uid": "kbadyqjw",
+            "pos1": "CB",
+            "pos1val": 60,
+            "team_id": "698",
+            "team_name": "Houston Dynamo",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "D. Lowe",
+            "pos": "CB",
+            "year": "324",
+            "skill_level": "2",
+            "attrA": 5,
+            "attrB": 60,
+            "attrC": 64,
+            "year_short": "24"
+        },
+        {
+            "uid": "koaarqjk",
+            "pos1": "CB",
+            "pos1val": 60,
+            "team_id": "698",
+            "team_name": "Houston Dynamo",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "D. Lowe",
+            "pos": "CB",
+            "year": "300",
+            "skill_level": "2",
+            "attrA": 5,
+            "attrB": 60,
+            "attrC": 64,
+            "year_short": "LIVE"
+        },
+        {
+            "uid": "kbljgdyl",
+            "pos1": "CB",
+            "pos1val": 56,
+            "team_id": "698",
+            "team_name": "Houston Dynamo",
+            "nation_squad_id": "-1",
+            "nation_squad_name": "",
+            "liveperf": 0,
+            "liveperfamount": 0,
+            "name": "D. Lowe",
+            "pos": "CB",
+            "year": "318",
+            "skill_level": "2",
+            "attrA": 5,
+            "attrB": 56,
+            "attrC": 62,
+            "year_short": "18"
+        }
+    ],
+    "attr": {
+        "sprintspeed": {
+            "name": "Sprint Speed",
+            "value": 77
+        },
+        "acceleration": {
+            "name": "Acceleration",
+            "value": 70
+        },
+        "finishing": {
+            "name": "Finishing",
+            "value": 25
+        },
+        "shotpower": {
+            "name": "Shot Power",
+            "value": 39
+        },
+        "longshots": {
+            "name": "Long Shots",
+            "value": 29
+        },
+        "positioning": {
+            "name": "Positioning",
+            "value": 28
+        },
+        "volleys": {
+            "name": "Volleys",
+            "value": 20
+        },
+        "penalties": {
+            "name": "Penalties",
+            "value": 35
+        },
+        "shortpassing": {
+            "name": "Short Passing",
+            "value": 57
+        },
+        "vision": {
+            "name": "Vision",
+            "value": 31
+        },
+        "crossing": {
+            "name": "Crossing",
+            "value": 38
+        },
+        "longpassing": {
+            "name": "Long Passing",
+            "value": 42
+        },
+        "freekickaccuracy": {
+            "name": "Free Kick",
+            "value": 27
+        },
+        "curve": {
+            "name": "Curve",
+            "value": 21
+        },
+        "dribbling": {
+            "name": "Dribbling",
+            "value": 56
+        },
+        "ballcontrol": {
+            "name": "Ball Control",
+            "value": 72
+        },
+        "agility": {
+            "name": "Agility",
+            "value": 57
+        },
+        "balance": {
+            "name": "Balance",
+            "value": 66
+        },
+        "reactions": {
+            "name": "Reactions",
+            "value": 71
+        },
+        "marking": {
+            "name": "Marking",
+            "value": 72
+        },
+        "standingtackle": {
+            "name": "Standing Tackle",
+            "value": 75
+        },
+        "interceptions": {
+            "name": "Interceptions",
+            "value": 73
+        },
+        "headingaccuracy": {
+            "name": "Heading",
+            "value": 71
+        },
+        "slidingtackle": {
+            "name": "Sliding Tackle",
+            "value": 76
+        },
+        "strength": {
+            "name": "Strength",
+            "value": 81
+        },
+        "stamina": {
+            "name": "Stamina",
+            "value": 77
+        },
+        "aggression": {
+            "name": "Aggression",
+            "value": 69
+        },
+        "jumping": {
+            "name": "Jumping",
+            "value": 79
+        },
+        "composure": {
+            "name": "Composure",
+            "value": 48
+        },
+        "gkdiving": {
+            "name": "GK Diving",
+            "value": 10
+        },
+        "gkhandling": {
+            "name": "GK Handling",
+            "value": 10
+        },
+        "gkkicking": {
+            "name": "GK Kicking",
+            "value": 11
+        },
+        "gkreflexes": {
+            "name": "GK Reflexes",
+            "value": 4
+        },
+        "gkpositioning": {
+            "name": "GK Positioning",
+            "value": 4
+        }
+    },
+    "db": {
+        "uid": "kpnnbqyo",
+        "year": 217,
+        "name": "Damion Lowe",
+        "name_short": "D. Lowe",
+        "ovr_ori": "73",
+        "height": 191,
+        "weight": 78,
+        "birthdate": "5.5.1993",
+        "age": 32,
+        "number": 31,
+        "league_id": 2028,
+        "league_name": "World League",
+        "team_id": 698,
+        "team_name": "Houston Dynamo",
+        "team_search": "Houston Dynamo \ud734\uc2a4\ud134 \ub2e4\uc774\ub108\ubaa8 \u4f11\u65af\u987f\u8fea\u7eb3\u6469 \u0e2e\u0e34\u0e27\u0e2a\u0e15\u0e31\u0e19 \u0e44\u0e14\u0e19\u0e32\u0e42\u0e21 ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 82,
+        "nation_search": "Jamaica \uc790\uba54\uc774\uce74 \u7259\u4e70\u52a0 \u0e08\u0e32\u0e40\u0e21\u0e01\u0e32",
+        "pos1": "CB",
+        "pos1val": 73,
+        "foot_pref": "right",
+        "foot_weak": "3",
+        "salary": 9,
+        "salary_kr": "9",
+        "allstat": 1621,
+        "workrate_def": "mid",
+        "workrate_att": "mid",
+        "skill_level": 2,
+        "liveperf": 0,
+        "liveperfamount": 0,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "8",
+        "server": "th,vn,kr,cn",
+        "data_hash": "3baa6a28c26c0f22a1e4671081288ad6",
+        "updated_at": null,
+        "team_slug": "houston-dynamo",
+        "league_slug": "world-league",
+        "nation_name": "Jamaica",
+        "bodytype_name": "Small",
+        "attrgroup": {
+            "labels": [
+                "PAC",
+                "SHO",
+                "PAS",
+                "DRI",
+                "DEF",
+                "PHY"
+            ],
+            "data": [
+                76,
+                32,
+                45,
+                65,
+                76,
+                80
+            ]
+        },
+        "season_full": "Competitors of Continents",
+        "season_name": "coc",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 50,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 51,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 50,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 50,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 54,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 54,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 66,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 67,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 69,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 73,
+                "rec_direction": "rec-right"
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 14,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "cb",
+        "reputation": "Regular Player",
+        "clubcareer": {
+            "1": {
+                "year": "2025 - 2025",
+                "loan": false,
+                "teamname": "Houston Dynamo",
+                "teamlink": "league=united-states-major-league-soccer&team=houston-dynamo",
+                "teamcolor": false
+            },
+            "2": {
+                "year": "2024 - 2025",
+                "loan": false,
+                "teamname": "Al Okhdood",
+                "teamlink": "league=saudi-arabia-pro-league&team=al-okhdood",
+                "teamcolor": false
+            },
+            "3": {
+                "year": "2023 - 2024",
+                "loan": false,
+                "teamname": "Philadelphia Union",
+                "teamlink": "league=united-states-major-league-soccer&team=philadelphia-union",
+                "teamcolor": false
+            },
+            "4": {
+                "year": "2022 - 2023",
+                "loan": false,
+                "teamname": "Inter Miami",
+                "teamlink": "league=united-states-major-league-soccer&team=inter-miami",
+                "teamcolor": false
+            },
+            "5": {
+                "year": "2020 - 2022",
+                "loan": false,
+                "teamname": "Al-Ittihad Alexandria",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "6": {
+                "year": "2020 - 2020",
+                "loan": false,
+                "teamname": "Phoenix Rising FC",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "7": {
+                "year": "2017 - 2020",
+                "loan": false,
+                "teamname": "IK Start",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "8": {
+                "year": "2017 - 2017",
+                "loan": false,
+                "teamname": "Tampa Bay Rowdies",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "9": {
+                "year": "2016 - 2016",
+                "loan": false,
+                "teamname": "Seattle Sounders",
+                "teamlink": "league=united-states-major-league-soccer&team=seattle-sounders",
+                "teamcolor": false
+            },
+            "10": {
+                "year": "2016 - 2016",
+                "loan": true,
+                "teamname": "Minnesota United FC",
+                "teamlink": "league=united-states-major-league-soccer&team=minnesota-united-fc",
+                "teamcolor": false
+            },
+            "11": {
+                "year": "2015 - 2016",
+                "loan": true,
+                "teamname": "Tacoma Defiance",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "12": {
+                "year": "2014 - 2014",
+                "loan": false,
+                "teamname": "Seattle Sounders FC 2",
+                "teamlink": false,
+                "teamcolor": false
+            },
+            "13": {
+                "year": "2014 - 2015",
+                "loan": false,
+                "teamname": "Seattle Sounders",
+                "teamlink": "league=united-states-major-league-soccer&team=seattle-sounders",
+                "teamcolor": false
+            },
+            "14": {
+                "year": "2013 - 2013",
+                "loan": false,
+                "teamname": "Reading United A.C.",
+                "teamlink": false,
+                "teamcolor": false
+            }
+        }
+    },
+    "pre": {
+        "uid": "kpnnbqyo",
+        "year": 217,
+        "name": "Damion Lowe",
+        "name_short": "D. Lowe",
+        "ovr_ori": "73",
+        "height": 191,
+        "weight": 78,
+        "birthdate": "5.5.1993",
+        "age": 32,
+        "number": 31,
+        "league_id": 2028,
+        "league_name": "World League",
+        "team_id": 698,
+        "team_name": "Houston Dynamo",
+        "team_search": "Houston Dynamo \ud734\uc2a4\ud134 \ub2e4\uc774\ub108\ubaa8 \u4f11\u65af\u987f\u8fea\u7eb3\u6469 \u0e2e\u0e34\u0e27\u0e2a\u0e15\u0e31\u0e19 \u0e44\u0e14\u0e19\u0e32\u0e42\u0e21 ",
+        "nation_squad_id": -1,
+        "nation_squad_name": "",
+        "nation_id": 82,
+        "nation_search": "Jamaica \uc790\uba54\uc774\uce74 \u7259\u4e70\u52a0 \u0e08\u0e32\u0e40\u0e21\u0e01\u0e32",
+        "pos1": "CB",
+        "foot_pref": "right",
+        "foot_weak": "3",
+        "salary": 9,
+        "salary_kr": "9",
+        "workrate_def": "mid",
+        "workrate_att": "mid",
+        "skill_level": 2,
+        "class": 1,
+        "lp": 0,
+        "pricekr": 0,
+        "update_statchange": 0,
+        "all_statchange": 0,
+        "skintonecode": "8",
+        "server": "th,vn,kr,cn",
+        "data_hash": "3baa6a28c26c0f22a1e4671081288ad6",
+        "updated_at": null,
+        "nation_slug": "jamaica",
+        "team_slug": "houston-dynamo",
+        "league_slug": "world-league",
+        "nation_name": "Jamaica",
+        "bodytype_name": "Small",
+        "attrgroup": {
+            "labels": [
+                "PAC",
+                "SHO",
+                "PAS",
+                "DRI",
+                "DEF",
+                "PHY"
+            ],
+            "data": [
+                76,
+                32,
+                45,
+                65,
+                76,
+                80
+            ]
+        },
+        "season_full": "Competitors of Continents",
+        "season_name": "coc",
+        "postlist": {
+            "1": {
+                "name": "ovr",
+                "text": "OVR",
+                "value": 73,
+                "rec_direction": ""
+            },
+            "2": {
+                "name": "st",
+                "text": "ST",
+                "value": 50,
+                "rec_direction": ""
+            },
+            "3": {
+                "name": "rw",
+                "text": "L\/RW",
+                "value": 51,
+                "rec_direction": ""
+            },
+            "4": {
+                "name": "cf",
+                "text": "CF",
+                "value": 50,
+                "rec_direction": ""
+            },
+            "5": {
+                "name": "cam",
+                "text": "CAM",
+                "value": 50,
+                "rec_direction": ""
+            },
+            "6": {
+                "name": "rm",
+                "text": "L\/RM",
+                "value": 54,
+                "rec_direction": ""
+            },
+            "7": {
+                "name": "cm",
+                "text": "CM",
+                "value": 54,
+                "rec_direction": ""
+            },
+            "8": {
+                "name": "cdm",
+                "text": "CDM",
+                "value": 66,
+                "rec_direction": ""
+            },
+            "9": {
+                "name": "rwb",
+                "text": "L\/RWB",
+                "value": 67,
+                "rec_direction": ""
+            },
+            "10": {
+                "name": "rb",
+                "text": "L\/RB",
+                "value": 69,
+                "rec_direction": ""
+            },
+            "11": {
+                "name": "cb",
+                "text": "CB",
+                "value": 73,
+                "rec_direction": "rec-right"
+            },
+            "12": {
+                "name": "gk",
+                "text": "GK",
+                "value": 14,
+                "rec_direction": ""
+            }
+        },
+        "post_current": "cb",
+        "reputation": "Regular Player",
+        "clubcareer": true
+    },
+    "meta": {
+        "title": "Damion Lowe COC Player Profile - FC Online (FIFA Online 4) Stats & Info",
+        "desc": "Damion Lowe (Competitors of Continents), born on May 05, 1993, is a 32-year-old Jamaica professional footballer who plays as a Center Back for Houston Dynamo in the World League. With an overall rating (OVR) of 76, Lowe possesses \u2605\u2605\u2606\u2606\u2606 skill moves. He is predominantly right-footed with a weak foot rating of 3. He stands 191cm tall and weighs 78kg, with a Small body type, he wears the number 31 jersey.\n\nHis top attributes include: Strength (84), Jumping (82), Sprint Speed (80), Stamina (80), Sliding Tackle (79), Standing Tackle (78)."
+    }
+}
