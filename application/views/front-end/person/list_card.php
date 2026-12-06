@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="vi">
+<?php $defaultSeasonImage = '/assets/images/cards/default.png'; ?>
 <?php $this->load->view('includes/head_v2')?>
 <link rel="stylesheet" href="/assets/css/detail_v2.css?v=<?=time()?>" />
 <link rel="stylesheet" href="/assets/css/card_detail.css?v=<?=time()?>" />
@@ -37,8 +38,8 @@
           <strong><?=$total?></strong>
         </li>
         <li>
-          <span>Mùa mới nhất</span>
-          <strong><?=$tournamentNew->name?></strong>
+          <span>Mùa mới nhất trên website</span>
+          <strong><?=html_escape($tournamentNew['name'] ?? 'Chưa có mùa thẻ')?></strong>
         </li>
       </ul>
 
@@ -101,12 +102,13 @@
     <!-- CARD -->
     <article class="tier-card">
       <img
-        src="<?=$item['image_url']?>"
-        alt="Mùa thẻ <?=$item['name']?>"
+        src="<?=html_escape(trim($item['image_url'] ?? '') ?: $defaultSeasonImage)?>"
+        alt="Mùa thẻ <?=html_escape($item['name'])?>"
+        onerror="this.onerror=null;this.src='<?=$defaultSeasonImage?>'"
         class="tier-card__icon"
       >
 
-      <h3 class="tier-card__title"><?=$item['short_name']?></h3>
+      <h3 class="tier-card__title"><?=html_escape($item['name'])?></h3>
       <div class="line-card"></div>
       <p class="tier-card__desc">
         Best for ST<br>
@@ -114,7 +116,7 @@
       </p>
 
       <a href="<?= '/mua-the/'.$item["slug"]?>" class="tier-card__btn">
-        Mùa <?=$item['short_name']?>
+        Xem mùa <?=html_escape($item['short_name'])?>
       </a>
     </article>
     <?php } } ?>
@@ -164,14 +166,13 @@
     <!-- CARD -->
   
       <article class="cap-card">
-        <a href="<?= '/mua-the/'.$item["slug"]?>">
         <img
-          src="<?=$item['image_url']?>"
-          alt="Mùa thẻ CAP FC Online"
+          src="<?=html_escape(trim($item['image_url'] ?? '') ?: $defaultSeasonImage)?>"
+          alt="Mùa thẻ <?=html_escape($item['name'])?>"
+          onerror="this.onerror=null;this.src='<?=$defaultSeasonImage?>'"
           class="cap-card__icon"
         >
-        <h3 class="cap-card__title"><?=$item['short_name']?></h3>
-        </a>
+        <h3 class="cap-card__title"><?=html_escape($item['name'])?></h3>
         <div class="line-card"></div>
         <p class="cap-card__desc">
           Giá sàn trung bình
@@ -180,6 +181,9 @@
         <span class="cap-card__price" title="Đang cập nhật">
           Đang cập nhật...
         </span>
+        <a href="<?= '/mua-the/'.$item["slug"]?>" class="tier-card__btn">
+          Xem mùa <?=html_escape($item['short_name'])?>
+        </a>
       </article>
    
     <?php }} ?>

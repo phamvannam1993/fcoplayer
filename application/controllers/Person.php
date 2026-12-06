@@ -1386,13 +1386,18 @@ class Person extends CI_Controller
 
     public function cardList()
     {
-        $data['total']= $this->MTournament->count_all();
-        $data['tournamentNew']= $this->MTournament->getOneNew();
-        $tournaments = $this->MTournament->get(['status' => 1] );
+        $tournaments = $this->MTournament->get(['status' => 1]);
+        $data['total'] = count($tournaments);
+        $latestTournament = null;
         for($i = 0; $i < count($tournaments); $i++) {
+            // Các mùa được nhập gần đây có thể chưa có created_at.
+            if ($latestTournament === null || (int) $tournaments[$i]['id'] > (int) $latestTournament['id']) {
+                $latestTournament = $tournaments[$i];
+            }
             $personDetail = $this->MPersonTournament->getOneOvr(['class_id' => $tournaments[$i]['tournament_id']]);
             $tournaments[$i]['ovr_min'] = $personDetail->ovr;
         }
+        $data['tournamentNew'] = $latestTournament;
         $data["index"] = 1;
         $data["meta_image"] = 'https://cdn.fcoplayers.com/assets/images/fcoplayers-mua-the.jpg';
         $data["title"] = 'Tổng Hợp Mùa Thẻ FC Online: Tra Cứu Chỉ Số & Review Chuyên Sâu';

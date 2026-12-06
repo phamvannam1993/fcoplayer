@@ -241,6 +241,34 @@
     gap: 20px;
   }
   
+  .tier-grid__container,
+  .cap-grid__container {
+    grid-auto-rows: 1fr;
+  }
+
+  .tier-card,
+  .cap-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .tier-card__icon,
+  .cap-card__icon {
+    align-self: center;
+    width: 88px;
+    max-width: 100%;
+    height: 112px;
+    object-fit: contain;
+    margin-bottom: 14px;
+  }
+
+  .tier-card__title,
+  .cap-card__title {
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+
   /* ===== CARD ===== */
   .tier-card {
     background: linear-gradient(160deg, #1b2f3e, #162634);
@@ -254,13 +282,6 @@
   .tier-card:hover {
     transform: translateY(-6px);
     box-shadow: 0 10px 30px rgba(0,0,0,0.35);
-  }
-  
-  /* ICON */
-  .tier-card__icon {
-    width: 88px;
-    height: auto;
-    margin-bottom: 14px;
   }
   
   /* TITLE */
@@ -284,12 +305,19 @@
   
   /* BUTTON */
   .tier-card__btn {
-    display: inline-block;
-    padding: 8px 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    margin-top: auto;
+    min-height: 40px;
+    max-width: 100%;
+    padding: 4px 12px;
     border-radius: 8px;
     background: linear-gradient(180deg, #4db8ff, #2b7fd6);
     color: #ffffff;
     font-size: 13px;
+    line-height: 16px;
     text-decoration: none;
     transition: background 0.2s ease;
   }
@@ -335,16 +363,9 @@
   .cap-card {
     background: linear-gradient(160deg, #1b2f3e, #162634);
     border-radius: 14px;
-    padding: 22px 16px 20px;
+    padding: 22px 16px;
     text-align: center;
     box-shadow: inset 0 0 0 1px rgba(255,255,255,0.05);
-  }
-  
-  /* ICON */
-  .cap-card__icon {
-    width: 78px;
-    height: auto;
-    margin-bottom: 14px;
   }
   
   /* TITLE */
@@ -364,6 +385,8 @@
   
   /* PRICE */
   .cap-card__price {
+    display: block;
+    margin-bottom: 14px;
     font-size: 14px;
     font-weight: 600;
     color: #4db8ff;
