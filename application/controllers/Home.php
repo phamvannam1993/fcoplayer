@@ -65,7 +65,15 @@ class Home extends CI_Controller
     $data['visitor_total'] = $this->MVisitor->count_all();
     $data['buildList'] = $this->MPersonTournament->buildList();
     $data["persons"] = $personArr;
-    $data["tournaments"] = $this->MTournament->get(['status' => 1]);
+    $tournaments = $this->MTournament->get(['status' => 1]);
+    $data['total'] = count($tournaments);
+    $data['tournamentNew'] = $this->MTournament->getOneNew();
+    foreach ($tournaments as &$tournament) {
+      $personDetail = $this->MPersonTournament->getOneOvr(['class_id' => $tournament['tournament_id']]);
+      $tournament['ovr_min'] = $personDetail->ovr ?? 0;
+    }
+    unset($tournament);
+    $data['tournaments'] = $tournaments;
     $data["keywords"] = '';
     // $data['tags'] = $this->extractTagsFromContent($seo['content']);
     $data["seo"] = "";

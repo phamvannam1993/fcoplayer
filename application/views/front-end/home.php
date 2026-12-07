@@ -5,89 +5,55 @@
 <body style="background: #0F212E;">
   <?php $this->load->view('includes/header_v2')?>
   <div class="overlay"></div>
+  <style>
+    .section-bg {
+      display:none;
+    }
+  </style>
   <main>
     <section class="hero">
-        <div class="hero-container">
+        <div class="hero-center">
+          <h1 id="main-heading">Dữ liệu cầu thủ FC Online</h1>
+          <p class="hero-sub">Nền tảng tra cứu dữ liệu cầu thủ FC Online hàng đầu Việt Nam, đồng bộ Realtime 24/7 từ máy chủ Nexon/Garena.</p>
 
-          <!-- LEFT CONTENT -->
-          <div class="hero-content">
-            <h1 id="main-heading">FCO Players - Nền tảng dữ liệu FC Online Top đầu Việt Nam</h1>
-<p class="sge-bait">
-    FCOplayers.Com là bách khoa toàn thư FC Online (FO4) hàng đầu Việt Nam<span id="dots">...</span>
-    <span id="more-text" style="display: none;">
-        , đồng bộ Real-time 24/7 từ máy chủ Nexon/Garena. Cung cấp bộ công cụ tối thượng cho mọi HLV: <strong>Squad Builder cân lương chuẩn Meta</strong>, <strong>Giả lập tính thuế chuyển nhượng BP</strong>, và từ điển soi <strong>Chỉ số ẩn (Hidden Traits)</strong>. Bệ phóng dữ liệu All-in-one giúp bạn phân tích thị trường thẻ, leo rank xếp hạng và tối ưu hóa 'Dream Team' bất bại.
-    </span>
-    <a href="javascript:void(0)" id="read-more-link" onclick="showFullText()" style="color: #007bff; text-decoration: none; font-weight: bold; margin-left: 5px;">Xem thêm</a>
-</p>
+          <!-- SEARCH BAR -->
+          <div class="hero-search">
+            <div class="hero-search__inner">
+              <div class="hs-dropdown" id="hsDropdown">
+                <button class="hs-dropdown__btn" id="hsDropdownBtn" aria-haspopup="listbox" aria-expanded="false">
+                  <span id="hsDropdownLabel">Mùa thẻ</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="9" height="5" viewBox="0 0 9 5" fill="none">
+                  <path d="M0.5 0.5L4.5 4.00037L8.5 0.5" stroke="#000" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
 
-            <div class="box-btn">
-              <a href="/players" class="hero-cta">
-                Chi tiết cầu thủ
-              </a>
-            </div>
-            <div class="hero-login">
-              <span>Đăng nhập nhanh</span>
-              <div class="login-icons">
-                <a href="#" aria-label="Login Google"><img src="/images/icon_google.svg"></a>
-                <a href="#" aria-label="Login Facebook"><img src="/images/icon_facebook.svg"></a>
-                <a href="#" aria-label="Login Line"><img src="/images/icon_line.svg"></a>
-                <a href="#" aria-label="Login Discord"><img src="/images/icon_discord.svg"></a>
+                </button>
+                <div class="hs-dropdown__panel" id="hsDropdownList" role="listbox">
+                  <div class="hs-panel__header">
+                    <span class="hs-panel__title">Chọn mùa thẻ</span>
+                    <input type="text" id="hsSeasonSearch" placeholder="24ucl 24ty..." autocomplete="off" class="hs-panel__search" />
+                    <button type="button" class="hs-panel__all" id="hsSelectAll">Tất cả</button>
+                  </div>
+                  <div class="hs-panel__grid">
+                    <?php foreach($tournaments as $t): ?>
+                    <div class="hs-card" data-value="<?=htmlspecialchars($t['name'].' '.$t['short_name'])?>" data-slug="<?=htmlspecialchars($t['slug'])?>" role="option" aria-selected="false" title="<?=htmlspecialchars($t['short_name'])?>">
+                      <?php if(!empty($t['icon'])): ?>
+                        <img src="https://cdn.fcoplayers.com/<?=htmlspecialchars($t['icon'])?>" loading="lazy" alt="<?=htmlspecialchars($t['short_name'] ?: $t['short_name'])?>">
+                      <?php else: ?>
+                        <span class="hs-card__label"><?=htmlspecialchars($t['short_name'] ?: $t['short_name'])?></span>
+                      <?php endif; ?>
+                    </div>
+                    <?php endforeach; ?>
+                  </div>
+                </div>
               </div>
+              <div class="hs-divider"></div>
+              <input type="text" placeholder="Tìm kiếm cầu thủ...." id="search_name_home" aria-label="Tìm kiếm cầu thủ FO4" autocomplete="off" />
+            </div>
+            <div class="km-card" id="kmCard">
+              <div class="km-list"></div>
             </div>
           </div>
-
-          <!-- RIGHT CONTENT -->
-          <div class="hero-cards">
-            <article class="hero-card">
-             
-              <div class="image">
-                <img src="/images/banner_luong.svg" alt="Cân lương FC Online tối ưu đội hình">
-              </div>
-              <div class="card-footer">
-                <span>Cân lương FC Online</span>
-                <a href="/squad-builder"><span class="arrow"><img src="/images/circle-arrow-right.svg" alt="arrow"></span>  </a>
-              </div>
-            
-            </article>
-
-            <article class="hero-card">
-              <div class="image">
-                <img src="/images/banner_thue.svg" alt="Đội hình tiêu biểu">
-              </div>
-              <div class="card-footer">
-                <span>Đội hình tiêu biểu</span>
-                <a href="/squads"> <span class="arrow"><img src="/images/circle-arrow-right.svg" alt="arrow"></span></a>
-              </div>
-            </article>
-          </div>
-
         </div>
-
-      <!-- SEARCH BAR -->
-        <div class="hero-search">
-          <!-- <select aria-label="Loại tìm kiếm">
-            <option>Cầu thủ</option>
-            <option>Đội bóng</option>
-            <option>Meta</option>
-          </select> -->
-
-          <input
-            type="text"
-            placeholder="Tìm kiếm cầu thủ, chỉ số, mùa giải..."
-            id="search_name_home"
-            aria-label="Tìm kiếm cầu thủ FO4"
-          />
-
-          <button><img src="/images/icon_search.svg"> Tìm kiếm</button>
-
-          <div class="km-card" id="kmCard">
-        <div class="km-list">
-          <!-- item -->
-          
-        </div>
-      </div>
-        </div>
-       
     </section>
     <section class="season-section">
       <div class="season-container">
@@ -95,49 +61,72 @@
         <!-- Header -->
         <div class="season-header">
           <h2>MÙA THẺ FC ONLINE</h2>
-            
-          <div class="season-tools">
-            <!--<button class="icon-btn" aria-label="Bộ lọc">-->
-            <!--  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">-->
-            <!--      <path d="M10 20C9.99992 20.1858 10.0516 20.368 10.1493 20.5261C10.247 20.6842 10.3868 20.8119 10.553 20.895L12.553 21.895C12.7055 21.9712 12.8749 22.0072 13.0452 21.9994C13.2156 21.9917 13.3811 21.9406 13.526 21.8509C13.671 21.7613 13.7907 21.636 13.8736 21.4871C13.9566 21.3381 14.0001 21.1705 14 21V14C14.0002 13.5044 14.1845 13.0265 14.517 12.659L21.74 4.67C21.8695 4.52656 21.9546 4.34868 21.9851 4.15788C22.0156 3.96708 21.9902 3.77153 21.9119 3.59487C21.8336 3.41822 21.7058 3.26802 21.544 3.16245C21.3822 3.05688 21.1932 3.00046 21 3H3.00001C2.80661 3.00007 2.61739 3.05622 2.45526 3.16164C2.29312 3.26706 2.16503 3.41723 2.08651 3.59396C2.00799 3.7707 1.98239 3.96641 2.01283 4.15739C2.04327 4.34837 2.12843 4.52643 2.25801 4.67L9.48301 12.659C9.81554 13.0265 9.99978 13.5044 10 14V20Z" stroke="#2C414F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>-->
-            <!--  </svg>-->
-            <!--</button>-->
-
-            <input
-              type="text"
-              placeholder="24ucl 24ty..."
-              class="season-search"
-              aria-label="Tìm mùa thẻ FC Online"
-            />
-
-            <button class="search-btn"><img src="/images/icon_search.svg"> Tìm kiếm</button>
-            <button class="icon-btn" aria-label="Reset">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
-              <path d="M0.888916 8.8889C0.888916 10.4711 1.35811 12.0179 2.23716 13.3335C3.11621 14.649 4.36564 15.6744 5.82745 16.2799C7.28925 16.8854 8.89779 17.0439 10.4496 16.7352C12.0015 16.4265 13.4269 15.6646 14.5458 14.5457C15.6646 13.4269 16.4265 12.0015 16.7352 10.4496C17.0439 8.89777 16.8854 7.28924 16.2799 5.82743C15.6744 4.36562 14.6491 3.11619 13.3335 2.23714C12.0179 1.35809 10.4712 0.888901 8.88891 0.888901C6.65243 0.897314 4.50578 1.76999 2.8978 3.32445L0.888916 5.33334" stroke="#2C414F" stroke-width="1.77778" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M0.888916 0.888901V5.33334H5.33336" stroke="#2C414F" stroke-width="1.77778" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-            </button>
-          </div>
+          <!-- <span class="season-updated">Last Updated: <?=date('d.m.Y')?></span> -->
+                  <p style="margin-bottom:2%" class="sge-bait">
+            Tra cứu OVR (Raw Data) & phân tích biến động giá (Live Price BP) toàn hệ thống thẻ FO4 (25TOTY, ICON TM...). Bộ lọc thông minh giúp săn 'con bài quốc dân', tính toán tỷ lệ p/p tốt nhất cho mọi Team Color.
+        </p>
         </div>
-<p style="margin-bottom:2%" class="sge-bait">
-    Tra cứu OVR (Raw Data) & phân tích biến động giá (Live Price BP) toàn hệ thống thẻ FO4 (25TOTY, ICON TM...)<span id="dots-2">...</span>
-    <span id="more-text-2" style="display: none;">
-        . Bộ lọc thông minh giúp săn 'con bài quốc dân', tính toán tỷ lệ p/p tốt nhất cho mọi Team Color.
-    </span>
-    <a href="javascript:void(0)" id="read-more-link-2" onclick="showFullText2()" style="color: #007bff; text-decoration: none; font-weight: bold; margin-left: 5px;">Xem thêm</a>
-</p>
+
+                    <div class="season-stats-bar">
+  <div class="season-stat-box">
+    <span class="season-stat-label">Tổng số mùa thẻ:</span>
+    <strong class="season-stat-number season-stat-number--orange">
+      <?=$total?>
+    </strong>
+  </div>
+
+  <div class="season-stat-box season-stat-box-2">
+    <span class="season-stat-label">Mùa mới nhất:</span>
+    <a href="/mua-the/<?=htmlspecialchars($tournamentNew->slug)?>" class="season-stat-link season-stat-link--blue">
+      <?=$tournamentNew->name?>
+    </a>
+  </div>
+
+  <div class="season-stat-box season-stat-box-3">
+    <span class="season-stat-label">Mùa đắt giá nhất:</span>
+    <a href="/mua-the/<?=htmlspecialchars($tournaments[0]['slug'])?>" class="season-stat-link season-stat-link--pink">
+        <?= $tournaments[0]['name'] ?>
+    </a>
+  </div>
+    <label class="season-search-toggle">
+      <svg class="season-search-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+      <circle cx="11" cy="11" r="7.5" stroke="currentColor" stroke-width="2.4"/>
+      <path d="M16.6 16.6L21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    </svg>
+      <input
+        type="text"
+        placeholder="24ucl 24ty..."
+        class="season-search"
+        aria-label="Tìm mùa thẻ FC Online"
+      />
+  </label>
+</div>
+
         <!-- Season grid -->
-        <div class="season-box">
-          <ul class="season-grid">
-          <?php foreach($tournaments as $tournament) {?>
-              <li class="season-item">
-                <a href="/mua-the/<?=$tournament['slug']?>" aria-label="Xem mùa thẻ <?=$tournament['name'] ?? 'tournament'?>" data-name="<?=strtolower($tournament['name'] . ' ' . $tournament['short_name'])?>">
-                  <img src="https://cdn.fcoplayers.com/<?=$tournament['icon']?>" alt="Mùa thẻ <?=$tournament['name'] ?? 'tournament'?>" width="100" height="100" loading="lazy" />
-                </a>
-              </li>
-              <?php } ?>
-          </ul>
+        <div class="season-grid-wrap" id="home-season-grid">
+          <?php $featuredSeasonCount = 0; ?>
+          <?php foreach ($tournaments as $tournament) {
+              $featured = (int) $tournament['type'] === 1 && $featuredSeasonCount < 14;
+              $featuredSeasonCount += (int) $featured;
+          ?>
+          <a href="/mua-the/<?=htmlspecialchars($tournament['slug'])?>" class="season-card" aria-label="Xem mùa thẻ <?=htmlspecialchars($tournament['name'])?>" data-name="<?=html_escape($tournament['name'] . ' ' . $tournament['short_name'] . ' ' . $tournament['slug'])?>"<?= $featured ? '' : ' data-extra-season hidden' ?>>
+            <div class="season-card__content">
+              <div class="season-card__icon">
+                  <img src="<?=$tournament['image_url'] ? htmlspecialchars($tournament['image_url']) : 'https://cdn.fcoplayers.com/'.$tournament['icon']?>" alt="<?=htmlspecialchars($tournament['name'])?>" width="80" height="80" loading="lazy" />
+              </div>
+              <div class="season-card__name"><?=htmlspecialchars($tournament['short_name'] ?: $tournament['name'])?></div>
+              <div class="season-card__meta">
+                <span class="season-card__pos">Best for ST</span>
+                <span class="season-card__ovr">OVR &nbsp;<em>~<?= $tournament['ovr_min'] ?>+</em></span>
+              </div>
+            </div>
+            <span class="season-card__btn">Xem Review</span>
+          </a>
+          <?php } ?>
         </div>
+        <?php if (count($tournaments) > $featuredSeasonCount) { ?>
+          <button type="button" class="season-more" aria-controls="home-season-grid" aria-expanded="false">Xem thêm</button>
+        <?php } ?>
 
       </div>
     </section>
@@ -148,13 +137,10 @@
         <!-- Header -->
         <header class="meta-header">
           <h2>CẦU THỦ FC ONLINE ĐÁNG DÙNG TRONG CHIẾN ĐẤU</h2>
-          <p class="sge-bait" style="margin-bottom:2%">
-    Radar dò tìm bến đỗ của những Cầu thủ META FO4 đang có Pick-rate (tỷ lệ chọn) cao nhất server<span id="dots-3">...</span>
-    <span id="more-text-3" style="display: none;">
-        . Phân tích tường tận hệ thống chỉ số ẩn (Trait), thông số thể hình, và xu hướng AI di chuyển (Work Rate). Dù triết lý của bạn là Taca-dada tạt cánh đánh đầu, ban bật trung lộ (Tiki-taka) hay phản công chớp nhoáng, danh sách Top Tier Players này sẽ gợi ý những mắt xích hoàn hảo để hoàn thiện sơ đồ chiến thuật 4-2-3-1, 4-2-2-2..
-    </span>
-    <a href="javascript:void(0)" id="read-more-link-3" onclick="showFullText3()" style="color: #007bff; text-decoration: none; font-weight: bold; margin-left: 5px;">Xem thêm</a>
-</p>
+          <p style="color:#9fb0c3;font-size:14px;margin-bottom:16px;">Radar dò tìm bến đỗ của những Cầu thủ META FO4 đang có Pick-rate (tỷ lệ chọn) cao nhất server . Phân tích tường tận hệ
+          thống chỉ số ẩn (Trait), thông số thể hình, và xu hướng AI di chuyển (Work Rate). Dù triết lý của bạn là Taca-dada tạt
+          cánh đánh đầu, ban bật trung lộ (Tiki-taka) hay phản công chớp nhoáng, danh sách Top Tier Players này sẽ gợi ý những mắt
+          xích hoàn hảo để hoàn thiện sơ đồ chiến thuật 4-2-3-1, 4-2-2-2..</p>
         </header>
 
         <!-- Grid cards -->
@@ -230,254 +216,107 @@
     <section class="trust-stats" aria-label="Thống kê độ tin cậy dịch vụ">
       <ul class="trust-stats__list">
         <li class="trust-stats__item">
-          <strong class="trust-stats__number"><?=$visitor_total?>+</strong>
+          <div class="trust-stats__top">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2C17.523 2 22 6.477 22 12C22 17.523 17.523 22 12 22C6.477 22 2 17.523 2 12C2 6.477 6.477 2 12 2ZM12 4C9.87827 4 7.84344 4.84285 6.34315 6.34315C4.84285 7.84344 4 9.87827 4 12C4 14.1217 4.84285 16.1566 6.34315 17.6569C7.84344 19.1571 9.87827 20 12 20C14.1217 20 16.1566 19.1571 17.6569 17.6569C19.1571 16.1566 20 14.1217 20 12C20 9.87827 19.1571 7.84344 17.6569 6.34315C16.1566 4.84285 14.1217 4 12 4ZM12 6C12.2449 6.00003 12.4813 6.08996 12.6644 6.25272C12.8474 6.41547 12.9643 6.63975 12.993 6.883L13 7V11.586L15.707 14.293C15.8863 14.473 15.9905 14.7144 15.9982 14.9684C16.006 15.2223 15.9168 15.4697 15.7488 15.6603C15.5807 15.8508 15.3464 15.9703 15.0935 15.9944C14.8406 16.0185 14.588 15.9454 14.387 15.79L14.293 15.707L11.293 12.707C11.1376 12.5514 11.0378 12.349 11.009 12.131L11 12V7C11 6.73478 11.1054 6.48043 11.2929 6.29289C11.4804 6.10536 11.7348 6 12 6Z" fill="#3B9BFE"/>
+            </svg>
+            <strong class="trust-stats__number">Realtime</strong>
+          </div>
+          <span class="trust-stats__text">Cập nhật giá 24/7</span>
+        </li>
+
+        <li class="trust-stats__item trust-stats__item--top">
+          <div class="trust-stats__top">
+            <svg xmlns="http://www.w3.org/2000/svg" width="23" height="24" viewBox="0 0 23 24" fill="none">
+              <path d="M11.5001 10.5C10.4834 10.5 9.50839 10.1049 8.78951 9.40165C8.07062 8.69839 7.66675 7.74456 7.66675 6.75C7.66675 5.75544 8.07062 4.80161 8.78951 4.09835C9.50839 3.39509 10.4834 3 11.5001 3C12.5167 3 13.4918 3.39509 14.2107 4.09835C14.9295 4.80161 15.3334 5.75544 15.3334 6.75C15.3334 7.74456 14.9295 8.69839 14.2107 9.40165C13.4918 10.1049 12.5167 10.5 11.5001 10.5ZM11.5001 4.5C10.2274 4.5 9.20008 5.505 9.20008 6.75C9.20008 7.995 10.2274 9 11.5001 9C12.7727 9 13.8001 7.995 13.8001 6.75C13.8001 5.505 12.7727 4.5 11.5001 4.5Z" fill="#3B9BFE"/>
+              <path d="M20.7 16.5C20.2707 16.5 19.9333 16.17 19.9333 15.75C19.9333 15.33 20.2707 15 20.7 15C21.1293 15 21.4667 14.67 21.4667 14.25C21.4667 13.2554 21.0628 12.3016 20.3439 11.5983C19.625 10.8951 18.65 10.5 17.6333 10.5H16.1C15.6707 10.5 15.3333 10.17 15.3333 9.75C15.3333 9.33 15.6707 9 16.1 9C17.3727 9 18.4 7.995 18.4 6.75C18.4 5.505 17.3727 4.5 16.1 4.5C15.6707 4.5 15.3333 4.17 15.3333 3.75C15.3333 3.33 15.6707 3 16.1 3C17.1167 3 18.0917 3.39509 18.8106 4.09835C19.5295 4.80161 19.9333 5.75544 19.9333 6.75C19.9333 7.68 19.596 8.52 19.0133 9.18C21.298 9.78 23 11.82 23 14.25C23 15.495 21.9727 16.5 20.7 16.5ZM2.3 16.5C1.02733 16.5 0 15.495 0 14.25C0 11.82 1.68667 9.78 3.98667 9.18C3.41933 8.52 3.06667 7.68 3.06667 6.75C3.06667 5.75544 3.47053 4.80161 4.18942 4.09835C4.90831 3.39509 5.88334 3 6.9 3C7.32933 3 7.66667 3.33 7.66667 3.75C7.66667 4.17 7.32933 4.5 6.9 4.5C5.62733 4.5 4.6 5.505 4.6 6.75C4.6 7.995 5.62733 9 6.9 9C7.32933 9 7.66667 9.33 7.66667 9.75C7.66667 10.17 7.32933 10.5 6.9 10.5H5.36667C4.35 10.5 3.37498 10.8951 2.65609 11.5983C1.9372 12.3016 1.53333 13.2554 1.53333 14.25C1.53333 14.67 1.87067 15 2.3 15C2.72933 15 3.06667 15.33 3.06667 15.75C3.06667 16.17 2.72933 16.5 2.3 16.5ZM16.1 21H6.9C5.62733 21 4.6 19.995 4.6 18.75V17.25C4.6 14.355 7.00733 12 9.96667 12H13.0333C15.9927 12 18.4 14.355 18.4 17.25V18.75C18.4 19.995 17.3727 21 16.1 21ZM9.96667 13.5C8.95 13.5 7.97498 13.8951 7.25609 14.5983C6.5372 15.3016 6.13333 16.2554 6.13333 17.25V18.75C6.13333 19.17 6.47067 19.5 6.9 19.5H16.1C16.5293 19.5 16.8667 19.17 16.8667 18.75V17.25C16.8667 16.2554 16.4628 15.3016 15.7439 14.5983C15.025 13.8951 14.05 13.5 13.0333 13.5H9.96667Z" fill="#3B9BFE"/>
+            </svg>
+            <strong class="trust-stats__number"><?= number_format($visitor_total + 509681, 0, ',', '.') ?></strong>
+          </div>
           <span class="trust-stats__text">Người dùng sử dụng</span>
         </li>
 
         <li class="trust-stats__item">
-          <strong class="trust-stats__number">Realtime</strong>
-          <span class="trust-stats__text">Cập nhật dữ liệu 24/7</span>
-        </li>
-
-        <li class="trust-stats__item">
-          <strong class="trust-stats__number">100%</strong>
+          <div class="trust-stats__top">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M21 10V19.5C21 19.8978 20.842 20.2794 20.5607 20.5607C20.2794 20.842 19.8978 21 19.5 21H4.5C4.10218 21 3.72064 20.842 3.43934 20.5607C3.15804 20.2794 3 19.8978 3 19.5V4.5C3 4.10218 3.15804 3.72064 3.43934 3.43934C3.72064 3.15804 4.10218 3 4.5 3H15" stroke="#3B9BFE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M8 10L13 14L20.5 3.5" stroke="#3B9BFE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <strong class="trust-stats__number">100%</strong>
+          </div>
           <span class="trust-stats__text">Thông tin chính xác</span>
         </li>
       </ul>
     </section>
-    
-    <section class="feature-section">
-      <div class="feature-container">
 
-        <!-- LEFT: MAIN TOOL -->
-        <article class="feature-main">
-          <h2 class="section-title">CÂN LƯƠNG FC ONLINE</h2>
+      <section class="fco-section">
+        <div class="fco-container">
+          <h2 class="fco-title">
+            DỮ LIỆU CẦU THỦ, TOOL CÂN LƯƠNG, TÍNH THUẾ FC ONLINE - FC ONLINE PLAYERS
+          </h2>
 
-          <div class="feature-card">
-            <img
-              src="/images/can-luong-banner.svg"
-              alt="Cân lương FC Online – công cụ tối ưu đội hình FO4"
-              class="feature-image"
-            />
+          <p class="fco-subtitle">
+            Chào mừng bạn đến với FC ONLINE Players, với nền tảng dữ liệu toàn diện được phát triển bởi CEO Hàn Tiêu Minh Nhi, mang
+            đến cho cộng đồng
+            FC Online (FO4) Việt Nam có được nhiều thông tin trong FC Online chi tiết. Chúng tôi cung cấp giải pháp "All - in - one"
+            giúp HLV nắm bắt thị trường,
+            tối ưu đội hình và leo Rank hiệu quả.
+          </p>
 
-            <div class="feature-info">
-              <div class="feature-logo">
-                <img src="/images/fc-online-logo.svg" alt="FC Online">
-              </div>
+          <div class="fco-grid">
+  <div class="fco-card" style="background: #11202E; padding: 24px; border-radius: 8px; border: 1px solid #1f2937;">
+    <h3 style="color: #ffffff; font-size: 1.25rem; font-weight: 700; margin-bottom: 12px; text-transform: uppercase;">DỮ LIỆU CẦU THỦ</h3>
+    <div class="fco-line" style="height: 2px; background: #10b981; width: 50px; margin-bottom: 16px;"></div>
+    <ul style="list-style-type: none; padding: 0; margin: 0 0 20px 0; color: #9ca3af; font-size: 0.95rem; line-height: 1.6;">
+      <li style="margin-bottom: 12px;">
+        <strong style="color: #ffffff;">Soi giò cầu thủ chuyên sâu:</strong> Phân tích mọi thông số qua lăng kính <span style="color: #2ecc71; font-weight: 600;">Raw Data</span> tinh khiết, không qua bộ lọc làm tròn.
+      </li>
+      <li style="margin-bottom: 12px;">
+        <strong style="color: #ffffff;">Bóc trần Chỉ số ẩn:</strong> Hiển thị đầy đủ <span style="color: #2ecc71; font-weight: 600;">Hidden Traits</span> bị ẩn trong game, đánh giá chính xác độ nảy và khả năng tì đè dựa trên <span style="color: #2ecc71; font-weight: 600;">Thể hình/Cân nặng</span> thực tế.
+      </li>
+      <li style="margin-bottom: 0;">
+        <strong style="color: #ffffff;">Đo lường giá trị thực chiến:</strong> So sánh sự khác biệt tại <span style="color: #2ecc71; font-weight: 600;">Best Position</span> (Vị trí sở trường) để tránh bị đánh lừa bởi hệ số <span style="color: #2ecc71; font-weight: 600;">OVR ảo</span>.
+      </li>
+    </ul>
+    <a href="/players" class="fco-btn" style="color: #2ecc71; text-decoration: none; font-size: 0.9rem; font-weight: 600;">Chi tiết →</a>
+  </div>
 
-              <div class="feature-text">
-                
-                <p>
-                  Công cụ cân lương FC Online chính xác nhất. Hỗ trợ tính toán quỹ lương, tối ưu đội hình với các mùa thẻ mới nhất giúp bạn xây dựng team color chuẩn Meta dễ dàng.
-                </p>
-                <a href="/squad-builder" class="feature-btn">
-                  Cân lương FC Online →
-                </a>
-              </div>
-            </div>
-          </div>
-        </article>
+  <div class="fco-card" style="background: #11202E; padding: 24px; border-radius: 8px; border: 1px solid #1f2937;">
+    <h3 style="color: #ffffff; font-size: 1.25rem; font-weight: 700; margin-bottom: 12px; text-transform: uppercase;">CÂN LƯƠNG FC ONLINE</h3>
+    <div class="fco-line" style="height: 2px; background: #10b981; width: 50px; margin-bottom: 16px;"></div>
+    <ul style="list-style-type: none; padding: 0; margin: 0 0 20px 0; color: #9ca3af; font-size: 0.95rem; line-height: 1.6;">
+      <li style="margin-bottom: 12px;">
+        <strong style="color: #ffffff;">Phòng giả lập chiến thuật:</strong> Giải quyết triệt để bài toán hóc búa nhất — <span style="color: #2ecc71; font-weight: 600;">Giới hạn Lương (Salary Cap)</span>.
+      </li>
+      <li style="margin-bottom: 12px;">
+        <strong style="color: #ffffff;">Lắp ráp đội hình:</strong> Tự do sắp xếp <span style="color: #2ecc71; font-weight: 600;">11 vị trí</span> chính thức, hệ thống tự động tính toán tổng lương toàn đội theo thời gian thực.
+      </li>
+      <li style="margin-bottom: 0;">
+        <strong style="color: #ffffff;">Kích hoạt Buff sức mạnh:</strong> Mô phỏng chính xác các chỉ số cộng thêm từ <span style="color: #2ecc71; font-weight: 600;">Team Color</span> (Câu lạc bộ, Quốc gia, Mùa thẻ) và đo lường trước <span style="color: #2ecc71; font-weight: 600;">tổng quỹ BP</span> cần đầu tư.
+      </li>
+    </ul>
+    <a href="/squad-builder" class="fco-btn" style="color: #2ecc71; text-decoration: none; font-size: 0.9rem; font-weight: 600;">Chi tiết →</a>
+  </div>
 
-        <!-- RIGHT: WEEKLY HIGHLIGHT -->
-        <!--<aside class="feature-side">-->
-        <!--  <h2 class="section-title">Tiêu điểm tuần</h2>-->
-        <!--  <div class="box-card">-->
-        <!--    <article class="highlight-card">-->
-        <!--      <img-->
-        <!--        src="/images/tieu_diem_1.svg"-->
-        <!--        alt="Top 5 tiền đạo gánh team mùa 24TY"-->
-        <!--      />-->
-
-        <!--      <div class="highlight-content">-->
-        <!--        <h3>-->
-        <!--          Top 5 tiền đạo (ST) “gánh team” mùa 24TY đáng đầu tư nhất-->
-        <!--        </h3>-->
-        <!--        <p class="author"><a class="box__link" href="/author/han-tieu-minh-nhi">Hàn Tiêu Minh Nhi</a>  <span class="arrow"><img src="/images/circle-arrow-right.svg" alt="arrow"></span></p>-->
-        <!--      </div>-->
-        <!--    </article>-->
-
-        <!--    <article class="highlight-card">-->
-        <!--      <img-->
-        <!--        src="/images/tieu_diem_2.svg"-->
-        <!--        alt="Cyber Arena 2026 cập nhật shop quy đổi"-->
-        <!--      />-->
-
-        <!--      <div class="highlight-content">-->
-        <!--        <h3>-->
-        <!--          [Cyber Arena 2026] Cập nhật tính năng shop quy đổi mới-->
-        <!--        </h3>-->
-        <!--        <p class="author"><a class="box__link" href="/author/han-tieu-minh-nhi">Hàn Tiêu Minh Nhi</a> <span class="arrow"><img src="/images/circle-arrow-right.svg" alt="arrow"></span></p>-->
-        <!--      </div>-->
-        <!--    </article>-->
-        <!--  </div>-->
-        <!--</aside>-->
-      </div>
-    </section>
-
-
- 
-
-    <!--<section class="news-section">-->
-    <!--  <div class="news-container">-->
-
-        <!-- Header -->
-    <!--    <header class="news-header">-->
-    <!--      <h2>Tin tức &amp; Chiến thuật</h2>-->
-    <!--    </header>-->
-
-        <!-- Top featured -->
-    <!--    <div class="news-top">-->
-          <!-- Big featured -->
-    <!--      <article class="news-feature news-feature--big">-->
-    <!--        <a href="#">-->
-    <!--          <img-->
-    <!--            src="/images/news-big.svg"-->
-    <!--            alt="Công bố giải đấu Cyber Cup 10.01 – sân loạt quà độc quyền"-->
-    <!--            loading="lazy"-->
-    <!--          />-->
-    <!--          <div class="news-overlay">-->
-    <!--            <h3>-->
-    <!--              Công bố giải đấu Cyber Cup 10.01 và 11.01 – sân loạt quà hiện vật độc quyền của Cyber Arena-->
-    <!--            </h3>-->
-    <!--            <p class="news-author"><a class="box__link" href="/author/han-tieu-minh-nhi">Hàn Tiêu Minh Nhi</a></p>-->
-    <!--          </div>-->
-    <!--        </a>-->
-    <!--      </article>-->
-
-          <!-- Side featured -->
-    <!--      <article class="news-feature news-feature--side">-->
-    <!--        <a href="#">-->
-    <!--          <img-->
-    <!--            src="/images/news-side.svg"-->
-    <!--            alt="Sự kiện Tỷ Phú 2.0 – săn dàn sao unexpected transfer"-->
-    <!--            loading="lazy"-->
-    <!--          />-->
-    <!--          <div class="news-overlay">-->
-    <!--            <h3>-->
-    <!--              [Sự kiện Tỷ Phú 2.0] Săn ngay dàn sao unexpected transfer giá trị!-->
-    <!--            </h3>-->
-    <!--            <p class="news-author"><a class="box__link" href="/author/han-tieu-minh-nhi">Hàn Tiêu Minh Nhi</a></p>-->
-    <!--            <span class="arrow"><img src="/images/circle-arrow-right.svg" alt="arrow"></span>-->
-    <!--          </div>-->
-    <!--        </a>-->
-    <!--      </article>-->
-    <!--    </div>-->
-
-        <!-- Bottom list -->
-    <!--    <div class="news-list">-->
-    <!--      <article class="news-item">-->
-    <!--        <a href="#">-->
-    <!--          <img src="/images/news-1.svg" alt="Cập nhật roster FC Online 2025" loading="lazy" />-->
-    <!--          <div class="content">-->
-    <!--            <h4>[Bản tin] Cập nhật roster FC Online – mùa giải mới 2025</h4>-->
-    <!--            <time datetime="2026-12-12"><img src="/images/icon_date.svg">12.12.2026</time>-->
-    <!--          </div>-->
-    <!--        </a>-->
-    <!--      </article>-->
-
-    <!--      <article class="news-item">-->
-    <!--        <a href="#">-->
-    <!--          <img src="/images/news-2.svg" alt="Học viện FC Online – giải đáp meta" loading="lazy" />-->
-    <!--          <div class="content">-->
-    <!--            <h4>[Giải đáp] Meta FC Online – từ A đến Z</h4>-->
-    <!--            <time datetime="2026-12-12"><img src="/images/icon_date.svg">12.12.2026</time>-->
-    <!--          </div>-->
-    <!--        </a>-->
-    <!--      </article>-->
-
-    <!--      <article class="news-item">-->
-    <!--        <a href="#">-->
-    <!--          <img src="/images/news-3.svg" alt="FC Online mùa mới" loading="lazy" />-->
-    <!--          <div class="content">-->
-    <!--          <h4>[Bản tin] FC Online – cập nhật mùa giải mới</h4>-->
-    <!--            <time datetime="2026-12-12"><img src="/images/icon_date.svg">12.12.2026</time>-->
-    <!--          </div>-->
-    <!--        </a>-->
-    <!--      </article>-->
-
-    <!--      <article class="news-item">-->
-    <!--        <a href="#">-->
-    <!--          <img src="/images/news-4.svg" alt="FC Online – Change for the greater" loading="lazy" />-->
-    <!--          <div class="content">-->
-    <!--            <h4>[Thông báo] FC Online – Change for the greater</h4>-->
-    <!--            <time datetime="2026-12-12"><img src="/images/icon_date.svg">12.12.2026</time>-->
-    <!--          </div>-->
-    <!--        </a>-->
-    <!--      </article>-->
-    <!--    </div>-->
-
-    <!--  </div>-->
-    <!--</section>-->
-    <section class="fco-section">
-      <div class="fco-container">
-        <h2 class="fco-title">
-         DỮ LIỆU CẦU THỦ, TOOL CÂN LƯƠNG, TÍNH THUẾ FC ONLINE - FC ONLINE PLAYERS
-        </h2>
-        <p class="fco-subtitle">
-          Chào mừng bạn đến với FC ONLINE Players, với nền tảng dữ liệu toàn diện được phát triển bởi CEO Hàn Tiêu Minh Nhi, mang đến cho cộng đồng <br> 
-          FC Online (FO4) Việt Nam có được nhiều thông tin trong FC Online chi tiết. Chúng tôi cung cấp giải pháp "All - in - one" giúp HLV nắm bắt thị trường,<br>
-          tối ưu đội hình và leo Rank hiệu quả.
-        </p>
-
-        <div class="fco-grid">
-          <div class="fco-card">
-            <h3>DỮ LIỆU CẦU THỦ</h3>
-            <ul style="list-style-type: disc; padding-left: 20px; color: #ffffff; line-height: 1.8; font-family: sans-serif; margin-top: 15px;">
-    <li style="margin-bottom: 1px;">
-        <strong style="color: #ffffff;">Soi giò cầu thủ chuyên sâu:</strong> Phân tích mọi thông số qua lăng kính <span style="color: #00ffcc;">Raw Data</span> tinh khiết, không qua bộ lọc làm tròn.
-    </li>
-    <li style="margin-bottom: 1px;">
-        <strong style="color: #ffffff;">Bóc trần hệ thống chỉ số ẩn:</strong> Hiển thị đầy đủ các <span style="color: #00ffcc;">Hidden Stats</span> không xuất hiện trong game, đánh giá chính xác độ nảy và khả năng càn lướt dựa trên <span style="color: #00ffcc;">Thể hình/Cân nặng</span> thực tế.
-    </li>
-    <li style="margin-bottom: 1px;">
-        <strong style="color: #ffffff;">Đo lường giá trị thực chiến:</strong> So sánh sự khác biệt tại <span style="color: #00ffcc;">Best Position</span> (Vị trí sở trường) để tránh bị đánh lừa bởi hệ số <span style="color: #00ffcc;">OVR ảo</span>.
-    </li>
-</ul>
-            <a href="#">Xem chỉ số ẩn ngay →</a>
-          </div>
-          
-          <div class="fco-card">
-            <h3>CÂN LƯƠNG FC ONLINE</h3>
-            <ul style="list-style-type: disc; padding-left: 20px; color: #ffffff; line-height: 1.8; font-family: sans-serif; margin-top: 15px;">
-    <li style="margin-bottom: 1px;">
-        <strong style="color: #ffffff;">Phòng giả lập chiến thuật:</strong> Giải quyết triệt để bài toán hóc búa nhất — <span style="color: #00ffcc;">Giới hạn lương (Salary Cap)</span>.
-    </li>
-    <li style="margin-bottom: 1px;">
-        <strong style="color: #ffffff;">Lắp ráp đội hình:</strong> Tự do sắp xếp <span style="color: #00ffcc;">11 vị trí</span> chính thức, hệ thống tự động tính toán tổng lương toàn đội theo thời gian thực.
-    </li>
-    <li style="margin-bottom: 1px;">
-        <strong style="color: #ffffff;">Kích hoạt Buff sức mạnh:</strong> Mô phỏng chính xác các chỉ số cộng thêm từ <span style="color: #00ffcc;">Team Color</span> (Câu lạc bộ, Quốc gia, Mùa thẻ) và đo lường trước <span style="color: #00ffcc;">tổng quỹ BP</span> cần đầu tư.
-    </li>
-</ul>
-            <a href="/squad-builder">Xây đội hình ngay →</a>
-          </div>
-          
-          <div class="fco-card">
-            <h3>GIẢ LẬP TÍNH THUẾ</h3>
-            <ul style="list-style-type: disc; padding-left: 20px; color: #ffffff; line-height: 1.8; font-family: sans-serif;">
-    <li style="margin-bottom: 1px;">
-        <strong style="color: #ffffff;">Công cụ giả lập định giá TTCN FO4:</strong> Phản ánh chuẩn xác cơ chế vận hành từ Garena.
-    </li>
-    <li style="margin-bottom: 1px;">
-        <strong style="color: #ffffff;">Tối ưu hóa lợi nhuận:</strong> Tự động áp dụng triệt để các biến số giảm trừ như <span style="color: #00ffcc;">VIP (10%)</span>, <span style="color: #00ffcc;">SVIP (20%)</span>, <span style="color: #00ffcc;">thẻ PC Bang (30%)</span> và các loại Coupon giảm phí.
-    </li>
-    <li style="margin-bottom: 1px;">
-        <strong style="color: #ffffff;">Quản trị rủi ro:</strong> Công bố chính xác <span style="color: #00ffcc;">Net Profit</span> (Mức BP thực nhận), giúp HLV chủ động tính toán dòng tiền và tự tin lướt sóng thị trường mà không lo "gãy vốn".
-    </li>
-</ul>
-            <a href="#">Tính thuế ngay →</a>
-          </div>
-          
-          <!--<div class="fco-card">-->
-          <!--  <h3>NÂNG CẤP THẺ</h3>-->
-          <!--  <p>-->
-          <!--  Phòng thí nghiệm “test nhân phẩm” cho các tín đồ đam mê bộ môn đỏ đen. Mô phỏng tỷ lệ đập thẻ sát với thực tế, giúp anh em giải tỏa cơn khát “hóa vàng” hoặc tìm quy luật mồi thẻ để chọn giờ đẹp trước khi khô máu ép thật.-->
-          <!--  </p>-->
-          <!--  <a href="#">Nâng cấp thẻ ngay →</a>-->
-          <!--</div>-->
+  <div class="fco-card" style="background: #11202E; padding: 24px; border-radius: 8px; border: 1px solid #1f2937;">
+    <h3 style="color: #ffffff; font-size: 1.25rem; font-weight: 700; margin-bottom: 12px; text-transform: uppercase;">GIẢ LẬP TÍNH THUẾ</h3>
+    <div class="fco-line" style="height: 2px; background: #10b981; width: 50px; margin-bottom: 16px;"></div>
+    <ul style="list-style-type: none; padding: 0; margin: 0 0 20px 0; color: #9ca3af; font-size: 0.95rem; line-height: 1.6;">
+      <li style="margin-bottom: 12px;">
+        <strong style="color: #ffffff;">Giả lập định giá TTCN:</strong> Phản ánh chính xác cơ chế vận hành và khấu trừ thuế từ Garena.
+      </li>
+      <li style="margin-bottom: 12px;">
+        <strong style="color: #ffffff;">Tối ưu hóa lợi nhuận:</strong> Tự động áp dụng triệt để các biến số giảm trừ như <span style="color: #2ecc71; font-weight: 600;">VIP (10%)</span>, <span style="color: #2ecc71; font-weight: 600;">SVIP (30%)</span>, <span style="color: #2ecc71; font-weight: 600;">PC Bang (30%)</span> và các loại Coupon giảm phí.
+      </li>
+      <li style="margin-bottom: 0;">
+        <strong style="color: #ffffff;">Quản trị rủi ro:</strong> Tính toán chính xác <span style="color: #2ecc71; font-weight: 600;">Net Profit</span> (Mức BP thực nhận), giúp HLV làm chủ dòng tiền và tự tin lướt sóng thị trường mà không lo <span style="color: #2ecc71; font-weight: 600;">"gãy vốn"</span>.
+      </li>
+    </ul>
+    <span class="fco-btn" style="color: #2ecc71; text-decoration: none; font-size: 0.9rem; font-weight: 600;">Chi tiết →</span>
+  </div>
+</div>
         </div>
-      </div>
-    </section>
+      </section>
     <section class="faq-section">
         <div class="faq-container">
           <h2>Câu hỏi thường gặp</h2>
@@ -596,40 +435,138 @@ $('.faq-question').on('click', function () {
 $("#search_name_home").on("keyup", function () {
     searchPerson(2)
   })
-  
+
   document.addEventListener('DOMContentLoaded', function () {
-    const searchInput = document.querySelector('.season-search');
-    const items = document.querySelectorAll('.season-item');
+    const seasonSearch = document.querySelector('.season-search');
+    const cards = document.querySelectorAll('#home-season-grid .season-card');
+    const moreButton = document.querySelector('.season-more');
+    let expanded = false;
 
-    searchInput.addEventListener('input', function () {
-      const keyword = this.value.trim().toLowerCase();
-      items.forEach(item => {
-        const link = item.querySelector('a');
-        const name = link.dataset.name;
+    function updateSeasons() {
+      const keywords = seasonSearch.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      cards.forEach(card => {
+        card.hidden = keywords.length
+          ? !keywords.some(keyword => card.dataset.name.toLowerCase().includes(keyword))
+          : !expanded && card.hasAttribute('data-extra-season');
+      });
+      if (moreButton) {
+        moreButton.hidden = keywords.length > 0;
+      }
+    }
 
-        if (name.includes(keyword)) {
-          item.style.display = '';
-        } else {
-          item.style.display = 'none';
+    seasonSearch.addEventListener('input', updateSeasons);
+    if (moreButton) {
+      moreButton.addEventListener('click', function () {
+        expanded = !expanded;
+        moreButton.setAttribute('aria-expanded', String(expanded));
+        moreButton.textContent = expanded ? 'Thu gọn' : 'Xem thêm';
+        updateSeasons();
+        if (!expanded) {
+          moreButton.scrollIntoView({ block: 'nearest' });
         }
       });
-    });
+    }
+    updateSeasons();
   });
 
+  // Close km-card on outside click
   const kmCard = document.getElementById("kmCard");
   const searchInput = document.getElementById("search_name_home");
   document.addEventListener("click", function (event) {
-    if (kmCard.contains(event.target)) return;
-    // Nếu click vào input search → giữ nguyên
-    if (searchInput.contains(event.target)) return;
-    kmCard.style.display = "none"; // hoặc xử lý khác
-    $("#search_name_home").val('')
+    const dropdown = document.getElementById("hsDropdown");
+    // close km-card
+    if (kmCard && !kmCard.contains(event.target) && !searchInput.contains(event.target)) {
+      kmCard.style.display = "none";
+      $("#search_name_home").val('');
+    }
+    // close season dropdown
+    if (dropdown && !dropdown.contains(event.target)) {
+      dropdown.classList.remove('open');
+      document.getElementById('hsDropdownBtn').setAttribute('aria-expanded', 'false');
+    }
   });
-function showFullText() {
-    document.getElementById("more-text").style.display = "inline"; // Hiện nội dung đầy đủ
-    document.getElementById("dots").style.display = "none";        // Ẩn dấu ba chấm (...)
-    document.getElementById("read-more-link").style.display = "none"; // Ẩn link "Xem thêm"
-}
+
+  // Custom dropdown logic — season card grid
+  (function() {
+    const btn      = document.getElementById('hsDropdownBtn');
+    const panel    = document.getElementById('hsDropdownList');
+    const label    = document.getElementById('hsDropdownLabel');
+    const dropdown = document.getElementById('hsDropdown');
+    const selectAllBtn = document.getElementById('hsSelectAll');
+    let selectedValue = '';
+    let selectedSlug  = '';
+
+    btn.addEventListener('click', function(e) {
+      e.stopPropagation();
+      const isOpen = dropdown.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen);
+      if (isOpen) { setTimeout(() => { const s = document.getElementById('hsSeasonSearch'); if(s) s.focus(); }, 50); }
+    });
+
+    const seasonSearchEl = document.getElementById('hsSeasonSearch');
+    if (seasonSearchEl) {
+      seasonSearchEl.addEventListener('input', function(e) {
+        e.stopPropagation();
+        const kws = this.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+        panel.querySelectorAll('.hs-card').forEach(function(card) {
+          const name = (card.dataset.value || '').toLowerCase();
+          const show = kws.length === 0 || kws.some(k => name.includes(k));
+          card.style.display = show ? '' : 'none';
+        });
+      });
+      seasonSearchEl.addEventListener('click', function(e) { e.stopPropagation(); });
+      seasonSearchEl.addEventListener('keydown', function(e) { e.stopPropagation(); });
+    }
+
+    panel.querySelectorAll('.hs-card').forEach(function(card) {
+      card.addEventListener('click', function() {
+        panel.querySelectorAll('.hs-card').forEach(c => {
+          c.classList.remove('active');
+          c.setAttribute('aria-selected', 'false');
+        });
+        this.classList.add('active');
+        this.setAttribute('aria-selected', 'true');
+        selectedValue = this.dataset.value || '';
+        selectedSlug  = this.dataset.slug  || '';
+
+        if (!selectedValue) {
+          label.textContent = 'Mùa thẻ';
+        } else {
+          const img = this.querySelector('img');
+          label.textContent = img
+            ? (this.title || selectedValue.split(' ').pop())
+            : (this.querySelector('.hs-card__label')?.textContent.trim() || 'Mùa thẻ');
+        }
+
+        dropdown.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+        const q = document.getElementById('search_name_home').value.trim();
+        if (q) searchPerson(2);
+      });
+    });
+
+    if (selectAllBtn) {
+      selectAllBtn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        panel.querySelectorAll('.hs-card').forEach(c => {
+          c.classList.remove('active');
+          c.setAttribute('aria-selected', 'false');
+        });
+        const allCard = panel.querySelector('.hs-card[data-value=""]');
+        if (allCard) { allCard.classList.add('active'); allCard.setAttribute('aria-selected','true'); }
+        selectedValue = '';
+        selectedSlug  = '';
+        label.textContent = 'Mùa thẻ';
+        dropdown.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+        const q = document.getElementById('search_name_home').value.trim();
+        if (q) searchPerson(2);
+      });
+    }
+
+    window.getSelectedSeason     = function() { return selectedValue; };
+    window.getSelectedSeasonSlug = function() { return selectedSlug; };
+  })();
 function showFullText2() {
     document.getElementById("more-text-2").style.display = "inline"; // Hiện nội dung ẩn
     document.getElementById("dots-2").style.display = "none";        // Mất dấu ba chấm (...)

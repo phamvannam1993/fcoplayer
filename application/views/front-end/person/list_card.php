@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="vi">
-<?php $defaultSeasonImage = '/assets/images/cards/default.png'; ?>
+<?php
+$this->load->helper('season_image');
+$defaultSeasonImage = '/assets/images/cards/no-image.png';
+?>
 <?php $this->load->view('includes/head_v2')?>
 <link rel="stylesheet" href="/assets/css/detail_v2.css?v=<?=time()?>" />
 <link rel="stylesheet" href="/assets/css/card_detail.css?v=<?=time()?>" />
@@ -12,7 +15,7 @@
         <!-- Breadcrumb (SEO + a11y) -->
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <ol>
-      <li><a href="/">Trang chủ</a><span class="breadcrumb-icon" aria-hidden="true"></span></li>
+      <li><a href="/">Trang Chủ</a><span class="breadcrumb-icon" aria-hidden="true"></span></li>
       <li aria-current="page" class="current"><span>Mùa thẻ</span></li>
     </ol>
   </nav>
@@ -101,10 +104,12 @@
     <?php foreach($tournaments as $item) { if($item['type'] == 1) { ?>
     <!-- CARD -->
     <article class="tier-card">
+      <?php $localSeasonImage = local_season_image($item, $defaultSeasonImage); ?>
       <img
-        src="<?=html_escape(trim($item['image_url'] ?? '') ?: $defaultSeasonImage)?>"
+        src="<?=html_escape(trim($item['image_url'] ?? '') ?: $localSeasonImage)?>"
+        data-fallback="<?=html_escape($localSeasonImage)?>"
         alt="Mùa thẻ <?=html_escape($item['name'])?>"
-        onerror="this.onerror=null;this.src='<?=$defaultSeasonImage?>'"
+        onerror="if (this.dataset.fallback &amp;&amp; this.getAttribute('src') !== this.dataset.fallback) { this.src = this.dataset.fallback; delete this.dataset.fallback; } else { this.onerror = null; this.src = '<?=$defaultSeasonImage?>'; }"
         class="tier-card__icon"
       >
 
@@ -166,10 +171,12 @@
     <!-- CARD -->
   
       <article class="cap-card">
+        <?php $localSeasonImage = local_season_image($item, $defaultSeasonImage); ?>
         <img
-          src="<?=html_escape(trim($item['image_url'] ?? '') ?: $defaultSeasonImage)?>"
+          src="<?=html_escape(trim($item['image_url'] ?? '') ?: $localSeasonImage)?>"
+          data-fallback="<?=html_escape($localSeasonImage)?>"
           alt="Mùa thẻ <?=html_escape($item['name'])?>"
-          onerror="this.onerror=null;this.src='<?=$defaultSeasonImage?>'"
+          onerror="if (this.dataset.fallback &amp;&amp; this.getAttribute('src') !== this.dataset.fallback) { this.src = this.dataset.fallback; delete this.dataset.fallback; } else { this.onerror = null; this.src = '<?=$defaultSeasonImage?>'; }"
           class="cap-card__icon"
         >
         <h3 class="cap-card__title"><?=html_escape($item['name'])?></h3>
@@ -231,6 +238,17 @@
   <?php foreach($tournaments as $item) { if($item['type'] == 3) { ?>
     <li class="season-item">
       <a href="<?= '/mua-the/'.$item["slug"]?>" class="season-item__link">
+        <?php $localSeasonImage = local_season_image($item, $defaultSeasonImage); ?>
+        <img
+          src="<?=html_escape(trim($item['image_url'] ?? '') ?: $localSeasonImage)?>"
+          data-fallback="<?=html_escape($localSeasonImage)?>"
+          alt=""
+          width="36"
+          height="44"
+          loading="lazy"
+          onerror="if (this.dataset.fallback &amp;&amp; this.getAttribute('src') !== this.dataset.fallback) { this.src = this.dataset.fallback; delete this.dataset.fallback; } else { this.onerror = null; this.src = '<?=$defaultSeasonImage?>'; }"
+          class="season-item__image"
+        >
         <span class="season-item__text">
           <?=$item['short_name']?> (<?=$item['name']?>)
         </span>

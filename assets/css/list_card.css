@@ -446,7 +446,15 @@
   }
   
   /* TEXT */
+  .season-item__image {
+    flex: 0 0 auto;
+    object-fit: contain;
+    margin-right: 12px;
+  }
+
   .season-item__text {
+    flex: 1;
+    margin-right: 12px;
     font-size: 15px;
     font-weight: 500;
   }
@@ -548,4 +556,4 @@
       font-size: 22px;
     }
   }
-  
+

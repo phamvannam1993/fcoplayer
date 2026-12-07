@@ -1,5 +1,9 @@
 <!DOCTYPE html>
 <html lang="vi">
+<?php
+$this->load->helper('season_image');
+$defaultSeasonImage = '/assets/images/cards/no-image.png';
+?>
 <?php $this->load->view('includes/head_v2')?>
 <link rel="stylesheet" href="/assets/css/detail_v2.css?v=<?=time()?>" />
 <link rel="stylesheet" href="/assets/css/list_card.css?v=<?=time()?>" />
@@ -24,7 +28,7 @@
         <!-- Breadcrumb (SEO + a11y) -->
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <ol>
-      <li><a href="/">Trang chủ</a><span class="breadcrumb-icon" aria-hidden="true"></span></li>
+      <li><a href="/">Trang Chủ</a><span class="breadcrumb-icon" aria-hidden="true"></span></li>
       <li aria-current="page"><a href="/mua-the">Mùa thẻ</a><span class="breadcrumb-icon" aria-hidden="true"></span></li>
       <li aria-current="page" class="current"><span><?=$tournament->short_name?></span></li>
     </ol>
@@ -53,9 +57,12 @@
     <!-- LEFT -->
     <div class="meta-left">
       <div class="meta-logo">
+        <?php $localSeasonImage = local_season_image((array) $tournament, $defaultSeasonImage); ?>
         <img
-          src="<?=$tournament->image_url?>"
-          alt="Logo mùa thẻ <?=$tournament->short_name?>"
+          src="<?=html_escape(trim($tournament->image_url ?? '') ?: $localSeasonImage)?>"
+          data-fallback="<?=html_escape($localSeasonImage)?>"
+          alt="Logo mùa thẻ <?=html_escape($tournament->short_name)?>"
+          onerror="if (this.dataset.fallback &amp;&amp; this.getAttribute('src') !== this.dataset.fallback) { this.src = this.dataset.fallback; delete this.dataset.fallback; } else { this.onerror = null; this.src = '<?=$defaultSeasonImage?>'; }"
         />
       </div>
      
