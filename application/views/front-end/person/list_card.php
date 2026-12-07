@@ -56,6 +56,7 @@ $defaultSeasonImage = '/assets/images/cards/no-image.png';
           name="q"
           placeholder="Tìm theo tên (VD: ICON The Moment)…"
           aria-label="Tìm kiếm mùa thẻ"
+          aria-controls="season-search-results"
         >
       </form>
 
@@ -64,6 +65,32 @@ $defaultSeasonImage = '/assets/images/cards/no-image.png';
   </div>
 </header>
 
+<p class="sr-only" role="status" id="season-search-status"></p>
+<section id="season-search-results" class="tier-grid" aria-labelledby="season-search-title" hidden>
+  <h2 id="season-search-title" class="sr-only">Kết quả tìm kiếm mùa thẻ</h2>
+  <p id="season-search-empty" hidden>Không tìm thấy mùa thẻ phù hợp.</p>
+  <div class="tier-grid__container">
+    <?php foreach ($tournaments as $item) { ?>
+      <?php $localSeasonImage = local_season_image($item, $defaultSeasonImage); ?>
+      <article class="tier-card" data-season-slug="<?=html_escape($item['slug'])?>" data-season-code="<?=html_escape($item['short_name'])?>" hidden>
+        <img
+          src="<?=html_escape(trim($item['image_url'] ?? '') ?: $localSeasonImage)?>"
+          data-fallback="<?=html_escape($localSeasonImage)?>"
+          alt=""
+          loading="lazy"
+          onerror="if (this.dataset.fallback &amp;&amp; this.getAttribute('src') !== this.dataset.fallback) { this.src = this.dataset.fallback; delete this.dataset.fallback; } else { this.onerror = null; this.src = '<?=$defaultSeasonImage?>'; }"
+          class="tier-card__icon"
+        >
+        <h3 class="tier-card__title"><?=html_escape($item['name'])?></h3>
+        <a href="/mua-the/<?=html_escape($item['slug'])?>" class="tier-card__btn">
+          Xem mùa <?=html_escape($item['short_name'])?>
+        </a>
+      </article>
+    <?php } ?>
+  </div>
+</section>
+
+<div id="season-tier-groups">
 <section class="tier-reason" aria-labelledby="tier1-reason-title">
   <div class="tier-reason__container">
 
@@ -261,6 +288,7 @@ $defaultSeasonImage = '/assets/images/cards/no-image.png';
 
   </ul>
 </section>
+</div>
 
 
 <!-- <section class="guide-section" aria-labelledby="guide-title">
@@ -486,6 +514,17 @@ $defaultSeasonImage = '/assets/images/cards/no-image.png';
 </section>
 
 <style>
+   #season-search-results[hidden],
+   #season-search-results .tier-card[hidden],
+   #season-tier-groups[hidden] {
+       display: none;
+   }
+
+   #season-search-empty {
+       text-align: center;
+       color: #fff;
+   }
+
    /* CSS Styling cho huy hiệu Meta - Giúp hiển thị đẹp trên cả Mobile */
    .meta-freshness-badge {
        display: inline-block;
@@ -516,6 +555,46 @@ $defaultSeasonImage = '/assets/images/cards/no-image.png';
    }
 </style>
 <script>
+  (function () {
+    const input = document.getElementById('season-search');
+    const results = document.getElementById('season-search-results');
+    const tierGroups = document.getElementById('season-tier-groups');
+    const status = document.getElementById('season-search-status');
+    const empty = document.getElementById('season-search-empty');
+
+    const normalize = value => value.toLowerCase()
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd')
+      .replace(/[^\p{L}\p{N}]+/gu, '');
+
+    const seasons = Array.from(results.querySelectorAll('[data-season-slug]'), row => ({
+      row,
+      searchTerms: [
+        row.querySelector('.tier-card__title').textContent,
+        row.dataset.seasonCode,
+        row.dataset.seasonSlug
+      ].map(normalize)
+    }));
+
+    function filterSeasons() {
+      const query = normalize(input.value);
+      const isSearching = query !== '';
+      let count = 0;
+      for (const season of seasons) {
+        const matches = isSearching && season.searchTerms.some(term => term.includes(query));
+        season.row.hidden = !matches;
+        count += Number(matches);
+      }
+      results.hidden = !isSearching;
+      tierGroups.hidden = isSearching;
+      empty.hidden = count > 0;
+      status.textContent = isSearching ? count + ' mùa thẻ phù hợp.' : '';
+    }
+
+    input.addEventListener('input', filterSeasons);
+    input.form.addEventListener('submit', event => event.preventDefault());
+    filterSeasons();
+  })();
+
    (function () {
        // Chạy khi DOM đã load xong để đảm bảo tìm thấy H1
        document.addEventListener("DOMContentLoaded", function () {
